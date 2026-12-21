@@ -1,0 +1,342 @@
+{
+  "id": 30,
+  "slug": "mejores-perfumes-dulces-gourmand-mujer",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "fijacion-piel-estaciones-y-ocasiones",
+  "title": "Mejores Perfumes Dulces y Gourmand para Mujer",
+  "metaDescription": "Top de fragancias femeninas con notas de vainilla, caramelo, cacao y café que dejan estela duradera sin empalagar. Precios en Amazon.",
+  "primaryKeyword": "mejores perfumes dulces gourmand mujer",
+  "secondaryKeywords": [
+    "mejores perfumes dulces gourmand mujer precio",
+    "mejores perfumes dulces gourmand mujer duracion",
+    "mejores perfumes dulces gourmand mujer amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (top-ranking) centrada en mejores perfumes dulces gourmand mujer con modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Burberry Goddess EDP",
+    "Yves Saint Laurent Black Opium",
+    "Lattafa Eclaire",
+    "Billie Eilish Eilish EDP",
+    "Lancôme La Vie Est Belle"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "Eau de Parfum",
+    "olfactoryFamily": "Gourmand, Vainilla y Floral Dulce",
+    "longevityHours": "8 a 12 horas en piel",
+    "spraysRecommended": "2 a 4 pulverizaciones",
+    "bestSeason": "Otoño, Invierno y Noches Frescas"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "9 min de lectura",
+  "wordCount": 1780,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores perfumes dulces y gourmand para mujer combinan vainilla, caramelo, cacao, praliné o café con notas florales o aromáticas que evitan que empalaguen. Burberry Goddess EDP destaca por su trío de vainillas con lavanda, YSL Black Opium por su café nocturno, Lattafa Eclaire por su estela láctea de caramelo, Eilish EDP por su cacao cremoso y La Vie Est Belle por su fijación extrema.",
+  "comparisonTable": {
+    "caption": "Comparativa de notas gourmand, duración en piel y sprays por frasco en Amazon",
+    "headers": [
+      "Perfume",
+      "Concentración",
+      "Duración en piel",
+      "Sprays / frasco aprox.",
+      "Nota gourmand protagonista"
+    ],
+    "rows": [
+      [
+        "Burberry Goddess EDP",
+        "Eau de Parfum",
+        "8 a 10 horas",
+        "1.000 sprays (100 ml)",
+        "Trío de vainillas y lavanda"
+      ],
+      [
+        "YSL Black Opium EDP",
+        "Eau de Parfum",
+        "8 a 9 horas",
+        "900 sprays (90 ml)",
+        "Café negro, vainilla y flores blancas"
+      ],
+      [
+        "Lattafa Eclaire",
+        "Eau de Parfum",
+        "9 a 11 horas",
+        "1.000 sprays (100 ml)",
+        "Caramelo, leche, miel y praliné"
+      ],
+      [
+        "Billie Eilish Eilish EDP",
+        "Eau de Parfum",
+        "8 a 9 horas",
+        "1.000 sprays (100 ml)",
+        "Cacao tibio, vainilla y bayas rojas"
+      ],
+      [
+        "Lancôme La Vie Est Belle",
+        "Eau de Parfum",
+        "10 a 12 horas",
+        "1.000 sprays (100 ml)",
+        "Praliné, haba tonka e iris"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Burberry Goddess EDP",
+      "badge": "Vainilla Más Elegante",
+      "bestFor": "Amantes de la vainilla pura y cremosa equilibrada con lavanda aromática sin exceso de azúcar",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 100 ml (recargable)",
+      "longevity": "8 a 10 horas",
+      "priceRange": "85 € – 120 €",
+      "keySpecs": [
+        "Notas: infusión de vainilla, caviar de vainilla, absoluto de vainilla, lavanda y cacao",
+        "Frasco de 100 ml recargable (~1.000 pulverizaciones)",
+        "Dosis óptima: 3 a 4 sprays en cuello y muñecas",
+        "Apto incluso para oficina gracias a su frescor herbal inicial"
+      ],
+      "pros": [
+        "Tres extractos de vainilla distintos con profundidad real",
+        "La lavanda inicial evita que resulte pesado o infantil",
+        "Sistema recargable que reduce el costo a largo plazo"
+      ],
+      "cons": [
+        "Proyección moderada frente a bombas dulces como La Vie Est Belle",
+        "Precio elevado en el lanzamiento de 100 ml"
+      ],
+      "analysis": "Burberry Goddess EDP reinventó la vainilla femenina alejándola del azúcar quemado tradicional. Su fórmula gira en torno a tres extracciones de vainilla —infusión, caviar y absoluto— acompañadas por un toque limpio de lavanda y jengibre en la salida y un fondo sutil de cacao seco. En piel ofrece de 8 a 10 horas de calidez elegante que funciona tanto de día en oficina como en cenas de otoño e invierno. Además, su frasco de 100 ml es recargable, rindiendo unas 300 aplicaciones con 3 sprays.",
+      "queryES": "Burberry Goddess Eau de Parfum 100 ml",
+      "queryUS": "Burberry Goddess Eau de Parfum 3.3 oz"
+    },
+    {
+      "name": "Yves Saint Laurent Black Opium",
+      "badge": "Mejor Nocturno",
+      "bestFor": "Salidas nocturnas, fiestas y otoño-invierno con contraste de café negro y vainilla",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 90 ml",
+      "longevity": "8 a 9 horas",
+      "priceRange": "80 € – 115 €",
+      "keySpecs": [
+        "Notas: pera, pimienta rosa, café negro, jazmín, flor de azahar y vainilla",
+        "Frasco de 90 ml (~900 pulverizaciones)",
+        "3 sprays cubren toda la noche sin reaplicar",
+        "Equilibrio adictivo entre amargor de café y flores blancas"
+      ],
+      "pros": [
+        "El acorde de café tostado aporta personalidad frente a otros dulces",
+        "Muy halagado en ambientes nocturnos y citas",
+        "Buena fijación en piel y excelente en chaquetas"
+      ],
+      "cons": [
+        "Aroma muy conocido en locales nocturnos",
+        "Menos recomendable con temperaturas superiores a 24 °C"
+      ],
+      "analysis": "Yves Saint Laurent Black Opium sigue siendo un referente indiscutible de los gourmands nocturnos. La salida frutal de pera y pimienta rosa da paso rápido a una nota reconocible de café espresso suavizada por jazmín luminoso, flor de azahar y un fondo cremoso de vainilla y pachulí. Esa chispa amarga del café evita que el conjunto resulte empalagoso. En piel mantiene de 8 a 9 horas reales con 3 sprays, rindiendo unas 300 puestas en su frasco de 90 ml.",
+      "queryES": "Yves Saint Laurent Black Opium 90 ml",
+      "queryUS": "YSL Black Opium Eau de Parfum 3 oz"
+    },
+    {
+      "name": "Lattafa Eclaire",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Fanáticas de los aromas de caramelo, leche tibia, miel y praliné con gran estela",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml",
+      "longevity": "9 a 11 horas",
+      "priceRange": "32 € – 46 €",
+      "keySpecs": [
+        "Notas: caramelo, leche, azúcar, flores blancas, miel, vainilla y praliné",
+        "Envase de 100 ml (~1.000 sprays reales)",
+        "Costo inferior a 0,14 € por puesta de 3 sprays",
+        "Inspirado en el perfil lácteo de Bianco Latte"
+      ],
+      "pros": [
+        "Duración de 9 a 11 horas por menos de 45 €",
+        "Estela envolvente de repostería cremosa muy duradera en ropa",
+        "Con 3 sprays llena el ambiente sin necesidad de reaplicar"
+      ],
+      "cons": [
+        "Es un gourmand puro muy dulce; puede saturar en verano",
+        "El tapón dorado es pesado y poco práctico para llevar en el bolso"
+      ],
+      "analysis": "Lattafa Eclaire se ha convertido en un fenómeno en Amazon por ofrecer el perfil lácteo y acaramelado de nichos de más de 120 € a un precio muy accesible. Abre con leche tibia, caramelo fundido y miel suave sobre un corazón floral discreto y una base densa de vainilla y praliné. En piel aguanta entre 9 y 11 horas con facilidad, y en jerséis de punto permanece días. Es la opción más potente y económica de la lista si amas los perfumes comestibles.",
+      "queryES": "Lattafa Eclaire 100 ml",
+      "queryUS": "Lattafa Eclaire 3.4 oz"
+    },
+    {
+      "name": "Billie Eilish Eilish EDP",
+      "badge": "Mejor Cacao y Vainilla",
+      "bestFor": "Uso diario en clima fresco con sensación acogedora de cacao tibio, especias y vainilla",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 100 ml",
+      "longevity": "8 a 9 horas",
+      "priceRange": "45 € – 65 €",
+      "keySpecs": [
+        "Notas: azúcar, bayas rojas, mandarina, vainilla, cacao, especias cálidas y haba tonka",
+        "Frasco dorado de 100 ml (~1.000 sprays)",
+        "Vainilla especiada y cálida nada estridente",
+        "Gran relación duración-precio en Amazon"
+      ],
+      "pros": [
+        "El cacao seco y las especias equilibran la vainilla dulce",
+        "Dura entre 8 y 9 horas en piel sin resultar agresivo",
+        "Precio intermedio muy competitivo en formato 100 ml"
+      ],
+      "cons": [
+        "Frasco escultórico algo incómodo para almacenar",
+        "Proyección íntima-moderada a partir de la cuarta hora"
+      ],
+      "analysis": "Billie Eilish Eilish EDP (el frasco dorado) sorprende por su calidad de secado. Aunque la salida muestra bayas rojas y azúcar, en diez minutos se transforma en una manta cálida de cacao en polvo, especias suaves, vainilla cremosa y haba tonka con un fondo amaderado limpio. Resulta reconfortante y nada invasivo para el día a día en otoño e invierno, ofreciendo de 8 a 9 horas en piel por unos 55 € los 100 ml.",
+      "queryES": "Billie Eilish Eau de Parfum 100 ml",
+      "queryUS": "Billie Eilish Eau de Parfum 3.4 oz"
+    },
+    {
+      "name": "Lancôme La Vie Est Belle",
+      "badge": "Máxima Fijación",
+      "bestFor": "Quienes exigen estela de metros y más de 10 horas de duración con praliné e iris",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 100 ml (recargable)",
+      "longevity": "10 a 12 horas",
+      "priceRange": "85 € – 125 €",
+      "keySpecs": [
+        "Notas: grosella negra, pera, iris pallida, jazmín, praliné, vainilla y pachulí",
+        "100 ml = ~1.000 pulverizaciones (hasta 500 puestas con 2 sprays)",
+        "Proyección muy alta durante las primeras 4 horas",
+        "Formato recargable disponible en Amazon"
+      ],
+      "pros": [
+        "Uno de los perfumes femeninos más duraderos y proyectores del mercado",
+        "Bastan 2 sprays para cubrir todo el día",
+        "Excelente fijación incluso en pieles muy secas"
+      ],
+      "cons": [
+        "Muy fácil de sobreaplicar; 4 o 5 sprays pueden resultar abrumadores",
+        "Aroma muy extendido y reconocible"
+      ],
+      "analysis": "Lancôme La Vie Est Belle sigue siendo el estándar de rendimiento dentro de los florales gourmand. Su combinación de praliné dulce, vainilla y pachulí enmarcada por iris elegante y grosella negra genera una estela potente que supera con facilidad las 10 a 12 horas en piel. La clave para disfrutarlo sin empalagar está en la dosis: con 2 sprays bien repartidos obtienes presencia todo el día y estiras el frasco de 100 ml hasta las 500 aplicaciones.",
+      "queryES": "Lancome La Vie Est Belle Eau de Parfum 100 ml",
+      "queryUS": "Lancome La Vie Est Belle Eau de Parfum 3.4 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-evitar-que-un-gourmand-empalague",
+      "heading": "El secreto para que un perfume dulce no resulte empalagoso",
+      "level": 2,
+      "paragraphs": [
+        "Los perfumes gourmand evocan postres, vainilla, caramelo o chocolate, pero los mejor formulados siempre incluyen un contrapunto aromático, amargo o floral que aporta aire y estructura a la fórmula.",
+        "En Burberry Goddess ese papel lo cumple la lavanda; en Black Opium, el café tostado y el jazmín; y en La Vie Est Belle, el iris y el pachulí. Sin ese contraste, el azúcar plano cansa al olfato en menos de una hora."
+      ],
+      "bullets": [
+        "Lavanda y especias secas: limpian la vainilla y la hacen apta para oficina.",
+        "Café y cacao amargo: aportan profundidad nocturna y madurez.",
+        "Pachulí e iris: fijan el praliné durante más de 10 horas con porte elegante."
+      ]
+    },
+    {
+      "id": "rendimiento-real-gourmand-sprays",
+      "heading": "Duración del frasco y costo por puesta de los mejores gourmand",
+      "level": 2,
+      "paragraphs": [
+        "Al tratarse de fragancias con alta carga de vainillina, haba tonka y resinas dulces, todas requieren dosis moderadas de 2 a 4 pulverizaciones."
+      ],
+      "table": {
+        "caption": "Estimación de puestas y costo por aplicación en Amazon",
+        "headers": [
+          "Perfume",
+          "Volumen",
+          "Dosis recomendada",
+          "Puestas por frasco",
+          "Costo aprox. por puesta"
+        ],
+        "rows": [
+          [
+            "Burberry Goddess EDP",
+            "100 ml",
+            "3 sprays",
+            "333 puestas",
+            "0,28 € – 0,36 €"
+          ],
+          [
+            "YSL Black Opium EDP",
+            "90 ml",
+            "3 sprays",
+            "300 puestas",
+            "0,30 € – 0,38 €"
+          ],
+          [
+            "Lattafa Eclaire",
+            "100 ml",
+            "3 sprays",
+            "333 puestas",
+            "0,10 € – 0,14 €"
+          ],
+          [
+            "Billie Eilish Eilish EDP",
+            "100 ml",
+            "4 sprays",
+            "250 puestas",
+            "0,18 € – 0,24 €"
+          ],
+          [
+            "Lancôme La Vie Est Belle",
+            "100 ml",
+            "2 sprays",
+            "500 puestas",
+            "0,19 € – 0,25 €"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "estaciones-y-aplicacion-gourmand",
+      "heading": "Cuándo y cómo aplicar perfumes dulces para maximizar su estela",
+      "level": 2,
+      "paragraphs": [
+        "El calor húmedo por encima de los 26 °C amplifica la evaporación del azúcar y la lactona, volviendo denso cualquier gourmand. Reserva estas fragancias para otoño, invierno, primavera fresca o noches de verano.",
+        "Si vas a pasar el día en una oficina con calefacción, aplica dos sprays detrás de las rodillas o en la nuca debajo del pelo en lugar de pulverizar frente al pecho: percibirás ráfagas agradables sin saturar tu propia nariz."
+      ],
+      "callout": {
+        "label": "Regla de dosis en La Vie Est Belle y Eclaire",
+        "text": "Tanto Lancôme La Vie Est Belle como Lattafa Eclaire tienen una estela expansiva. Empieza siempre con 2 pulverizaciones; añadir más no mejora el aroma, solo satura a quienes te rodean."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál perfume gourmand femenino comprar según tu gusto",
+    "paragraphs": [
+      "Si quieres una vainilla sofisticada que sirva tanto para trabajar como para cenar fuera sin parecer un postre infantil, Burberry Goddess EDP es la elección más equilibrada y moderna, con el extra de su frasco recargable.",
+      "Para noches de fiesta y citas, Yves Saint Laurent Black Opium aporta ese toque sensual de café y flores blancas difícil de igualar. Si buscas la máxima duración posible con apenas dos sprays, Lancôme La Vie Est Belle sigue imbatible.",
+      "En el rango económico, Lattafa Eclaire ofrece un caramelo lácteo de 10 horas por menos de 45 €, mientras que Billie Eilish Eilish EDP es perfecto para quienes prefieren una vainilla cálida con cacao suave para el día a día."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el perfume dulce de mujer que más dura en esta comparativa?",
+      "answer": "Lancôme La Vie Est Belle (10 a 12 horas) y Lattafa Eclaire (9 a 11 horas) lideran en duración y estela, aguantando incluso más de un día sobre prendas de abrigo."
+    },
+    {
+      "question": "¿Se puede usar Burberry Goddess EDP en verano?",
+      "answer": "En tardes o noches templadas sí, gracias a su salida aromática de lavanda, pero con calor intenso de mediodía conviene reducir la dosis a 1 o 2 sprays."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Lattafa Eclaire y Billie Eilish EDP?",
+      "answer": "Lattafa Eclaire es mucho más dulce, lácteo y acaramelado con mayor proyección; Billie Eilish EDP tiene un perfil más seco, especiado y reconfortante centrado en cacao y vainilla."
+    },
+    {
+      "question": "¿Cuántos sprays de YSL Black Opium se recomiendan?",
+      "answer": "Entre 3 y 4 sprays son suficientes para cubrir 8 a 9 horas nocturnas sin resultar excesivo en interiores."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-perfumes-frescos-verano-alta-fijacion",
+    "mejores-perfumes-invierno-dulces-hombre",
+    "mejores-perfumes-oficina-trabajo-diario",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

@@ -1,0 +1,342 @@
+{
+  "id": 91,
+  "slug": "mejores-perfumes-versace-hombre-mujer",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "perfumes-disenador-hombre",
+  "title": "Mejores Perfumes Versace: Eros, Dylan Blue y Bright Crystal",
+  "metaDescription": "Comparamos las fragancias Versace más vendidas en Amazon en 100 ml y 200 ml para maximizar duración y ahorro. Incluye tabla comparativa y precios en Amazon.",
+  "primaryKeyword": "mejores perfumes versace",
+  "secondaryKeywords": [
+    "mejores perfumes versace precio",
+    "mejores perfumes versace duracion",
+    "mejores perfumes versace amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) centrada en mejores perfumes versace con modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Versace Eros EDP",
+    "Versace Eros Flame",
+    "Versace Dylan Blue",
+    "Versace Pour Homme",
+    "Versace Bright Crystal"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "EDT / EDP (100 ml y 200 ml)",
+    "olfactoryFamily": "Aromática, Amaderada, Especiada y Floral",
+    "longevityHours": "6 a 11 horas en piel",
+    "spraysRecommended": "3 a 5 pulverizaciones",
+    "bestSeason": "Todo el año (según modelo)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "readTime": "8 min de lectura",
+  "wordCount": 1659,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores perfumes Versace en relación duración-precio son Versace Eros EDP (9 a 11 horas, el más versátil de noche y entretiempo), Versace Eros Flame (cítrico especiado cálido para frío), Versace Dylan Blue (el mejor comodín masculino diario con ambroxan), Versace Pour Homme (rey del verano limpio) y Versace Bright Crystal (floral fresco femenino ideal para diario).",
+  "comparisonTable": {
+    "caption": "Comparativa de los 5 mejores perfumes Versace en Amazon por duración y rendimiento",
+    "headers": [
+      "Marca / Modelo",
+      "Concentración",
+      "Duración en piel",
+      "Sprays / frasco aprox.",
+      "Mejor para"
+    ],
+    "rows": [
+      [
+        "Versace Eros EDP",
+        "Eau de Parfum",
+        "9 a 11 horas",
+        "1.000 / 2.000 sprays",
+        "Noche, citas y todo el año"
+      ],
+      [
+        "Versace Eros Flame",
+        "Eau de Parfum",
+        "9 a 11 horas",
+        "1.000 / 2.000 sprays",
+        "Otoño, invierno y climas frescos"
+      ],
+      [
+        "Versace Dylan Blue",
+        "Eau de Toilette",
+        "7 a 9 horas",
+        "1.000 / 2.000 sprays",
+        "Uso diario, oficina y versatilidad"
+      ],
+      [
+        "Versace Pour Homme",
+        "Eau de Toilette",
+        "5 a 7 horas",
+        "1.000 / 2.000 sprays",
+        "Verano, calor y ropa blanca"
+      ],
+      [
+        "Versace Bright Crystal",
+        "Eau de Toilette",
+        "5 a 7 horas",
+        "900 / 2.000 sprays",
+        "Mujer, diario luminoso y primavera"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Versace Eros Eau de Parfum",
+      "badge": "Más Completo",
+      "bestFor": "Quienes buscan máxima fijación de menta dulce, vainilla y ambroxan con gran estela",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml / 200 ml (~2.000 sprays)",
+      "longevity": "9 a 11 horas",
+      "priceRange": "70 € – 110 €",
+      "keySpecs": [
+        "Notas: menta, manzana confitada, limón, ambroxan, haba tonka y cedro",
+        "Disponible en frasco ahorro de 200 ml (~2.000 sprays)",
+        "~500 aplicaciones usando 4 sprays en formato 200 ml",
+        "Secado más pulido y maduro que el Eros EDT"
+      ],
+      "pros": [
+        "Proyección sólida durante las primeras 3 horas",
+        "El formato de 200 ml ofrece un costo por ml excepcional",
+        "Funciona todo el año dosificando bien en verano"
+      ],
+      "cons": [
+        "Perfil muy popular en ambientes nocturnos",
+        "Algo dulce para oficinas pequeñas si pasas de 3 sprays"
+      ],
+      "analysis": "Versace Eros EDP perfecciona la fórmula original suavizando la estridencia inicial y reforzando el fondo de vainilla, cedro y ambroxan. En piel alcanza entre 9 y 11 horas con soltura. Comprar la versión de 200 ml en Amazon suele costar apenas un 25 % más que la de 100 ml, duplicando las pulverizaciones hasta cerca de 2.000 sprays.",
+      "queryES": "Versace Eros Eau de Parfum 100 ml",
+      "queryUS": "Versace Eros Eau de Parfum 3.4 oz"
+    },
+    {
+      "name": "Versace Eros Flame",
+      "badge": "Mejor Invierno",
+      "bestFor": "Otoño e invierno con contraste de mandarina italiana, pimienta negra y vainilla",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml / 200 ml (~2.000 sprays)",
+      "longevity": "9 a 11 horas",
+      "priceRange": "65 € – 105 €",
+      "keySpecs": [
+        "Notas: mandarina, pimienta negra, romero, geranio, vainilla y sándalo",
+        "Concentración EDP con gran fijación en prendas de invierno",
+        "~250 a 333 aplicaciones en frasco de 100 ml",
+        "Carácter más especiado y adulto que Eros azul"
+      ],
+      "pros": [
+        "Salida cítrica picante muy distintiva",
+        "Excelente rendimiento en clima frío (9 a 11 horas)",
+        "Suele encontrarse con descuentos fuertes en Amazon"
+      ],
+      "cons": [
+        "Menos apto para tardes calurosas de verano",
+        "La pimienta inicial puede sorprender en los primeros 10 minutos"
+      ],
+      "analysis": "Versace Eros Flame no es una simple variante: sustituye la menta verde por mandarina vibrante, pimienta negra de Madagascar y romero aromático antes de descansar en haba tonka y sándalo. Es una alternativa más madura y menos masificada que el Eros clásico, con una duración de 9 a 11 horas que brilla de octubre a abril.",
+      "queryES": "Versace Eros Flame 100 ml",
+      "queryUS": "Versace Eros Flame 3.4 oz"
+    },
+    {
+      "name": "Versace Pour Homme Dylan Blue",
+      "badge": "Mejor Diario Todo Terreno",
+      "bestFor": "Un único perfume masculino para oficina, citas, universidad y las cuatro estaciones",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "100 ml / 200 ml (~2.000 sprays)",
+      "longevity": "7 a 9 horas",
+      "priceRange": "55 € – 90 €",
+      "keySpecs": [
+        "Notas: bergamota, pomelo, hojas de higuera, ambroxan, pachulí e incienso",
+        "Formato de 200 ml disponible con altísimo ahorro",
+        "~400 aplicaciones con 5 sprays diarios en 200 ml",
+        "Combina frescor azul con un fondo oscuro elegante"
+      ],
+      "pros": [
+        "Máxima versatilidad: sirve de lunes a domingo en cualquier clima",
+        "Dura más que muchos EDP gracias a su carga de ambroxan",
+        "Precio muy competitivo frente a Bleu de Chanel o Sauvage"
+      ],
+      "cons": [
+        "No busca ser original sino efectivo y cumplidor",
+        "En piel muy seca conviene aplicar 5 sprays"
+      ],
+      "analysis": "Versace Dylan Blue es probablemente el mejor perfume todo terreno de la marca. Su apertura mediterránea de pomelo y hojas de higuera da paso rápidamente a una base limpia y masculina de ambroxan, pimienta negra e incienso suave. Ofrece de 7 a 9 horas en piel y un costo por aplicación mínimo cuando se elige el frasco de 200 ml.",
+      "queryES": "Versace Dylan Blue 100 ml",
+      "queryUS": "Versace Dylan Blue 3.4 oz"
+    },
+    {
+      "name": "Versace Pour Homme",
+      "badge": "Rey del Verano",
+      "bestFor": "Días de calor intenso, trabajo formal en verano y amantes de los cítricos limpios",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "100 ml / 200 ml (~2.000 sprays)",
+      "longevity": "5 a 7 horas",
+      "priceRange": "48 € – 80 €",
+      "keySpecs": [
+        "Notas: limón, neroli, bergamota, jacinto, salvia, cedro y almizcle",
+        "Frasco de 100 ml o 200 ml de gran relación calidad-precio",
+        "~200 puestas en 100 ml usando 5 sprays",
+        "Sensación inmediata de camisa blanca recién lavada"
+      ],
+      "pros": [
+        "Nunca agobia incluso por encima de 35 °C",
+        "Aroma limpio y elegante para cualquier edad",
+        "Muy económico por mililitro en formato de 200 ml"
+      ],
+      "cons": [
+        "Menor fijación que Dylan Blue o Eros",
+        "Pide reaplicación tras 6 horas en jornadas largas"
+      ],
+      "analysis": "Versace Pour Homme es el clásico mediterráneo por excelencia de la firma italiana. Mezcla limón brillante, neroli y bergamota con un corazón aromático de salvia y un fondo suave de almizcle y haba tonka ligera. Aunque dura entre 5 y 7 horas, es imbatible en días húmedos de verano donde los perfumes con ambroxan pesado pueden resultar excesivos.",
+      "queryES": "Versace Pour Homme 100 ml",
+      "queryUS": "Versace Pour Homme 3.4 oz"
+    },
+    {
+      "name": "Versace Bright Crystal",
+      "badge": "Top Mujer Fresco",
+      "bestFor": "Mujeres que prefieren florales luminosos de granada, peonía y almizcle limpio",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "90 ml / 200 ml (~2.000 sprays)",
+      "longevity": "5 a 7 horas",
+      "priceRange": "55 € – 90 €",
+      "keySpecs": [
+        "Notas: granada, yuzu, peonía, flor de loto, magnolia, almizcle y caoba",
+        "Frascos de 90 ml (~900 sprays) y 200 ml (~2.000 sprays)",
+        "~180 a 225 aplicaciones en 90 ml con 4–5 sprays",
+        "Aroma floral acuático ligero y muy femenino"
+      ],
+      "pros": [
+        "Fresco, limpio y sumamente fácil de llevar a diario",
+        "Ideal para primavera, verano y oficina",
+        "Si buscas más fijación, existe la versión Bright Crystal Absolu"
+      ],
+      "cons": [
+        "Proyección discreta a partir de la tercera hora",
+        "Poco indicado para noches frías de invierno"
+      ],
+      "analysis": "Versace Bright Crystal es el superventas femenino de la casa gracias a su carácter alegre y cristalino. La granada y el yuzu aportan un toque frutal ácido refrescante sobre un ramo suave de peonía y flor de loto. Rinde de 5 a 7 horas en piel hidratada y es una apuesta segura para regalar sin margen de error.",
+      "queryES": "Versace Bright Crystal 90 ml",
+      "queryUS": "Versace Bright Crystal 3 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-versace-200-ml-conviene",
+      "heading": "Por qué los frascos Versace de 200 ml son los más rentables de Amazon",
+      "level": 2,
+      "paragraphs": [
+        "Una ventaja clara de Versace frente a marcas como Dior o Chanel es que comercializa casi toda su gama estrella (Eros, Eros Flame, Dylan Blue, Pour Homme y Bright Crystal) en formato ahorro de 200 ml a precios muy ajustados.",
+        "Mientras un frasco de 100 ml suele rondar los 60 €–85 €, el de 200 ml aparece con frecuencia entre 80 € y 110 €: pagas apenas un 30 % más para llevarte el doble de mililitros (unos 2.000 sprays reales)."
+      ],
+      "bullets": [
+        "100 ml (~1.000 sprays): ideal si rotas entre muchos perfumes distintos.",
+        "200 ml (~2.000 sprays): reduce el costo por aplicación entre un 30 % y un 38 %.",
+        "Los atomizadores Versace entregan ~0,10 ml constantes en ambos tamaños."
+      ]
+    },
+    {
+      "id": "tabla-costo-por-aplicacion-versace",
+      "heading": "Tabla de rendimiento y costo real por aplicación",
+      "level": 2,
+      "paragraphs": [
+        "Calculamos el rendimiento tomando el formato estándar de 90–100 ml y la dosis recomendada para cada modelo según su concentración."
+      ],
+      "table": {
+        "caption": "Estimación de puestas totales y costo por aplicación en Amazon",
+        "headers": [
+          "Perfume Versace",
+          "Frasco / Sprays",
+          "Dosis recomendada",
+          "Puestas totales",
+          "Costo aprox. por puesta"
+        ],
+        "rows": [
+          [
+            "Versace Eros EDP",
+            "100 ml (~1.000)",
+            "4 sprays",
+            "250 puestas",
+            "0,28 € – 0,44 €"
+          ],
+          [
+            "Versace Eros Flame",
+            "100 ml (~1.000)",
+            "4 sprays",
+            "250 puestas",
+            "0,26 € – 0,42 €"
+          ],
+          [
+            "Versace Dylan Blue",
+            "100 ml (~1.000)",
+            "4 sprays",
+            "250 puestas",
+            "0,22 € – 0,36 €"
+          ],
+          [
+            "Versace Pour Homme",
+            "100 ml (~1.000)",
+            "5 sprays",
+            "200 puestas",
+            "0,24 € – 0,40 €"
+          ],
+          [
+            "Versace Bright Crystal",
+            "90 ml (~900)",
+            "4 sprays",
+            "225 puestas",
+            "0,24 € – 0,40 €"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencias-eros-edt-edp-parfum",
+      "heading": "Eros EDT vs. Eros EDP vs. Eros Flame: cuál elegir",
+      "level": 2,
+      "paragraphs": [
+        "Si dudas dentro de la familia Eros, el Eros EDP ofrece el mejor equilibrio general: conserva la menta y manzana del clásico EDT pero redondea la vainilla y logra entre 9 y 11 horas reales.",
+        "Eros Flame cambia el registro fresco por especias cálidas (pimienta negra y mandarina), siendo superior cuando bajan las temperaturas por debajo de los 15 °C."
+      ],
+      "callout": {
+        "label": "Versión femenina más duradera",
+        "text": "Si te encanta el aroma floral de Bright Crystal pero tu piel absorbe rápido los EDT, busca Bright Crystal Absolu (EDP) para ganar unas 2 horas extra de fijación."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al comprar tu perfume Versace en Amazon",
+    "paragraphs": [
+      "Si solo vas a tener un perfume masculino para todo el año, Versace Dylan Blue es la opción más inteligente: funciona en oficina, salidas informales y citas con un rendimiento sólido de 7 a 9 horas. Para climas muy cálidos o uso tras el gimnasio, Versace Pour Homme resulta más ligero y limpio.",
+      "Cuando buscas impacto nocturno, fiesta o citas con estela dulce y duradera, elige Versace Eros EDP para todo el año o Versace Eros Flame si vives en zonas frías.",
+      "En mujer, Versace Bright Crystal es un acierto seguro para uso diario primaveral y regalos gracias a su frescura floral limpia; además, su formato de 200 ml ofrece un ahorro notable si lo usas todos los días."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el perfume Versace que dura más horas?",
+      "answer": "Versace Eros EDP y Versace Eros Flame empatan en cabeza alcanzando entre 9 y 11 horas reales en piel hidratada, seguidos de Versace Dylan Blue con 7 a 9 horas."
+    },
+    {
+      "question": "¿Vale la pena comprar Versace en frasco de 200 ml?",
+      "answer": "Sí, siempre que sea tu perfume principal de uso frecuente. Suele costar apenas entre 20 € y 30 € más que el de 100 ml y duplica la cantidad de líquido hasta ~2.000 sprays."
+    },
+    {
+      "question": "¿Versace Dylan Blue se parece a Dior Sauvage?",
+      "answer": "Comparten el uso de ambroxan y frescor azul versátil, pero Dylan Blue es menos metálico y picante, con un toque mediterráneo de higo, pomelo e incienso suave y un precio mucho más bajo."
+    },
+    {
+      "question": "¿Versace Bright Crystal sirve para todo el año?",
+      "answer": "Sí, aunque brilla especialmente en primavera, verano y espacios cerrados con calefacción donde los perfumes dulces resultan pesados."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-perfumes-hombre-larga-duracion",
+    "dior-sauvage-eau-de-parfum-analisis-duracion-rendimiento",
+    "bleu-de-chanel-eau-de-parfum-analisis-opiniones",
+    "mejores-perfumes-mujer-elegantes-duraderos"
+  ]
+}

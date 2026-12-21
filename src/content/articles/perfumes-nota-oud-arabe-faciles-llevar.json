@@ -1,0 +1,300 @@
+{
+  "id": 81,
+  "slug": "perfumes-nota-oud-arabe-faciles-llevar",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "perfumes-arabes-hombre-y-mujer",
+  "title": "Perfumes con Nota de Oud Fáciles de Llevar en Amazon",
+  "metaDescription": "Selección de perfumes con madera de agar (oud) equilibrados con rosa, vainilla o azafrán ideales para iniciarse sin abrumar. Precios en Amazon.",
+  "primaryKeyword": "perfumes nota oud arabe faciles llevar",
+  "secondaryKeywords": [
+    "perfumes nota oud arabe faciles llevar precio",
+    "perfumes nota oud arabe faciles llevar duracion",
+    "perfumes nota oud arabe faciles llevar amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en perfumes nota oud arabe faciles llevar con modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Lattafa Bade'e Al Oud Oud for Glory",
+    "Swiss Arabian Shaghaf Oud",
+    "Lattafa Bade'e Al Oud Amethyst",
+    "Versace Oud Noir"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "Eau de Parfum",
+    "olfactoryFamily": "Amaderada Oud, Rosa y Especiada",
+    "longevityHours": "8 a 14 horas en piel",
+    "spraysRecommended": "2 a 3 pulverizaciones",
+    "bestSeason": "Otoño, Invierno y Noches Templadas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "8 min de lectura",
+  "wordCount": 1584,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores perfumes con nota de oud fáciles de llevar suavizan el carácter seco y resinoso de la madera de agar combinándola con rosa, praliné, vainilla, azafrán o cítricos occidentales. Para iniciarse sin abrumar destacan Versace Oud Noir (perfil limpio masculino), Lattafa Bade'e Al Oud Oud for Glory (azafrán y pachulí moderno), Lattafa Amethyst (oud con rosa aterciopelada) y Swiss Arabian Shaghaf Oud (oud dulce con praliné).",
+  "comparisonTable": {
+    "caption": "Comparativa de perfumes con oud accesibles en Amazon por perfil y duración",
+    "headers": [
+      "Marca / Modelo",
+      "Acompañante del oud",
+      "Duración en piel",
+      "Sprays / frasco aprox.",
+      "Nivel de oud"
+    ],
+    "rows": [
+      [
+        "Lattafa Bade'e Al Oud Oud for Glory",
+        "Azafrán, nuez moscada y pachulí",
+        "10 a 12 horas",
+        "1.000 sprays (100 ml)",
+        "Medio (moderno y especiado)"
+      ],
+      [
+        "Swiss Arabian Shaghaf Oud",
+        "Rosa, praliné y vainilla",
+        "11 a 14 horas",
+        "750 sprays (75 ml)",
+        "Medio-alto (dulce y cálido)"
+      ],
+      [
+        "Lattafa Bade'e Al Oud Amethyst",
+        "Rosa turca, pimienta rosa y ámbar",
+        "9 a 11 horas",
+        "1.000 sprays (100 ml)",
+        "Suave-medio (floral ambarado)"
+      ],
+      [
+        "Versace Oud Noir",
+        "Naranja amarga, neroli y especias",
+        "7 a 9 horas",
+        "1.000 sprays (100 ml)",
+        "Suave (estilo diseñador occidental)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lattafa Bade'e Al Oud Oud for Glory",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Iniciarse en el oud árabe moderno con un perfil especiado unisex elegante y muy duradero",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml (~1.000 sprays)",
+      "longevity": "10 a 12 horas",
+      "priceRange": "25 € – 38 €",
+      "keySpecs": [
+        "Notas: azafrán, nuez moscada, lavanda, madera de agar (oud), pachulí y almizcle",
+        "Frasco de 100 ml (~1.000 pulverizaciones)",
+        "Inspirado en perfumería nicho de alta gama sin matices animales",
+        "333 aplicaciones con 3 sprays por puesta"
+      ],
+      "pros": [
+        "Oud pulido y limpio sin olor medicinal ni establo",
+        "Duración de 10 a 12 horas por menos de 35 €",
+        "Costo por aplicación inferior a 0,12 €"
+      ],
+      "cons": [
+        "Los primeros diez minutos son muy especiados y secos",
+        "Demasiado denso para días de verano por encima de 26 °C"
+      ],
+      "analysis": "Lattafa Bade'e Al Oud Oud for Glory es la puerta de entrada más popular al oud contemporáneo. Prescinde por completo de los matices animálicos difíciles del oud tradicional y los sustituye por un acorde limpio de azafrán, nuez moscada, lavanda y pachulí terroso. En piel alcanza entre 10 y 12 horas continuas y en ropa permanece días. Con un frasco de 100 ml a un precio habitual inferior a 35 €, ofrece más de 330 aplicaciones usando 3 sprays.",
+      "queryES": "Lattafa Bade'e Al Oud Oud for Glory 100 ml",
+      "queryUS": "Lattafa Bade'e Al Oud Oud for Glory 3.4 oz"
+    },
+    {
+      "name": "Swiss Arabian Shaghaf Oud",
+      "badge": "Oud Dulce Adictivo",
+      "bestFor": "Amantes de los aromas gourmand cálidos que quieren probar el clásico combo árabe de rosa, praliné y oud",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "75 ml (~750 sprays)",
+      "longevity": "11 a 14 horas",
+      "priceRange": "30 € – 45 €",
+      "keySpecs": [
+        "Notas: azafrán, rosa, madera de agar (oud), praliné y vainilla",
+        "Solo necesita 2 sprays por aplicación",
+        "Frasco de 75 ml (~375 puestas reales)",
+        "Proyección potente en climas fríos"
+      ],
+      "pros": [
+        "El praliné y la vainilla suavizan por completo la sequedad del oud",
+        "Estela envolvente que genera muchísimos cumplidos en invierno",
+        "Rendimiento extremo de más de 12 horas en piel"
+      ],
+      "cons": [
+        "Si pasas de 3 sprays puede resultar empalagoso en interiores",
+        "Orientado estrictamente a clima frío o noches frescas"
+      ],
+      "analysis": "Swiss Arabian Shaghaf Oud demuestra por qué la combinación de rosa, oud y dulzor gourmand triunfa tanto en Europa y Latinoamérica. El azafrán inicial abre paso rápido a una rosa confitada envuelta en praliné cremoso y vainilla que domestica la madera de agar por completo. Su potencia es tal que basta con 2 pulverizaciones; así, el envase de 75 ml (~750 sprays) rinde unas 375 salidas nocturnas o invernales.",
+      "queryES": "Swiss Arabian Shaghaf Oud 75 ml",
+      "queryUS": "Swiss Arabian Shaghaf Oud 2.5 oz"
+    },
+    {
+      "name": "Lattafa Bade'e Al Oud Amethyst",
+      "badge": "Rosa y Oud Suave",
+      "bestFor": "Quienes buscan un perfume floral amaderado unisex con rosa aterciopelada y un oud muy discreto",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml (~1.000 sprays)",
+      "longevity": "9 a 11 horas",
+      "priceRange": "25 € – 38 €",
+      "keySpecs": [
+        "Notas: pimienta rosa, bergamota, rosa turca, jazmín, madera de agar, ámbar y vainilla",
+        "Frasco de 100 ml (~1.000 pulverizaciones)",
+        "Oud en segundo plano actuando como fijador amaderado",
+        "333 puestas con 3 sprays diarios"
+      ],
+      "pros": [
+        "El más floral y fácil de llevar del trío árabe económico",
+        "Transición suave y elegante sin aristas químicas",
+        "Excelente fijación de 9 a 11 horas por muy poco dinero"
+      ],
+      "cons": [
+        "Si buscas oud protagonista y oscuro, aquí manda la rosa",
+        "Botella pesada poco práctica para llevar en bolso"
+      ],
+      "analysis": "Lattafa Bade'e Al Oud Amethyst es perfecto si te intriga la perfumería árabe pero temes que el oud resulte demasiado masculino o medicinal. Aquí el verdadero protagonista es una rosa turca jugosa acompañada de pimienta rosa, ámbar y vainilla, mientras el oud aporta profundidad y fijación en la base. Con 3 sprays aguanta entre 9 y 11 horas, rindiendo más de 330 aplicaciones por frasco.",
+      "queryES": "Lattafa Bade'e Al Oud Amethyst 100 ml",
+      "queryUS": "Lattafa Bade'e Al Oud Amethyst 3.4 oz"
+    },
+    {
+      "name": "Versace Oud Noir",
+      "badge": "Estilo Occidental",
+      "bestFor": "Hombres acostumbrados a perfumes de diseñador que quieren un toque de oud limpio para traje o noche",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml (~1.000 sprays)",
+      "longevity": "7 a 9 horas",
+      "priceRange": "75 € – 105 €",
+      "keySpecs": [
+        "Notas: pimienta negra, naranja amarga, neroli, azafrán, cardamomo, oud y cuero suave",
+        "Frasco de 100 ml (~1.000 pulverizaciones)",
+        "Salida cítrica especiada muy familiar y elegante",
+        "250 a 333 aplicaciones según dosis"
+      ],
+      "pros": [
+        "Cero choque olfativo: se siente refinado y occidental desde el primer spray",
+        "Ideal para cenas formales, traje o noches de entretiempo",
+        "No satura espacios cerrados como otros ouds árabes"
+      ],
+      "cons": [
+        "Menor proyección y duración que Lattafa o Swiss Arabian",
+        "Precio más alto por ser casa de diseñador europea"
+      ],
+      "analysis": "Versace Pour Homme Oud Noir adapta la madera de agar al gusto occidental combinándola con naranja amarga, neroli, cardamomo y un cuero limpio y seco. En lugar de proyectar con fuerza agresiva, mantiene una burbuja distinguida durante 7 a 9 horas, ideal para entornos formales o cenas donde un oud árabe tradicional sería excesivo. El frasco de 100 ml rinde unas 250 a 333 puestas usando 3 o 4 sprays.",
+      "queryES": "Versace Oud Noir 100 ml",
+      "queryUS": "Versace Oud Noir 3.4 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-asusta-el-oud-y-como-elegir",
+      "heading": "Por qué el oud tiene fama de difícil y qué buscar para acertar",
+      "level": 2,
+      "paragraphs": [
+        "La madera de agar natural (oud) se forma cuando el árbol de aquilaria produce una resina oscura aromática para protegerse de un hongo. En su estado puro o en aceites árabes tradicionales, puede oler medicinal, ahumado, terroso o incluso ligeramente animal, algo chocante para quien viene de los perfumes frescos occidentales.",
+        "Sin embargo, la perfumería moderna utiliza acordes de oud sintéticos o fraccionados que conservan la elegancia amaderada y la fijación extrema eliminando los matices ásperos. Al mezclarlo con rosa, vainilla, praliné o cítricos, el resultado se vuelve cálido, lujoso y muy fácil de disfrutar."
+      ],
+      "bullets": [
+        "Oud + Rosa / Praliné: suaviza la madera con dulzor aterciopelado (Shaghaf Oud, Amethyst).",
+        "Oud + Azafrán / Pachulí: perfil especiado seco y elegante (Oud for Glory).",
+        "Oud + Cítricos / Cuero limpio: estilo occidental discreto para traje (Versace Oud Noir)."
+      ]
+    },
+    {
+      "id": "dosificacion-en-perfumes-de-oud",
+      "heading": "Cómo dosificar un perfume con oud sin saturar a nadie",
+      "level": 2,
+      "paragraphs": [
+        "La regla más importante al estrenar un perfume árabe con oud es resistir la tentación de aplicar cinco o seis sprays como harías con una colonia fresca. Las moléculas amaderadas y resinosas tienen una densidad enorme y siguen proyectando horas después de que tu nariz se haya acostumbrado a ellas.",
+        "Empieza siempre con dos pulverizaciones —una detrás de cada oreja o en el cuello y el pecho bajo la camisa— y evalúa cómo evoluciona durante la primera hora antes de añadir una tercera."
+      ],
+      "callout": {
+        "label": "Regla de oro para el oud",
+        "text": "Si te aplicas el perfume quince minutos antes de salir y te parece suave, no vuelvas a atomizar; el calor corporal en espacios cerrados multiplicará su proyección en veinte minutos."
+      }
+    },
+    {
+      "id": "rendimiento-y-costo-por-puesta-oud",
+      "heading": "Comparativa de rendimiento y costo por aplicación",
+      "level": 2,
+      "paragraphs": [
+        "Gracias a su alta concentración y baja dosis recomendada, los perfumes con oud ofrecen uno de los mejores rendimientos económicos de toda la perfumería en Amazon."
+      ],
+      "table": {
+        "caption": "Puestas totales y costo estimado por aplicación en perfumes con oud",
+        "headers": [
+          "Perfume",
+          "Frasco / Sprays",
+          "Dosis recomendada",
+          "Puestas totales",
+          "Costo aprox. / puesta"
+        ],
+        "rows": [
+          [
+            "Lattafa Oud for Glory",
+            "100 ml (~1.000 sprays)",
+            "3 sprays",
+            "333 puestas",
+            "0,08 € – 0,11 €"
+          ],
+          [
+            "Swiss Arabian Shaghaf Oud",
+            "75 ml (~750 sprays)",
+            "2 sprays",
+            "375 puestas",
+            "0,08 € – 0,12 €"
+          ],
+          [
+            "Lattafa Amethyst",
+            "100 ml (~1.000 sprays)",
+            "3 sprays",
+            "333 puestas",
+            "0,08 € – 0,11 €"
+          ],
+          [
+            "Versace Oud Noir",
+            "100 ml (~1.000 sprays)",
+            "4 sprays",
+            "250 puestas",
+            "0,30 € – 0,42 €"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál perfume con oud elegir según tu punto de partida",
+    "paragraphs": [
+      "Si nunca has tenido un perfume con oud y buscas la transición más suave posible desde la perfumería europea tradicional, Versace Oud Noir es la opción más segura y elegante para usar con camisa o traje.",
+      "Si quieres experimentar la potencia y el lujo de la perfumería árabe gastando menos de 40 €, elige Lattafa Bade'e Al Oud Oud for Glory para un perfil especiado moderno, Lattafa Amethyst si te atraen las fragancias florales de rosa, o Swiss Arabian Shaghaf Oud si te encantan los aromas dulces con vainilla y praliné.",
+      "Reserva estas fragancias para tardes frescas, noches, otoño e invierno: con dos o tres sprays tendrás presencia asegurada durante toda la jornada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Huelen a medicina o a establo estos perfumes con oud?",
+      "answer": "No. Los cuatro modelos seleccionados utilizan acordes de oud modernos y pulidos, suavizados con azafrán, rosa, vainilla o cítricos para resultar agradables desde el primer minuto."
+    },
+    {
+      "question": "¿Cuál es el mejor perfume árabe con oud para mujer?",
+      "answer": "Lattafa Bade'e Al Oud Amethyst (rosa turca y ámbar) y Swiss Arabian Shaghaf Oud (rosa, praliné y vainilla) son unisex, pero funcionan de maravilla en público femenino."
+    },
+    {
+      "question": "¿Se pueden usar perfumes con oud en verano?",
+      "answer": "En general pertenecen al otoño e invierno. La única excepción razonable de esta lista es Versace Oud Noir usado de noche con un máximo de 2 sprays."
+    },
+    {
+      "question": "¿Por qué los perfumes de Lattafa y Swiss Arabian duran tanto siendo baratos?",
+      "answer": "Porque la perfumería de Oriente Medio emplea bases densas de resinas, maderas y almizcles de evaporación muy lenta, reduciendo costos en campañas publicitarias de lujo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-perfumes-arabes-hombre-amazon",
+    "mejores-perfumes-arabes-mujer-amazon",
+    "lattafa-khamrah-perfume-arabe-analisis-duracion",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

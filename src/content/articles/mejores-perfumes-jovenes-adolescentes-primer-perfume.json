@@ -1,0 +1,278 @@
+{
+  "id": 69,
+  "slug": "mejores-perfumes-jovenes-adolescentes-primer-perfume",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "perfumes-economicos-y-calidad-precio",
+  "title": "Mejores Perfumes para Jóvenes y Primer Perfume Original",
+  "metaDescription": "Selección versátil, moderna y económica de perfumes para universidad y salidas juveniles con gran aceptación. Incluye tabla comparativa y precios en Amazon.",
+  "primaryKeyword": "mejores perfumes jovenes adolescentes",
+  "secondaryKeywords": [
+    "mejores perfumes jovenes adolescentes precio",
+    "mejores perfumes jovenes adolescentes duracion",
+    "mejores perfumes jovenes adolescentes amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (top-ranking) centrada en mejores perfumes jovenes adolescentes con modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Afnan 9pm",
+    "Versace Dylan Blue",
+    "Ariana Grande Cloud",
+    "Paco Rabanne Invictus",
+    "Carolina Herrera 212 VIP Rosé"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "EDT / EDP",
+    "olfactoryFamily": "Dulce Vainilla, Azul Fresca y Floral Frutal",
+    "longevityHours": "7 a 11 horas en piel",
+    "spraysRecommended": "3 a 4 pulverizaciones",
+    "bestSeason": "Todo el año (según modelo)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "8 min de lectura",
+  "wordCount": 1583,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores perfumes para jóvenes y primer frasco original combinan aromas modernos de fácil aceptación, buena fijación para instituto o universidad y precios contenidos en Amazon. En perfiles masculinos destacan Versace Dylan Blue (diario) y Afnan 9pm (noches); en femeninos lideran Ariana Grande Cloud y Carolina Herrera 212 VIP Rosé.",
+  "comparisonTable": {
+    "caption": "Comparativa de duración, sprays por frasco y costo por aplicación en perfumes juveniles",
+    "headers": [
+      "Perfume",
+      "Público / Ocasión",
+      "Duración en piel",
+      "Sprays recomendados",
+      "Costo aprox. por puesta"
+    ],
+    "rows": [
+      [
+        "Afnan 9pm EDP",
+        "Chico / Fiesta y noches",
+        "9 a 11 horas",
+        "3 sprays",
+        "0,08 € – 0,11 €"
+      ],
+      [
+        "Versace Dylan Blue EDT",
+        "Chico / Instituto y diario",
+        "7 a 9 horas",
+        "3 a 4 sprays",
+        "0,18 € – 0,25 €"
+      ],
+      [
+        "Ariana Grande Cloud EDP",
+        "Chica / Diario y universidad",
+        "7 a 9 horas",
+        "3 a 4 sprays",
+        "0,16 € – 0,22 €"
+      ],
+      [
+        "Paco Rabanne Invictus EDT",
+        "Chico / Deporte y salidas",
+        "7 a 8 horas",
+        "3 a 4 sprays",
+        "0,24 € – 0,32 €"
+      ],
+      [
+        "CH 212 VIP Rosé EDP",
+        "Chica / Fiestas y tardes",
+        "7 a 9 horas",
+        "3 sprays",
+        "0,26 € – 0,35 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Versace Dylan Blue Pour Homme",
+      "badge": "Mejor Primer Perfume Chico",
+      "bestFor": "Uso diario en clases, gimnasio y salidas de fin de semana durante los doce meses del año",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "100 ml / 200 ml",
+      "longevity": "7 a 9 horas",
+      "priceRange": "50 € – 72 € (100 ml)",
+      "keySpecs": [
+        "Notas: bergamota, pomelo, hojas de higuera, ambroxan, pimienta negra e incienso",
+        "~1.000 pulverizaciones en 100 ml (también disponible en 200 ml muy económico)",
+        "Aroma azul limpio y masculino sin resultar anticuado"
+      ],
+      "pros": [
+        "Versatilidad total: sirve para mañanas de clase y cenas informales",
+        "Precio muy inferior al de Dior Sauvage o Bleu de Chanel con gran rendimiento"
+      ],
+      "cons": [
+        "El toque de incienso en el secado puede sentirse algo serio para menores de 15 años"
+      ],
+      "analysis": "Versace Dylan Blue es probablemente la compra más inteligente como primer perfume masculino original. Ofrece esa frescura limpia de gel de ducha premium basada en bergamota y ambroxan, pero añade pimienta negra e incienso suave para aguantar entre 7 y 9 horas en piel. Con 3 o 4 sprays cubre toda la jornada académica, y su formato de 100 ml (o 200 ml en oferta) deja un costo por aplicación muy por debajo de la media de diseñador.",
+      "queryES": "Versace Dylan Blue 100 ml",
+      "queryUS": "Versace Dylan Blue 3.4 oz"
+    },
+    {
+      "name": "Afnan 9pm Eau de Parfum",
+      "badge": "Rey de la Noche Económico",
+      "bestFor": "Salidas nocturnas, fiestas, discotecas y citas en clima fresco con presupuesto ajustado",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml (~1.000 sprays)",
+      "longevity": "9 a 11 horas",
+      "priceRange": "25 € – 35 € (100 ml)",
+      "keySpecs": [
+        "Notas: manzana, canela, lavanda silvestre, flor de azahar, vainilla y haba tonka",
+        "Rendimiento nocturno potente con solo 3 sprays",
+        "Alternativa juvenil inspirada en JPG Ultra Male por una tercera parte del precio"
+      ],
+      "pros": [
+        "Proyección enorme y gran fijación en piel y sudaderas",
+        "Costo por puesta inferior a 0,11 € en Amazon"
+      ],
+      "cons": [
+        "Demasiado dulce para usar en aulas pequeñas con calor"
+      ],
+      "analysis": "Afnan 9pm se ha convertido en un fenómeno entre jóvenes universitarios por una razón sencilla: combina una salida dulce de manzana y canela con un fondo adictivo de vainilla y haba tonka que dura toda la noche por menos de 35 €. Con 3 pulverizaciones proyecta con fuerza durante tres horas y sigue fijado al despertar. Conviene reservarlo para la tarde-noche o días fríos para no saturar en clase.",
+      "queryES": "Afnan 9pm 100 ml",
+      "queryUS": "Afnan 9pm 3.4 oz"
+    },
+    {
+      "name": "Ariana Grande Cloud Eau de Parfum",
+      "badge": "Mejor Primer Perfume Chica",
+      "bestFor": "Universidad, uso diario y amantes de los aromas dulces cremosos con aire moderno",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 100 ml",
+      "longevity": "7 a 9 horas",
+      "priceRange": "42 € – 60 € (100 ml)",
+      "keySpecs": [
+        "Notas: lavanda, pera, bergamota, crema batida, praliné, coco y almizcle",
+        "~1.000 sprays en el frasco de 100 ml",
+        "Comparte aire etéreo y dulce con fragancias nicho mucho más caras"
+      ],
+      "pros": [
+        "Aroma muy agradable y nada estridente para uso diario",
+        "Excelente fijación en ropa y bufandas por debajo de 60 €"
+      ],
+      "cons": [
+        "La base de coco y crema batida puede cansar si se sobreaplica en agosto"
+      ],
+      "analysis": "Ariana Grande Cloud supera con creces la calidad media de los perfumes de celebridad. Su mezcla de pera, lavanda suave, crema batida y maderas almizcladas logra un dulzor esponjoso y limpio que gusta muchísimo en entornos juveniles. Dura entre 7 y 9 horas en piel con 3 o 4 sprays, rindiendo unas 280 aplicaciones en el formato de 100 ml.",
+      "queryES": "Ariana Grande Cloud 100 ml",
+      "queryUS": "Ariana Grande Cloud 3.4 oz"
+    },
+    {
+      "name": "Paco Rabanne Invictus Eau de Toilette",
+      "badge": "Clásico Juvenil Deportivo",
+      "bestFor": "Chicos activos que buscan frescor marino dulce y energía para el día a día y deporte",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "100 ml / 200 ml",
+      "longevity": "7 a 8 horas",
+      "priceRange": "65 € – 88 € (100 ml)",
+      "keySpecs": [
+        "Notas: pomelo, notas marinas, laurel, jazmín, madera de guayaco y ámbar gris",
+        "Frasco trofeo icónico de 100 ml (~1.000 pulverizaciones)",
+        "Equilibrio entre acorde acuático fresco y fondo dulce juvenil"
+      ],
+      "pros": [
+        "Fácil de entender y gustar desde el primer spray",
+        "Funciona bien en primavera, verano y entrenamientos"
+      ],
+      "cons": [
+        "Muy extendido y con un precio superior a alternativas como Dylan Blue"
+      ],
+      "analysis": "Invictus EDT lleva años siendo uno de los primeros perfumes de diseñador más regalados a adolescentes y jóvenes. Combina un arranque marino y cítrico chispeante con laurel aromático y un secado dulce de ámbar gris que aguanta fácilmente 7 a 8 horas con 3 o 4 pulverizaciones. Es directo, energético y muy fácil de llevar.",
+      "queryES": "Paco Rabanne Invictus 100 ml",
+      "queryUS": "Paco Rabanne Invictus 3.4 oz"
+    },
+    {
+      "name": "Carolina Herrera 212 VIP Rosé Eau de Parfum",
+      "badge": "Fiesta y Elegancia Joven",
+      "bestFor": "Salidas de tarde-noche, cumpleaños y chicas que prefieren un floral frutal chispeante sin exceso de vainilla",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 80 ml / 125 ml",
+      "longevity": "7 a 9 horas",
+      "priceRange": "65 € – 92 € (80 ml)",
+      "keySpecs": [
+        "Notas: champán rosado, pimienta rosa, flor de melocotonero, rosa y almizcle blanco",
+        "Formato de 80 ml (~800 sprays) o 125 ml (~1.250 sprays)",
+        "Perfil alegre, femenino y chispeante"
+      ],
+      "pros": [
+        "Menos empalagoso que los perfumes puramente gourmand",
+        "Buena estela durante las primeras 3 horas con 3 sprays"
+      ],
+      "cons": [
+        "El formato de 80 ml tiene menor volumen que el estándar de 100 ml"
+      ],
+      "analysis": "212 VIP Rosé aporta un toque festivo y luminoso gracias a su acorde burbujeante de champán rosado, flor de melocotón y almizcle limpio. Resulta ideal para chicas jóvenes que buscan un perfume original con presencia para salir o ir a clase sin caer en el olor típico a caramelo. Sus 3 sprays diarios rinden cerca de 265 aplicaciones en el envase de 80 ml.",
+      "queryES": "Carolina Herrera 212 VIP Rose 80 ml",
+      "queryUS": "Carolina Herrera 212 VIP Rose 2.7 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-elegir-primer-perfume-original",
+      "heading": "Qué buscar en un primer perfume original (y qué errores evitar)",
+      "level": 2,
+      "paragraphs": [
+        "Al pasar de colonias de supermercado o desodorantes corporales a un primer perfume original, el error más frecuente es comprar guiado solo por la moda nocturna sin pensar en el uso diario. Un extracto muy dulce o especiado puede resultar agobiante en un aula cerrada a las ocho de la mañana.",
+        "Lo más inteligente es elegir una fragancia versátil para todo el año (como Versace Dylan Blue o Ariana Grande Cloud) o dividir el presupuesto en dos opciones económicas: una fresca para clase y una más dulce para el fin de semana."
+      ],
+      "bullets": [
+        "Versatilidad: busca aromas limpios, frutales o amaderados suaves si solo tendrás un frasco.",
+        "Tamaño lógico: 100 ml dura unos 9–11 meses con uso diario; 50 ml es ideal si prefieres cambiar pronto.",
+        "Dosificación: en aulas o transporte público, 3 sprays son más que suficientes."
+      ]
+    },
+    {
+      "id": "presupuesto-y-costo-por-uso-estudiante",
+      "heading": "Cómo sacar el máximo partido a un presupuesto de estudiante",
+      "level": 2,
+      "paragraphs": [
+        "El precio de etiqueta de un frasco no refleja siempre su costo real. Un perfume barato de 15 € que desaparece en dos horas obliga a reaplicar 8 sprays al día y se agota en tres meses. En cambio, un Eau de Parfum como Afnan 9pm (30 €) o Dylan Blue (55 €) aguanta toda la jornada con 3 sprays y dura casi un año completo."
+      ],
+      "callout": {
+        "label": "Truco para que dure toda la jornada escolar",
+        "text": "Aplica 2 sprays en el cuello tras hidratar la piel y 1 spray sobre la camiseta o sudadera a 15 cm de distancia. La tela retiene el aroma hasta el final de la tarde sin necesidad de llevar el frasco de vidrio en la mochila."
+      }
+    },
+    {
+      "id": "reglas-etiqueta-aulas-y-salidas",
+      "heading": "Cuántos sprays usar en clase, gimnasio y salidas nocturnas",
+      "level": 2,
+      "paragraphs": [
+        "Aprender a dosificar marca la diferencia entre oler bien y saturar el ambiente. Para clases o biblioteca, mantente en 2 o 3 pulverizaciones en puntos cubiertos por la ropa. En salidas al aire libre o fiestas nocturnas de fin de semana puedes subir a 4 sprays en cuello y muñecas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida de compra según tu estilo y presupuesto",
+    "paragraphs": [
+      "Si buscas un regalo seguro para chico que sirva para todo el año, Versace Dylan Blue (100 ml) equilibra frescor, duración y precio como pocos. Si el presupuesto es inferior a 35 € y el objetivo son las salidas nocturnas, Afnan 9pm es imbatible.",
+      "Para chica, Ariana Grande Cloud (100 ml) ofrece un dulzor moderno y duradero para diario por debajo de 60 €, mientras que Carolina Herrera 212 VIP Rosé brilla cuando se busca un toque floral más chispeante y festivo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el mejor primer perfume de marca para un adolescente?",
+      "answer": "En chico, Versace Dylan Blue EDT destaca por su versatilidad diaria y precio razonable. En chica, Ariana Grande Cloud EDP combina un aroma moderno muy aceptado con gran duración."
+    },
+    {
+      "question": "¿Cuántos sprays debe ponerse un joven para ir al instituto o universidad?",
+      "answer": "Entre 2 y 3 pulverizaciones es la medida ideal para oler limpio y agradable en clase sin molestar a los compañeros de pupitre."
+    },
+    {
+      "question": "¿Es mejor empezar por un frasco de 50 ml o de 100 ml?",
+      "answer": "Si ya has probado el aroma y sabes que te gusta, el de 100 ml reduce el costo por mililitro entre un 25 % y un 35 %. Si compras a ciegas, 50 ml implica menor riesgo."
+    },
+    {
+      "question": "¿Afnan 9pm sirve para todos los días en verano?",
+      "answer": "No es lo ideal. Su combinación intensa de vainilla, manzana y canela rinde mucho mejor por la noche o en otoño e invierno."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-perfumes-economicos-hombre-calidad-precio",
+    "nautica-voyage-eau-de-toilette-analisis-calidad-precio",
+    "mejores-perfumes-economicos-mujer-amazon",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

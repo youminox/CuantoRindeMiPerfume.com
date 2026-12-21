@@ -1,0 +1,281 @@
+{
+  "id": 235,
+  "slug": "lattafa-fakhar-black-hombre-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "perfumes-arabes-hombre-y-mujer",
+  "title": "Lattafa Fakhar Black: Análisis Fresco-Dulce para Diario",
+  "metaDescription": "Manzana, jengibre, salvia y haba tonka a precio imbatible: longevidad real, sprays por sesión y comparativa con YSL Y EDP. Precios en Amazon.",
+  "primaryKeyword": "lattafa fakhar black opiniones duracion",
+  "secondaryKeywords": [
+    "lattafa fakhar black opiniones duracion precio",
+    "lattafa fakhar black opiniones duracion duracion",
+    "lattafa fakhar black opiniones duracion amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en lattafa fakhar black opiniones duracion con modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Lattafa Fakhar Black",
+    "Yves Saint Laurent Y EDP",
+    "Lattafa Ramz Silver"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "Eau de Parfum",
+    "olfactoryFamily": "Aromática Fougère Fresco-Dulce",
+    "longevityHours": "6 a 8 horas en piel",
+    "spraysRecommended": "5 a 6 pulverizaciones",
+    "bestSeason": "Primavera, Verano templado y Otoño"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "8 min de lectura",
+  "wordCount": 1533,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Lattafa Fakhar Black ofrece una duración real de 6 a 8 horas en piel y hasta 12 horas en ropa con un perfil fresco-dulce de manzana verde, jengibre, salvia y haba tonka muy cercano a Yves Saint Laurent Y EDP. Su frasco de 100 ml (~1.000 sprays) cuesta entre 22 € y 30 € en Amazon, lo que permite usar 5 o 6 sprays diarios a un costo mínimo de unos 0,14 € por puesta.",
+  "comparisonTable": {
+    "caption": "Lattafa Fakhar Black frente a YSL Y EDP y otras opciones árabes en Amazon",
+    "headers": [
+      "Perfume",
+      "Concentración",
+      "Duración en piel",
+      "Sprays recomendados",
+      "Costo relativo por puesta"
+    ],
+    "rows": [
+      [
+        "Lattafa Fakhar Black",
+        "Eau de Parfum",
+        "6 a 8 horas",
+        "5 a 6 sprays",
+        "Muy Bajo (~0,14 €)"
+      ],
+      [
+        "Yves Saint Laurent Y EDP",
+        "Eau de Parfum",
+        "8 a 10 horas",
+        "4 sprays",
+        "Alto (~0,44 €)"
+      ],
+      [
+        "Lattafa Ramz Silver",
+        "Eau de Parfum",
+        "8 a 10 horas",
+        "4 sprays",
+        "Muy Bajo (~0,10 €)"
+      ],
+      [
+        "Armaf Odyssey Mega",
+        "Eau de Parfum",
+        "7 a 8 horas",
+        "4 a 5 sprays",
+        "Bajo (~0,16 €)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lattafa Fakhar Black",
+      "badge": "Análisis Principal",
+      "bestFor": "Uso diario en oficina, universidad y salidas casuales buscando el ADN de YSL Y EDP por una cuarta parte de su precio",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml",
+      "longevity": "6 a 8 horas",
+      "priceRange": "22 € – 32 €",
+      "keySpecs": [
+        "Notas de salida: manzana verde, bergamota y jengibre fresco",
+        "Corazón y fondo: lavanda, salvia, bayas de enebro, haba tonka, ámbar y cedro",
+        "Frasco de 100 ml con ~1.000 pulverizaciones reales (~165 a 200 puestas)",
+        "Presentación con cuerpo metálico plateado y negro de tacto sólido"
+      ],
+      "pros": [
+        "Relación calidad-precio sobresaliente para uso diario sin preocuparse por gastar sprays",
+        "Similitud olfativa muy alta (en torno al 85–90 %) en el secado respecto a YSL Y EDP"
+      ],
+      "cons": [
+        "Proyección inicial más corta que el original francés: requiere 5–6 sprays",
+        "La salida de manzana resulta ligeramente más sintética durante los primeros 10 minutos"
+      ],
+      "analysis": "Lattafa Fakhar Black es uno de los perfumes árabes más equilibrados para quien no quiere aromas orientales pesados ni inciensos densos. Desde el primer minuto combina manzana crujiente, bergamota y un jengibre limpio que abre paso a un corazón aromático de salvia y lavanda muy fácil de llevar en entornos cerrados. En piel alcanza entre 6 y 8 horas sólidas tras un par de semanas de reposo desde la primera atomización, y su bajo precio por mililitro permite reaplicar sin remordimientos.",
+      "queryES": "Lattafa Fakhar Black 100 ml",
+      "queryUS": "Lattafa Fakhar Black 3.4 oz"
+    },
+    {
+      "name": "Yves Saint Laurent Y EDP",
+      "badge": "Referencia Original",
+      "bestFor": "Quienes buscan mayor refinamiento en la salida de manzana-salvia y 9 horas reales con menos sprays",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml",
+      "longevity": "8 a 10 horas",
+      "priceRange": "95 € – 120 €",
+      "keySpecs": [
+        "Perfumista: Dominique Ropion",
+        "Mayor concentración de ambroxan y geranio limpio que potencia la estela",
+        "Frasco de 100 ml (~1.000 sprays); rinde ~250 puestas con 4 sprays"
+      ],
+      "pros": [
+        "Salida más natural, pulida y chispeante desde el segundo uno",
+        "Proyecta con más autoridad durante las primeras 3 horas con solo 4 sprays"
+      ],
+      "cons": [
+        "Cuesta entre tres y cuatro veces más que Lattafa Fakhar Black"
+      ],
+      "analysis": "Yves Saint Laurent Y EDP sigue siendo el estándar en proyección y limpieza dentro de esta familia olfativa. Donde Fakhar Black se asienta más rápido cerca de la piel y enfatiza el haba tonka dulce, YSL Y EDP mantiene una estela vibrante y metálica durante horas con menos atomizaciones. Es la compra superior si el presupuesto no es un límite.",
+      "queryES": "Yves Saint Laurent Y Eau de Parfum 100 ml",
+      "queryUS": "Yves Saint Laurent Y Eau de Parfum 3.3 oz"
+    },
+    {
+      "name": "Lattafa Ramz Silver",
+      "badge": "Alternativa Nocturna",
+      "bestFor": "Salidas de noche, citas y clima fresco con un perfil más dulce de pera, vainilla y menta",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml",
+      "longevity": "8 a 10 horas",
+      "priceRange": "20 € – 28 €",
+      "keySpecs": [
+        "Notas de pera, bergamota, menta, lavanda, cardamomo y vainilla negra",
+        "Inspirado en Jean Paul Gaultier Ultra Male",
+        "Frasco de 100 ml (~1.000 sprays reales)"
+      ],
+      "pros": [
+        "Mayor potencia y duración nocturna que Fakhar Black por un precio similar",
+        "Excelente acogida en fiestas y temperaturas frescas"
+      ],
+      "cons": [
+        "Demasiado dulce para calor veraniego o jornadas serias de oficina"
+      ],
+      "analysis": "Si dudas dentro del catálogo económico de Lattafa, Ramz Silver es el complemento opuesto a Fakhar Black. Mientras Fakhar Black apuesta por la limpieza diurna de salvia y manzana verde, Ramz Silver entrega un dulzor avainillado y afrutado de pera pensado para la noche y el frío, superando las 8 horas en piel con facilidad.",
+      "queryES": "Lattafa Ramz Silver 100 ml",
+      "queryUS": "Lattafa Ramz Silver 3.4 oz"
+    },
+    {
+      "name": "Armaf Odyssey Mega",
+      "badge": "Rival Directo",
+      "bestFor": "Otro inspirado en YSL Y EDP con un punto ligeramente más fresco y cítrico",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml",
+      "longevity": "7 a 8 horas",
+      "priceRange": "28 € – 38 €",
+      "keySpecs": [
+        "Notas de naranja, bergamota, jengibre, salvia, piña, vetiver y tonka",
+        "Frasco de 100 ml (~1.000 sprays)",
+        "Proyección algo más marcada en la primera hora que Fakhar Black"
+      ],
+      "pros": [
+        "Muy buena fijación y salida vibrante de jengibre y cítricos",
+        "Equilibrio fresco que funciona bien en días cálidos"
+      ],
+      "cons": [
+        "Suele costar unos 6 a 10 € más que Fakhar Black según oferta"
+      ],
+      "analysis": "Armaf Odyssey Mega compite cara a cara con Lattafa Fakhar Black por el mismo público que busca el estilo de YSL Y EDP. Armaf aporta una salida algo más cítrica y energética con piña y naranja, mientras Fakhar Black resulta un poco más cremoso y redondeado en el secado de haba tonka.",
+      "queryES": "Armaf Odyssey Mega 100 ml",
+      "queryUS": "Armaf Odyssey Mega 3.4 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "evolucion-olfativa-fakhar-black",
+      "heading": "Evolución de Lattafa Fakhar Black: de la manzana fresca al fondo de tonka",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios compran Fakhar Black esperando una réplica exacta desde el primer segundo y conviene matizar cómo evoluciona. Al atomizar, se percibe una ráfaga dulce-fresca de manzana verde, bergamota y un jengibre picante ligero que dura unos 15 minutos.",
+        "Pasada esa fase inicial, entra en escena la parte más lograda del perfume: una combinación limpia de lavanda, salvia y bayas de enebro con un fondo cálido de haba tonka, ámbar y cedro. Es justo ahí, entre la primera y la sexta hora, donde más recuerda al perfil azul moderno de YSL Y EDP."
+      ],
+      "bullets": [
+        "Salida (0 a 20 min): manzana verde jugosa, bergamota y jengibre.",
+        "Corazón (20 min a 3 h): salvia aromática, lavanda, geranio y enebro.",
+        "Fondo (3 h a 8 h): haba tonka cremosa, ámbar y madera de cedro."
+      ]
+    },
+    {
+      "id": "rendimiento-sprays-y-maceracion",
+      "heading": "Cuántas horas dura, sprays recomendados y efecto del reposo",
+      "level": 2,
+      "paragraphs": [
+        "Con un frasco estándar de 100 ml que dispensa unos 0,10 ml por pulsación, Fakhar Black entrega alrededor de 1.000 sprays reales. Para lograr una proyección notable durante las primeras dos horas y sostener el aroma hasta completar la jornada laboral, la dosis óptima es de 5 a 6 pulverizaciones (3 en piel y 2 o 3 en ropa).",
+        "Como ocurre con varios lanzamientos árabes recientes, los lotes recién embotellados pueden sentirse algo alcohólicos y durar unas 5 horas el primer día. Tras realizar 5 o 6 sprays iniciales y dejar el frasco en un armario oscuro durante tres semanas, la fijación suele estabilizarse en 7 u 8 horas en piel."
+      ],
+      "table": {
+        "caption": "Comparativa de rendimiento real y costo por uso de Lattafa Fakhar Black",
+        "headers": [
+          "Escenario de uso",
+          "Sprays recomendados",
+          "Puestas en 100 ml",
+          "Duración en piel",
+          "Estela percibida"
+        ],
+        "rows": [
+          [
+            "Oficina / clima cerrado",
+            "4 sprays",
+            "250 puestas",
+            "6 a 7 horas",
+            "Moderada (1 metro)"
+          ],
+          [
+            "Uso diario general",
+            "5 a 6 sprays",
+            "166 a 200 puestas",
+            "7 a 8 horas",
+            "Media-Alta (1,5 metros)"
+          ],
+          [
+            "Aire libre / noche templada",
+            "7 sprays (incluyendo ropa)",
+            "142 puestas",
+            "8+ horas (12 h en tela)",
+            "Alta las primeras 2 h"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "clima-y-ocasiones-ideales",
+      "heading": "Cuándo conviene usar Lattafa Fakhar Black y cuándo no",
+      "level": 2,
+      "paragraphs": [
+        "Su perfil fresco-dulce lo convierte en un comodín de tres estaciones: primavera, otoño y noches de verano. En días de calor extremo por encima de los 33 °C, el dulzor del haba tonka puede sentirse algo denso si te pasas de 6 sprays; en invierno frío funciona bien en interiores calefactados, aunque al aire libre le falta peso frente a perfumes especiados como Lattafa Khamrah o Asad."
+      ],
+      "callout": {
+        "label": "Consejo para duplicar su presencia",
+        "text": "Aplica dos de tus cinco sprays sobre los hombros de la camiseta o camisa. El algodón retiene la nota de salvia y haba tonka durante más de 12 horas, compensando la proyección moderada en piel seca."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: ¿merece la pena Lattafa Fakhar Black?",
+    "paragraphs": [
+      "Si buscas un perfume masculino moderno, limpio y con un toque dulce para usar a diario sin gastar 100 €, Lattafa Fakhar Black es una compra redonda por debajo de 30 € en Amazon. No iguala el brillo ni la potencia de YSL Y EDP durante las primeras dos horas, pero ofrece cerca del 85 % de la experiencia olfativa a una cuarta parte del costo.",
+      "Solo conviene pagar el salto hacia YSL Y EDP si quieres la máxima proyección con 3 o 4 sprays en ocasiones especiales, o decantarte por Lattafa Ramz Silver si tu prioridad son las noches frías y los aromas más dulces."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto dura realmente Lattafa Fakhar Black en la piel?",
+      "answer": "En piel hidratada dura entre 6 y 8 horas reales, proyectando con claridad durante las primeras 2 horas. En ropa supera fácilmente las 12 horas."
+    },
+    {
+      "question": "¿A qué perfume se parece Lattafa Fakhar Black?",
+      "answer": "Está claramente inspirado en Yves Saint Laurent Y Eau de Parfum, compartiendo el contraste entre manzana verde, jengibre, salvia aromática y un fondo dulce de haba tonka y maderas."
+    },
+    {
+      "question": "¿Cuántos sprays de Lattafa Fakhar Black se deben aplicar?",
+      "answer": "Para uso diario se recomiendan entre 5 y 6 pulverizaciones repartidas entre cuello, nuca y parte superior de la ropa. En oficina cerrada puedes bajar a 4 sprays."
+    },
+    {
+      "question": "¿Es cierto que Lattafa Fakhar Black mejora después de abrirlo?",
+      "answer": "Sí. Dejar reposar el frasco en un lugar fresco y oscuro durante 2 a 4 semanas tras las primeras atomizaciones suaviza la salida alcohólica y mejora la cohesión y fijación de las notas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-perfumes-arabes-hombre-amazon",
+    "mejores-perfumes-arabes-mujer-amazon",
+    "lattafa-khamrah-perfume-arabe-analisis-duracion",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

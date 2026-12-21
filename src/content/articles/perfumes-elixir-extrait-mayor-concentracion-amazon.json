@@ -1,0 +1,339 @@
+{
+  "id": 10,
+  "slug": "perfumes-elixir-extrait-mayor-concentracion-amazon",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "concentraciones-familias-olfativas-y-lujo",
+  "title": "Perfumes Elixir y Extrait de Parfum en Amazon: Máxima Fijación",
+  "metaDescription": "Selección de fragancias en concentración Elixir y Extrait que requieren solo 2 sprays por puesta para durar más de 12 horas. Precios en Amazon.",
+  "primaryKeyword": "perfumes elixir extrait mayor concentracion",
+  "secondaryKeywords": [
+    "perfumes elixir extrait mayor concentracion precio",
+    "perfumes elixir extrait mayor concentracion duracion",
+    "perfumes elixir extrait mayor concentracion amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en perfumes elixir extrait mayor concentracion con modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Dior Sauvage Elixir",
+    "Jean Paul Gaultier Le Male Elixir",
+    "Paco Rabanne 1 Million Elixir",
+    "Paco Rabanne Invictus Victory Elixir",
+    "Armaf Club de Nuit Intense Man Pure Parfum"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "Elixir / Extrait / Pure Parfum (20–35 %)",
+    "olfactoryFamily": "Especiada, Ambarada, Vainilla y Maderas",
+    "longevityHours": "10 a 16 horas en piel",
+    "spraysRecommended": "2 a 3 pulverizaciones",
+    "bestSeason": "Otoño, Invierno y Noches Frescas"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "9 min de lectura",
+  "wordCount": 1841,
+  "requiresImage": true,
+  "image": "/images/articles/perfumes-elixir-extrait-mayor-concentracion-amazon.webp",
+  "imageAlt": "Frascos oscuros de perfumes Elixir y Extrait de Parfum con tapones dorados sobre pizarra negra",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "Los perfumes Elixir y Extrait de Parfum contienen entre un 20 % y un 35 % de aceites aromáticos, logrando de 10 a 16 horas en piel con solo 2 o 3 sprays. Dior Sauvage Elixir lidera en potencia especiada, JPG Le Male Elixir y 1 Million Elixir dominan los acordes dulces nocturnos, Invictus Victory Elixir aporta incienso fresco y Armaf Pure Parfum ofrece máxima concentración a bajo precio.",
+  "comparisonTable": {
+    "caption": "Comparativa de perfumes Elixir y Extrait disponibles en Amazon",
+    "headers": [
+      "Marca / Modelo",
+      "Concentración",
+      "Duración en piel",
+      "Dosis recomendada",
+      "Mejor para"
+    ],
+    "rows": [
+      [
+        "Dior Sauvage Elixir",
+        "Elixir (Extrait)",
+        "12 a 16 horas",
+        "2 sprays",
+        "Noches frías y eventos formales"
+      ],
+      [
+        "JPG Le Male Elixir",
+        "Parfum / Elixir",
+        "11 a 14 horas",
+        "2 a 3 sprays",
+        "Citas nocturnas e invierno"
+      ],
+      [
+        "1 Million Elixir",
+        "Parfum Intense",
+        "10 a 13 horas",
+        "2 a 3 sprays",
+        "Fiesta, clima frío y dulces"
+      ],
+      [
+        "Invictus Victory Elixir",
+        "Parfum Intense",
+        "10 a 12 horas",
+        "3 sprays",
+        "Noches templadas y salidas"
+      ],
+      [
+        "Armaf CDNIM Pure Parfum",
+        "Pure Parfum",
+        "10 a 12 horas",
+        "3 sprays",
+        "Uso diario potente todo el año"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Dior Sauvage Elixir",
+      "badge": "Referencia Absoluta",
+      "bestFor": "Quien busca la mayor fijación posible en diseñador con apenas dos pulverizaciones",
+      "concentration": "Elixir (Extrait)",
+      "bottleSize": "60 ml / 100 ml",
+      "longevity": "12 a 16 horas",
+      "priceRange": "135 € – 175 €",
+      "keySpecs": [
+        "Notas: canela, nuez moscada, cardamomo, lavanda AOP, regaliz y sándalo",
+        "Atomizador presurizado (~0,095 ml/spray; ~600 sprays en 60 ml)",
+        "Solo requiere 2 sprays para cubrir toda la jornada y la noche",
+        "Permanencia textil superior a 24 horas en abrigos"
+      ],
+      "pros": [
+        "Rendimiento extraordinario que amortiza el formato de 60 ml",
+        "Perfil especiado y amaderado maduro, muy alejado del EDT juvenil",
+        "Proyección firme y elegante las primeras 5 horas"
+      ],
+      "cons": [
+        "Precio por mililitro elevado frente a los Parfum de 100–125 ml",
+        "Demasiado denso para calor >25 °C o espacios mal ventilados"
+      ],
+      "analysis": "Dior Sauvage Elixir marcó el estándar moderno de lo que debe rendir un concentrado extremo. Lejos de limitarse a reforzar el Sauvage original, François Demachy construyó una fórmula rica en canela, nuez moscada, lavanda concentrada y regaliz sobre maderas oscuras y ámbar. Esa densidad aceitosa se traduce en 12 a 16 horas reales en piel con apenas dos sprays en el cuello. Aunque el frasco estándar sea de 60 ml (~600 sprays), su dosificación mínima permite alrededor de 300 aplicaciones completas, rindiendo prácticamente un año de uso invernal sin necesidad de reaplicar nunca a mitad del día.",
+      "queryES": "Dior Sauvage Elixir 60 ml",
+      "queryUS": "Dior Sauvage Elixir 2 oz"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir",
+      "badge": "Rey Nocturno",
+      "bestFor": "Amantes de la miel, el tabaco seco y la vainilla para citas y noches de invierno",
+      "concentration": "Parfum (Elixir)",
+      "bottleSize": "75 ml / 125 ml",
+      "longevity": "11 a 14 horas",
+      "priceRange": "95 € – 130 €",
+      "keySpecs": [
+        "Notas: lavanda, menta, benjuí, vainilla, miel dorada y tabaco",
+        "Frasco torso dorado de 125 ml (~1.250 pulverizaciones)",
+        "Estela cálida y seductora durante más de 4 horas",
+        "Más de 415 puestas completas usando 3 sprays"
+      ],
+      "pros": [
+        "Excelente relación cantidad-potencia en el formato de 125 ml",
+        "Equilibrio muy logrado entre frescura de menta inicial y fondo de miel",
+        "Funciona de maravilla en piel seca"
+      ],
+      "cons": [
+        "Dulzor intenso poco apto para verano o gimnasio",
+        "Puede resultar invasivo en oficinas cerradas"
+      ],
+      "analysis": "Jean Paul Gaultier Le Male Elixir eleva la fórmula aromática de Le Male hacia una densidad ambarada casi licorosa. Conserva un destello inicial de menta y lavanda para aportar aire limpio, pero en veinte minutos despliega un corazón opulento de benjuí y vainilla rematado con miel dorada y tabaco rubio. Su duración en piel oscila entre 11 y 14 horas constantes, dejando una estela muy atractiva en climas fríos. El frasco de 125 ml (~1.250 sprays) resulta mucho más generoso en volumen que el de Dior, entregando más de 415 puestas de 3 sprays con un costo por uso muy competitivo.",
+      "queryES": "Jean Paul Gaultier Le Male Elixir 125 ml",
+      "queryUS": "Jean Paul Gaultier Le Male Elixir 4.2 oz"
+    },
+    {
+      "name": "Paco Rabanne 1 Million Elixir",
+      "badge": "Dulce Extremo",
+      "bestFor": "Salidas nocturnas y eventos fríos buscando vainilla cremosa, manzana y rosa oscura",
+      "concentration": "Parfum Intense",
+      "bottleSize": "100 ml / 200 ml",
+      "longevity": "10 a 13 horas",
+      "priceRange": "85 € – 120 €",
+      "keySpecs": [
+        "Notas: manzana, davana, rosa damascena, osmanto, cedro, vainilla y haba tonka",
+        "Frasco de 100 ml (~1.000 sprays)",
+        "Elimina el toque metálico del 1 Million EDT por una vainilla más rica",
+        "Fijación de 10 a 13 horas con 2 o 3 sprays"
+      ],
+      "pros": [
+        "Aroma más cremoso, redondo y maduro que el 1 Million original",
+        "Proyección potente durante las primeras 3 a 4 horas",
+        "Disponible también en lingote de 200 ml para mayor ahorro"
+      ],
+      "cons": [
+        "Perfil muy dulce que exige temperaturas por debajo de 18 °C",
+        "Atomizador superior integrado algo duro al pulsar"
+      ],
+      "analysis": "Paco Rabanne 1 Million Elixir deja atrás el acorde especiado chillón del EDT de 2008 y apuesta por una composición gourmand amaderada de alta concentración. Abre con manzana jugosa y davana licorosa antes de posarse sobre rosa damascena, madera de cedro, haba tonka y una vainilla negra muy cremosa. En piel supera sin problemas las 10 a 13 horas con dos o tres pulverizaciones. En su botella de 100 ml (~1.000 sprays) rinde entre 333 y 500 aplicaciones completas, siendo una de las opciones dulces más fiables en Amazon para invierno y fiesta.",
+      "queryES": "Paco Rabanne 1 Million Elixir 100 ml",
+      "queryUS": "Paco Rabanne 1 Million Elixir 3.4 oz"
+    },
+    {
+      "name": "Paco Rabanne Invictus Victory Elixir",
+      "badge": "Más Versátil",
+      "bestFor": "Quienes buscan un Elixir menos empalagoso con incienso, lavanda, cardamomo y haba tonka",
+      "concentration": "Parfum Intense",
+      "bottleSize": "100 ml",
+      "longevity": "10 a 12 horas",
+      "priceRange": "85 € – 115 €",
+      "keySpecs": [
+        "Notas: lavanda, cardamomo verde, pimienta negra, incienso, pachulí y vaina de vainilla",
+        "Frasco trofeo azul oscuro de 100 ml (~1.000 sprays)",
+        "Combina frescor especiado inicial con fondo resinoso de incienso",
+        "Menos azucarado que 1 Million Elixir o Le Male Elixir"
+      ],
+      "pros": [
+        "Equilibrio atractivo entre lavanda fresca, incienso y vainilla",
+        "Se adapta bien a noches de primavera, otoño e invierno",
+        "Excelente fijación de 10 a 12 horas en piel"
+      ],
+      "cons": [
+        "La base de vainilla y tonka sigue siendo intensa para pleno verano diurno",
+        "Tapón ancho poco ergonómico"
+      ],
+      "analysis": "Paco Rabanne Invictus Victory Elixir es la puerta de entrada ideal si quieres la duración de un Elixir pero los perfumes muy dulces te cansan. Mantiene un arranque aromático limpio de lavanda, cardamomo verde y pimienta negra que aporta luminosidad frente a otros extractos oscuros. A medida que seca, el incienso, el pachulí y la vaina de vainilla toman el relevo para fijarse durante 10 a 12 horas en piel. Tres pulverizaciones bastan para proyectar con seguridad en salidas nocturnas o días frescos, rindiendo unas 333 puestas en el envase de 100 ml.",
+      "queryES": "Paco Rabanne Invictus Victory Elixir 100 ml",
+      "queryUS": "Paco Rabanne Invictus Victory Elixir 3.4 oz"
+    },
+    {
+      "name": "Armaf Club de Nuit Intense Man Pure Parfum",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Uso diario todo el año buscando máxima concentración ahumada por menos de 55 € los 150 ml",
+      "concentration": "Pure Parfum",
+      "bottleSize": "150 ml",
+      "longevity": "10 a 12 horas",
+      "priceRange": "42 € – 58 €",
+      "keySpecs": [
+        "Notas: limón, piña, bergamota, grosella negra, abedul, jazmín, almizcle y ámbar gris",
+        "Botella gigante de 150 ml (~1.500 sprays)",
+        "Salida mucho más suave y pulida que la versión EDT",
+        "Costo por aplicación inferior a 0,12 €"
+      ],
+      "pros": [
+        "Corrige el limón agresivo del EDT clásico gracias a mayor densidad oleosa",
+        "150 ml de Pure Parfum por el precio de 50 ml de diseñador",
+        "Funciona en oficina, eventos y las cuatro estaciones"
+      ],
+      "cons": [
+        "Proyección inicial algo más pegada al cuerpo que el EDT (dura más, grita menos)",
+        "Frasco grande y pesado"
+      ],
+      "analysis": "Armaf Club de Nuit Intense Man Pure Parfum demuestra que los concentrados extremos no tienen por qué costar 150 €. Al elevar la proporción de aceites aromáticos respecto al EDT clásico, Armaf logra suavizar notablemente la salida cítrica y darle mayor cremosidad a la piña, el abedul ahumado y el almizcle de fondo. Alcanza de 10 a 12 horas sólidas en piel con 3 pulverizaciones y se adapta a cualquier época del año, algo poco común en los Elixir dulces. Además, su frasco habitual de 150 ml (~1.500 sprays) ofrece unas 500 puestas completas por menos de 55 €.",
+      "queryES": "Armaf Club de Nuit Intense Man Pure Parfum 150 ml",
+      "queryUS": "Armaf Club de Nuit Intense Man Pure Parfum 5 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-edp-parfum-elixir-extrait",
+      "heading": "Diferencias reales entre Eau de Parfum, Parfum, Elixir y Extrait",
+      "level": 2,
+      "paragraphs": [
+        "Aunque no existe una ley estricta que obligue a todas las marcas a usar exactamente el mismo porcentaje, la escala industrial marca diferencias claras en comportamiento sobre la piel."
+      ],
+      "bullets": [
+        "Eau de Parfum (15 % – 20 %): equilibrio clásico entre proyección abierta las primeras horas y duración de 7 a 9 horas.",
+        "Parfum / Pure Parfum (20 % – 25 %): salida menos volátil, mayor riqueza en notas medias y 9 a 12 horas de vida.",
+        "Elixir / Extrait (25 % – 35 %): máxima densidad aceitosa, menor evaporación alcohólica y fijación de 11 a 16 horas con 2 sprays."
+      ]
+    },
+    {
+      "id": "tabla-costo-por-puesta-elixir",
+      "heading": "Por qué un Elixir de 2 sprays puede salir más barato que un EDT",
+      "level": 2,
+      "paragraphs": [
+        "El precio por frasco engaña si no divides por el número real de aplicaciones. Al requerir la mitad de pulverizaciones, un Elixir rinde muchos meses más."
+      ],
+      "table": {
+        "caption": "Rendimiento real y gasto por puesta en concentraciones Elixir y Extrait",
+        "headers": [
+          "Modelo",
+          "Frasco / Sprays",
+          "Dosis óptima",
+          "Puestas totales",
+          "Costo aprox. por puesta"
+        ],
+        "rows": [
+          [
+            "Dior Sauvage Elixir",
+            "60 ml (~600)",
+            "2 sprays",
+            "300 puestas",
+            "0,45 € – 0,58 €"
+          ],
+          [
+            "JPG Le Male Elixir",
+            "125 ml (~1.250)",
+            "3 sprays",
+            "416 puestas",
+            "0,23 € – 0,31 €"
+          ],
+          [
+            "1 Million Elixir",
+            "100 ml (~1.000)",
+            "3 sprays",
+            "333 puestas",
+            "0,26 € – 0,36 €"
+          ],
+          [
+            "Invictus Victory Elixir",
+            "100 ml (~1.000)",
+            "3 sprays",
+            "333 puestas",
+            "0,26 € – 0,34 €"
+          ],
+          [
+            "Armaf CDNIM Pure Parfum",
+            "150 ml (~1.500)",
+            "3 sprays",
+            "500 puestas",
+            "0,09 € – 0,12 €"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-aplicar-extractos-sin-fatiga-olfativa",
+      "heading": "Cómo aplicar concentrados Elixir sin sufrir fatiga olfativa",
+      "level": 2,
+      "paragraphs": [
+        "Pulverizar un Extrait justo debajo de la nariz o en exceso satura los receptores olfativos en veinte minutos, haciéndote creer que el perfume dejó de oler cuando los demás siguen percibiéndolo a dos metros."
+      ],
+      "callout": {
+        "label": "Aplicación inteligente de Elixir",
+        "text": "Aplica 1 spray en la nuca y 1 spray en el centro del pecho bajo la camisa (o en las clavículas laterales). Al alejar el foco de tu nariz, disfrutarás de ráfagas limpias durante 12 horas sin saturarte."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el Elixir o Extrait adecuado según tu estilo y clima",
+    "paragraphs": [
+      "Para noches frías de otoño e invierno, Dior Sauvage Elixir lidera en perfil especiado seco, mientras JPG Le Male Elixir y 1 Million Elixir dominan los acordes dulces de miel, tabaco y vainilla.",
+      "Si prefieres un concentrado versátil con incienso fresco para noches templadas, elige Invictus Victory Elixir; para uso diario todo el año por menos de 55 €, Armaf CDNIM Pure Parfum de 150 ml es imbatible. Empieza siempre con 2 sprays y espera treinta minutos antes de añadir un tercero."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Dura siempre más un Elixir que un Eau de Parfum?",
+      "answer": "En la gran mayoría de casos sí, porque contiene entre un 25 % y un 35 % de aceites esenciales y fijadores de baja evaporación, alcanzando de 10 a 16 horas en piel."
+    },
+    {
+      "question": "¿Por qué Dior Sauvage Elixir viene en 60 ml si otros vienen en 100 ml?",
+      "answer": "Porque su altísima concentración permite usar solo 2 sprays por puesta (~300 aplicaciones en 60 ml), rindiendo lo mismo o más que un EDT de 100 ml donde aplicas 4 o 5 sprays."
+    },
+    {
+      "question": "¿Se puede usar un perfume Elixir en verano?",
+      "answer": "Los Elixir dulces y especiados como Le Male Elixir o 1 Million Elixir resultan demasiado densos con calor diurno. Para verano es mejor usar Armaf Pure Parfum (2 sprays) o reservar los Elixir para noches frescas."
+    },
+    {
+      "question": "¿Los Elixir manchan la ropa blanca?",
+      "answer": "Al llevar mayor proporción de aceites y resinas naturales (sobre todo los de vainilla y ámbar oscuro), conviene pulverizarlos sobre la piel limpia y esperar 60 segundos antes de vestir camisas blancas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-perfumes-unisex-calidad-precio",
+    "mejores-perfumes-lujo-alta-gama-amazon",
+    "mejores-perfumes-hombre-larga-duracion",
+    "dior-sauvage-elixir-analisis-duracion-sprays"
+  ]
+}

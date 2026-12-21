@@ -1,0 +1,206 @@
+{
+  "id": 70,
+  "slug": "las-7-familias-olfativas-principales-perfumeria",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "concentraciones-familias-olfativas-y-lujo",
+  "title": "Las 7 Familias Olfativas de la Perfumería Explicadas con Ejemplos",
+  "metaDescription": "Cítrica, floral, fougère, chipre, amaderada, oriental/ámbar y cuero: identifica cuál encaja mejor con tu personalidad y clima. Guía práctica en español.",
+  "primaryKeyword": "familias olfativas perfumes cuales son",
+  "secondaryKeywords": [
+    "familias olfativas perfumes cuales son precio",
+    "familias olfativas perfumes cuales son duracion",
+    "familias olfativas perfumes cuales son amazon"
+  ],
+  "searchIntentSummary": "Intención informativa práctica resolviendo familias olfativas perfumes cuales son con datos técnicos y cálculo de rendimiento.",
+  "amazonBrandsModels": [
+    "Terre d'Hermès",
+    "Dior J'adore"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "Todas las concentraciones",
+    "olfactoryFamily": "Clasificación Clásica (7 Familias)",
+    "longevityHours": "3 a 16 horas según familia",
+    "spraysRecommended": "2 a 5 pulverizaciones según peso molecular",
+    "bestSeason": "Todo el año (según familia)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "5 min de lectura",
+  "wordCount": 967,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las 7 familias olfativas clásicas de la perfumería son cítrica (hespéride), floral, fougère, chipre, amaderada, oriental (ámbar) y cuero. Conocerlas permite predecir tanto el estilo del aroma como su duración real en piel: las cítricas duran de 3 a 5 horas, mientras que las amaderadas, orientales y de cuero superan las 10 horas.",
+  "products": [
+    {
+      "name": "Hermès Terre d'Hermès Eau de Toilette (100 ml)",
+      "badge": "Referencia Amaderada Cítrica",
+      "bestFor": "Entender cómo la familia amaderada (cedro y vetiver) prolonga una salida cítrica de naranja y pomelo",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "100 ml (~1.000 sprays)",
+      "longevity": "7 a 9 horas",
+      "priceRange": "80 € – 105 €",
+      "keySpecs": [
+        "Notas: naranja, pomelo, pimienta, sílex mineral, vetiver y cedro",
+        "~1.000 pulverizaciones en el frasco de 100 ml",
+        "Ejemplo magistral de transición de salida hespéride a fondo amaderado"
+      ],
+      "pros": [
+        "Elegancia seca y madura utilizable todo el año",
+        "Demuestra que un EDT amaderado puede durar más que muchos EDP ligeros"
+      ],
+      "cons": [
+        "El matiz mineral y terroso del vetiver no busca ser dulce"
+      ],
+      "analysis": "Terre d'Hermès es la lección práctica perfecta sobre familias olfativas. Aunque abre con naranja y pomelo (familia cítrica), su estructura pertenece a la familia amaderada especiada gracias al vetiver y el cedro, logrando 7 a 9 horas de fijación con 3 sprays.",
+      "queryES": "Terre d Hermes Eau de Toilette 100 ml",
+      "queryUS": "Terre d Hermes Eau de Toilette 3.3 oz"
+    },
+    {
+      "name": "Dior J'adore Eau de Parfum (100 ml)",
+      "badge": "Referencia Floral",
+      "bestFor": "Comprender la familia floral moderna luminosa equilibrada con frutas y almizcle",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml (~1.000 sprays)",
+      "longevity": "7 a 9 horas",
+      "priceRange": "110 € – 145 €",
+      "keySpecs": [
+        "Notas: pera, melón, ylang-ylang, jazmín sambac y rosa de Damasco",
+        "Atomizador presurizado Dior (~1.000 sprays)",
+        "Ramo floral dorado limpio sin exceso de azúcar"
+      ],
+      "pros": [
+        "Muestra la versatilidad de la familia floral en cualquier estación",
+        "Buena persistencia en piel durante toda la jornada"
+      ],
+      "cons": [
+        "Precio elevado dentro de la perfumería comercial"
+      ],
+      "analysis": "Dior J'adore ejemplifica la familia floral en su vertiente más pulida. Combina flores blancas y amarillas con un toque frutal inicial para ofrecer una estela limpia y femenina de 7 a 9 horas con 3 o 4 pulverizaciones.",
+      "queryES": "Dior Jadore Eau de Parfum 100 ml",
+      "queryUS": "Dior Jadore Eau de Parfum 3.4 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "familias-frescas-citrica-floral-fougere",
+      "heading": "Familias frescas y aromáticas: Cítrica, Floral y Fougère",
+      "level": 2,
+      "paragraphs": [
+        "Las tres primeras familias dominan la perfumería diurna, la oficina y los climas templados o cálidos. La familia cítrica (también llamada hespéride) agrupa aceites de bergamota, limón, naranja, mandarina y pomelo: son moléculas muy ligeras que proyectan frescor inmediato pero se evaporan rápido.",
+        "La familia floral es la más extensa de la perfumería femenina, protagonizada por rosa, jazmín, nardo, azahar, peonía o iris. Por su parte, la familia fougère ('helecho' en francés) es la columna vertebral de la perfumería masculina clásica y moderna, uniendo lavanda, geranio, musgo de roble y cumarina (haba tonka) para crear un olor limpio de barbería y bosque húmedo."
+      ]
+    },
+    {
+      "id": "familias-intensas-chipre-amaderada-oriental-cuero",
+      "heading": "Familias estructuradas e intensas: Chipre, Amaderada, Oriental y Cuero",
+      "level": 2,
+      "paragraphs": [
+        "Cuando buscas mayor fijación en piel y presencia nocturna, entran en juego las cuatro familias de base pesada. La familia chipre combina una salida fresca de bergamota con un corazón floral y un fondo terroso y seco de musgo de roble, ládano y pachulí.",
+        "La familia amaderada gira en torno a cedro, sándalo, vetiver, pino y oud; la familia oriental (hoy llamada también ambarada) mezcla vainilla, resinas, benjuí, ámbar y especias cálidas; y la familia cuero evoca piel curtida, abedul ahumado, tabaco y notas secas de carácter marcado."
+      ]
+    },
+    {
+      "id": "tabla-7-familias-duracion-y-clima",
+      "heading": "Tabla comparativa: las 7 familias, sus notas clave y su duración real",
+      "level": 2,
+      "paragraphs": [
+        "La familia olfativa influye más en cuántas horas dura un perfume que el simple porcentaje de alcohol. Esta tabla resume qué rendimiento esperar de cada grupo:"
+      ],
+      "table": {
+        "caption": "Clasificación técnica de las 7 familias olfativas y su comportamiento en piel",
+        "headers": [
+          "Familia olfativa",
+          "Notas representativas",
+          "Duración media en piel",
+          "Clima y uso ideal"
+        ],
+        "rows": [
+          [
+            "1. Cítrica (Hespéride)",
+            "Bergamota, limón, pomelo, neroli",
+            "3 a 5 horas",
+            "Verano, deporte y mañanas calurosas"
+          ],
+          [
+            "2. Floral",
+            "Rosa, jazmín, peonía, flor de azahar",
+            "5 a 8 horas",
+            "Primavera, diario y eventos de día"
+          ],
+          [
+            "3. Fougère",
+            "Lavanda, geranio, cumarina, musgo",
+            "6 a 10 horas",
+            "Oficina y uso versátil todo el año"
+          ],
+          [
+            "4. Chipre",
+            "Bergamota, rosa, pachulí, musgo de roble",
+            "8 a 11 horas",
+            "Otoño, primavera y eventos formales"
+          ],
+          [
+            "5. Amaderada",
+            "Cedro, sándalo, vetiver, madera de oud",
+            "7 a 12 horas",
+            "Todo el año (según ligereza de la madera)"
+          ],
+          [
+            "6. Oriental / Ámbar",
+            "Vainilla, ámbar, canela, benjuí, resinas",
+            "9 a 14 horas",
+            "Otoño, invierno y noches frías"
+          ],
+          [
+            "7. Cuero",
+            "Abedul ahumado, gamuza, tabaco, ládano",
+            "10 a 16 horas",
+            "Invierno y ocasiones de noche"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-elegir-familia-segun-piel-y-clima",
+      "heading": "Cómo usar las familias olfativas para acertar al comprar online",
+      "level": 2,
+      "paragraphs": [
+        "Si compras perfumes en Amazon sin probarlos antes en tienda, mirar la familia olfativa evita el 80 % de las decepciones. En climas tropicales o ciudades con veranos húmedos, prioriza familias cítricas, florales acuáticas o fougère ligeras; si vives en zonas frías o buscas un perfume de fin de semana que aguante 12 horas con 2 sprays, apuesta por amaderadas, orientales o cuero."
+      ],
+      "callout": {
+        "label": "Las subfamilias actuales",
+        "text": "Hoy es común ver etiquetas compuestas como 'Amaderada Aromática' o 'Oriental Gourmand'. La primera palabra indica la base que perdura horas en tu piel, y la segunda describe el matiz principal que la acompaña."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la familia olfativa que más dura en la piel?",
+      "answer": "Las familias oriental (ámbar) y cuero lideran en duración, superando habitualmente las 10 a 14 horas gracias al alto peso molecular de resinas, vainilla y maderas ahumadas."
+    },
+    {
+      "question": "¿Por qué los perfumes cítricos duran menos horas?",
+      "answer": "Porque los aceites cítricos están compuestos por moléculas pequeñas muy volátiles que se evaporan rápido con el calor corporal, proyectando frescor al inicio pero desapareciendo antes."
+    },
+    {
+      "question": "¿Qué significa exactamente que un perfume sea fougère?",
+      "answer": "Es una estructura clásica que combina frescura de lavanda y hierbas aromáticas en la salida con un fondo cálido y limpio de musgo de roble y haba tonka (cumarina)."
+    },
+    {
+      "question": "¿Puedo usar un perfume oriental o amaderado en verano?",
+      "answer": "Sí, pero conviene reservarlo para la noche y reducir la dosis a 1 o 2 sprays para que el calor no vuelva denso el aroma."
+    }
+  ],
+  "relatedSlugs": [
+    "perfumes-elixir-extrait-mayor-concentracion-amazon",
+    "mejores-perfumes-unisex-calidad-precio",
+    "mejores-perfumes-lujo-alta-gama-amazon",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

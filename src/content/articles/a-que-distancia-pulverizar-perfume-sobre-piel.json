@@ -1,0 +1,194 @@
+{
+  "id": 188,
+  "slug": "a-que-distancia-pulverizar-perfume-sobre-piel",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fijacion-piel-estaciones-y-ocasiones",
+  "title": "A Qué Distancia Pulverizar el Perfume para No Desperdiciar Líquido",
+  "metaDescription": "Por qué rociar a 12–15 cm optimiza la cobertura en piel frente al error de disparar a 2 cm o caminar a través de una nube al aire. Guía práctica en español.",
+  "primaryKeyword": "a que distancia aplicar el perfume",
+  "secondaryKeywords": [
+    "a que distancia aplicar el perfume precio",
+    "a que distancia aplicar el perfume duracion",
+    "a que distancia aplicar el perfume amazon"
+  ],
+  "searchIntentSummary": "Intención informativa práctica resolviendo a que distancia aplicar el perfume con datos técnicos y cálculo de rendimiento.",
+  "amazonBrandsModels": [
+    "Dior Sauvage EDP",
+    "Yves Saint Laurent Libre EDP"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "Todas (EDC, EDT, EDP, Parfum)",
+    "olfactoryFamily": "Guía Técnica de Aplicación",
+    "longevityHours": "+15 % a +25 % de fijación útil",
+    "spraysRecommended": "Distancia óptima: 12 a 15 cm",
+    "bestSeason": "Todo el año"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1255,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La distancia óptima para pulverizar un perfume sobre la piel es de 12 a 15 centímetros (aproximadamente el ancho de una mano abierta). A esa distancia, el cono del atomizador deposita una capa fina y homogénea de microgotas de unos 7 a 10 cm de diámetro que se fijan sin escurrir; disparar a menos de 5 cm concentra demasiado alcohol en un punto y hacerlo a más de 25 cm desperdicia hasta el 50 % del líquido en el aire.",
+  "products": [
+    {
+      "name": "Dior Sauvage Eau de Parfum",
+      "badge": "Atomizador Presurizado Modelo",
+      "bestFor": "Aprovechar una bruma presurizada ancha que cubre el cuello con 2 o 3 sprays a 15 cm",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml (~1.000 sprays)",
+      "longevity": "8 a 10 horas",
+      "priceRange": "105 € – 130 €",
+      "keySpecs": [
+        "Válvula presurizada Dior de dispersión cónica uniforme (~0,10 ml por pulsación)",
+        "Cubre ~9 cm de diámetro al aplicar a 15 cm de distancia",
+        "Permite regular la dosis presionando a medio recorrido o disparo completo"
+      ],
+      "pros": [
+        "Distribución homogénea sin chorreos ni gotas gruesas sobre la piel",
+        "Fijación de 8 a 10 horas sin necesidad de reaplicar"
+      ],
+      "cons": [
+        "Si lo acercas a menos de 5 cm, su alto caudal deja la piel empapada"
+      ],
+      "analysis": "Dior Sauvage EDP monta uno de los mejores atomizadores presurizados de la perfumería comercial. Al disparar a unos 15 centímetros del cuello o pecho, la nube se abre de forma controlada cubriendo una superficie ideal para que el alcohol evapore rápido y los aceites de bergamota, lavanda y vainilla queden bien anclados sin irritar.",
+      "queryES": "Dior Sauvage Eau de Parfum 100 ml",
+      "queryUS": "Dior Sauvage Eau de Parfum 3.4 oz"
+    },
+    {
+      "name": "Yves Saint Laurent Libre Eau de Parfum",
+      "badge": "Aplicación Precisa en Puntos de Pulso",
+      "bestFor": "Aplicar a 12–15 cm en clavículas y muñecas para proyectar lavanda, flor de naranjo y vainilla todo el día",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "90 ml (~900 sprays)",
+      "longevity": "8 a 10 horas",
+      "priceRange": "95 € – 120 €",
+      "keySpecs": [
+        "Boquilla estándar precisa (~0,10 ml por pulverización)",
+        "Acorde de lavanda francesa, flor de naranjo marroquí y vainilla de Madagascar",
+        "Rinde ~300 aplicaciones usando 3 sprays a distancia óptima"
+      ],
+      "pros": [
+        "Proyección elegante y limpia cuando se aplica en niebla fina sobre piel hidratada",
+        "Disponible en formatos recargables para reducir el gasto por ml"
+      ],
+      "cons": [
+        "Frotar las muñecas tras aplicar aplasta la salida floral y reduce la estela inicial"
+      ],
+      "analysis": "Yves Saint Laurent Libre EDP ilustra por qué la distancia importa en fragancias florales con salida cítrica y lavanda. Si pulverizas a 12 o 15 centímetros sobre clavículas y nuca, las moléculas ligeras de mandarina y lavanda se despliegan en capas aireadas y se fijan de manera uniforme sobre la vainilla de fondo, logrando hasta 10 horas de duración real.",
+      "queryES": "Yves Saint Laurent Libre Eau de Parfum 90 ml",
+      "queryUS": "Yves Saint Laurent Libre Eau de Parfum 3 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-cono-de-pulverizacion",
+      "heading": "La física del atomizador: qué ocurre a 2 cm, 15 cm y 30 cm",
+      "level": 2,
+      "paragraphs": [
+        "Todo atomizador de perfume funciona rompiendo el líquido en microgotas al pasar por una boquilla estrecha bajo presión, formando un cono de dispersión de entre 25 y 40 grados. La distancia a la que colocas el frasco respecto a tu piel determina tanto el área de contacto como el porcentaje real de perfume que aprovechas.",
+        "Cuando disparas pegado a la piel (2 a 5 cm), el cono no ha tenido espacio para abrirse: todo el alcohol y los aceites impactan en un círculo de apenas 2 cm, forman un charco líquido que escurre y obligan al alcohol a evaporarse más lento, lo que además puede resecar o irritar zonas sensibles del cuello. Por el contrario, si disparas a 30 cm o al aire, las microgotas pierden impulso, chocan con corrientes de aire del baño y caen al suelo antes de tocar tu piel."
+      ],
+      "bullets": [
+        "Distancia corta (2–5 cm): exceso de líquido concentrado, riesgo de goteo y evaporación lenta.",
+        "Distancia óptima (12–15 cm): cobertura de 7 a 10 cm de diámetro, secado instantáneo y máxima fijación.",
+        "Distancia excesiva (>25 cm): pérdida del 35 % al 60 % del spray en el aire y muebles."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-distancias-rendimiento",
+      "heading": "Tabla de aprovechamiento real según la distancia de aplicación",
+      "level": 2,
+      "paragraphs": [
+        "La siguiente comparativa resume cómo cambia el rendimiento de un frasco estándar de 100 ml (1.000 sprays) dependiendo de tu hábito de aplicación diario:"
+      ],
+      "table": {
+        "caption": "Impacto de la distancia de pulverización en la cobertura, fijación y desperdicio de perfume",
+        "headers": [
+          "Distancia de disparo",
+          "Diámetro en piel",
+          "Porcentaje aprovechado",
+          "Efecto en el frasco de 100 ml"
+        ],
+        "rows": [
+          [
+            "2 a 5 cm (muy cerca)",
+            "2 – 3 cm (encharcado)",
+            "~85 % (parte escurre)",
+            "Menor proyección; requiere más sprays para oler igual"
+          ],
+          [
+            "12 a 15 cm (óptima)",
+            "7 – 10 cm (bruma fina)",
+            "92 % – 96 %",
+            "Máxima eficiencia: ~1.000 sprays útiles reales"
+          ],
+          [
+            "25 a 30 cm (muy lejos)",
+            "15 – 20 cm (disperso)",
+            "45 % – 60 %",
+            "Desperdicias casi medio frasco en el ambiente"
+          ],
+          [
+            "Nube al aire y caminar",
+            "Irregular (ropa/pelo)",
+            "15 % – 25 %",
+            "Desperdicio extremo: equivale a tirar 750 sprays de 1.000"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mito-caminar-traves-nube-perfume",
+      "heading": "Por qué caminar a través de una nube es el error más caro",
+      "level": 2,
+      "paragraphs": [
+        "La escena clásica de pulverizar perfume al aire y atravesar la nube solo tiene sentido si llevas un extracto ultra concentrado y quieres una estela casi imperceptible. Con cualquier Eau de Toilette o Eau de Parfum estándar, entre el 75 % y el 85 % del líquido acaba depositándose en el suelo del baño o flotando lejos de ti.",
+        "Además, los pocos miligramos que aterrizan sobre tu ropa o cabello no reciben el calor corporal de los puntos de pulso, por lo que proyectan mucho menos y te obligan a dar cuatro o cinco pulsaciones extra para compensar. A lo largo de un año, ese hábito duplica el gasto anual en perfumes."
+      ],
+      "callout": {
+        "label": "Regla práctica de la mano abierta",
+        "text": "Si no quieres calcular centímetros frente al espejo, coloca el pulgar tocando ligeramente tu clavícula y el meñique extendido hacia el frasco: esa medida natural de unos 14–16 cm es la distancia exacta para pulsar."
+      }
+    },
+    {
+      "id": "ajuste-distancia-atomizador-y-zonas",
+      "heading": "Cuándo acercar o alejar ligeramente el frasco según la zona y el atomizador",
+      "level": 2,
+      "paragraphs": [
+        "Aunque 12 a 15 cm es la regla general, conviene ajustar un par de centímetros según el tipo de válvula. En atomizadores presurizados potentes como los de Dior, Chanel o Mancera, 15 cm completos evitan que la presión rebote. En viales pequeños de muestra (2 ml) o decants de bolsillo de 5 ml, cuyo cono de disparo es más estrecho y suave, acercar la boquilla a unos 8 o 10 cm garantiza que la bruma llegue íntegra a la piel.",
+        "Si pulverizas sobre ropa (por ejemplo, en el pecho de una camisa o bufanda), mantén unos 18 a 20 cm para evitar concentrar aceites oscuros en un punto concreto del tejido que pueda dejar cerco."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor pulverizar a 10 cm o a 20 cm de la piel?",
+      "answer": "El punto dulce está entre 12 y 15 cm. A 10 cm funciona muy bien con viales pequeños de viaje, mientras que a 20 cm conviene usarlo solo si aplicas sobre ropa para no manchar el tejido."
+    },
+    {
+      "question": "¿Por qué no debo frotar las muñecas después de pulverizar?",
+      "answer": "Frotar genera fricción y calor localizado que acelera la evaporación de las notas de salida (cítricos y aromáticos), rompiendo la evolución natural del perfume y acortando su frescura inicial."
+    },
+    {
+      "question": "¿Cuántos sprays pierdo si hago la técnica de caminar por la nube?",
+      "answer": "Pierdes entre el 75 % y el 85 % de cada pulsación en el aire y el suelo, por lo que necesitarías 4 o 5 sprays para igualar el efecto de 1 solo spray bien aplicado a 15 cm."
+    },
+    {
+      "question": "¿Influye la presión con la que aprieto el botón del perfume?",
+      "answer": "Sí. Presionar de forma rápida, firme y completa genera una niebla fina y homogénea; presionar lento o a medias produce gotas grandes que escurren y desperdician líquido."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-perfumes-frescos-verano-alta-fijacion",
+    "mejores-perfumes-invierno-dulces-hombre",
+    "mejores-perfumes-dulces-gourmand-mujer",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

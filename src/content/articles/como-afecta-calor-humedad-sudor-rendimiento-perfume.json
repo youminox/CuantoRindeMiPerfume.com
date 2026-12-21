@@ -1,0 +1,192 @@
+{
+  "id": 230,
+  "slug": "como-afecta-calor-humedad-sudor-rendimiento-perfume",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fijacion-piel-estaciones-y-ocasiones",
+  "title": "Cómo Afectan el Calor, el Sudor y la Humedad al Rendimiento",
+  "metaDescription": "Por qué las temperaturas superiores a 30 °C disparan la proyección pero acortan las horas en piel, y qué notas resisten mejor. Guía práctica en español.",
+  "primaryKeyword": "como afecta el calor y humedad al perfume",
+  "secondaryKeywords": [
+    "como afecta el calor y humedad al perfume precio",
+    "como afecta el calor y humedad al perfume duracion",
+    "como afecta el calor y humedad al perfume amazon"
+  ],
+  "searchIntentSummary": "Intención informativa práctica resolviendo como afecta el calor y humedad al perfume con datos técnicos y cálculo de rendimiento.",
+  "amazonBrandsModels": [
+    "Dolce & Gabbana Light Blue Eau Intense",
+    "Giorgio Armani Acqua di Giò Profondo"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "Fórmulas Frescas, EDP y Marinas",
+    "olfactoryFamily": "Termodinámica y Clima Cálido",
+    "longevityHours": "Se reduce 25 % al 40 % sobre 30 °C",
+    "spraysRecommended": "3 a 5 sprays en zonas frescas",
+    "bestSeason": "Verano y Climas Húmedos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "readTime": "5 min de lectura",
+  "wordCount": 1049,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El calor por encima de los 30 °C acelera la presión de vapor de los aceites aromáticos, disparando la proyección en la primera hora pero reduciendo la duración total en piel entre un 25 % y un 40 %. A su vez, el sudor arrastra parte de las moléculas solubles y la humedad alta ralentiza la evaporación del alcohol, haciendo que las notas dulces se vuelvan pesadas.",
+  "products": [
+    {
+      "name": "Dolce & Gabbana Light Blue Eau Intense Pour Homme 100 ml",
+      "badge": "Campeón en Calor",
+      "bestFor": "Días de más de 30 °C y humedad costera donde otros cítricos desaparecen en 2 horas",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml (~1.000 sprays)",
+      "longevity": "7 a 9 horas",
+      "priceRange": "62 € – 82 €",
+      "keySpecs": [
+        "Combina pomelo y mandarina con acorde marino salado, enebro y maderas ambaradas",
+        "Base sintética ambarada-almizclada diseñada para resistir sudor y calor alto",
+        "Frasco de 100 ml (~1.000 pulverizaciones reales)"
+      ],
+      "pros": [
+        "Mantiene la sensación refrescante sin volverse agrio ni empalagoso con el sudor",
+        "Supera las 7 horas reales incluso en pleno julio o agosto"
+      ],
+      "cons": [
+        "Su acorde marino salado puede resultar algo metálico en pieles muy secas"
+      ],
+      "analysis": "Dolce & Gabbana Light Blue Eau Intense es una referencia obligada cuando sube el termómetro. Mientras los cítricos naturales puros se evaporan en menos de 90 minutos a 35 °C, su estructura de pomelo congelado, acorde acuático salado y maderas ambaradas aguanta entre 7 y 9 horas sin saturar.",
+      "queryES": "Dolce Gabbana Light Blue Eau Intense 100 ml",
+      "queryUS": "Dolce Gabbana Light Blue Eau Intense 3.3 oz"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Giò Profondo Eau de Parfum 100 ml",
+      "badge": "Fijación Marina",
+      "bestFor": "Climas húmedos de verano y oficina estival con perfil mineral elegante",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml (~1.000 sprays)",
+      "longevity": "7 a 9 horas",
+      "priceRange": "88 € – 115 €",
+      "keySpecs": [
+        "Notas marinas, bergamota, mandarina verde, romero, lavanda, ciprés y pachulí mineral",
+        "Fijación limpia que resiste bien la humedad ambiental sin pesadez",
+        "Frasco recargable de 100 ml (~1.000 sprays)"
+      ],
+      "pros": [
+        "Equilibrio impecable entre frescor marino y profundidad aromática",
+        "No se vuelve dulce ni pegajoso cuando aumenta la transpiración"
+      ],
+      "cons": [
+        "Precio superior al de otros perfumes estivales de diseñador"
+      ],
+      "analysis": "Acqua di Giò Profondo resuelve el punto débil de las colonias de verano: la falta de fondo. Al anclar las notas marinas y la mandarina verde sobre romero, ciprés y pachulí mineral, logra entre 7 y 9 horas de rendimiento estable incluso en días húmedos de costa.",
+      "queryES": "Armani Acqua di Gio Profondo 100 ml",
+      "queryUS": "Armani Acqua di Gio Profondo 3.4 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-calor-y-evaporacion",
+      "heading": "Por qué el calor dispara la estela al principio pero acorta la duración",
+      "level": 2,
+      "paragraphs": [
+        "La evaporación de un perfume es un proceso puramente térmico. Cuanto mayor es la temperatura de la piel y del aire circundante, más energía cinética tienen las moléculas aromáticas para pasar de líquido a gas. A 34 °C, las notas de salida y corazón se volatilizan mucho más rápido que a 15 °C.",
+        "Eso provoca un doble efecto engañoso: durante los primeros 45 minutos sientes una proyección enorme, pero esa misma velocidad consume la reserva aromática antes de tiempo, reduciendo la longevidad total entre un 25 % y un 40 %."
+      ],
+      "bullets": [
+        "Cítricos naturales (limón, bergamota): pasan de durar 60 min a apenas 20–30 min por encima de 30 °C.",
+        "Notas dulces pesadas (vainilla, praliné, ámbar): proyectan en exceso y generan sensación asfixiante."
+      ]
+    },
+    {
+      "id": "impacto-humedad-y-sudor-tabla",
+      "heading": "Cómo interactúan la humedad relativa y el sudor con cada familia",
+      "level": 2,
+      "paragraphs": [
+        "No es lo mismo un verano seco de 36 °C que un clima tropical o costero con 80 % de humedad relativa. Cuando el aire ya está saturado de vapor de agua, la difusión cambia y el sudor entra en juego."
+      ],
+      "table": {
+        "caption": "Comportamiento del perfume según temperatura, humedad y transpiración",
+        "headers": [
+          "Condición ambiental",
+          "Efecto físico en el perfume",
+          "Notas que mejor resisten",
+          "Notas que conviene evitar"
+        ],
+        "rows": [
+          [
+            "Calor seco (>30 °C, <35 % HR)",
+            "Evaporación ultrarrápida y secado fugaz",
+            "Vetiver, cedro, ambroxan, almizcle limpio",
+            "Colonias ligeras sin base amaderada"
+          ],
+          [
+            "Calor húmedo (>28 °C, >70 % HR)",
+            "Aire denso que amplifica y estanca la nube",
+            "Cítricos amargos, notas marinas, neroli, té",
+            "Vainilla densa, oud dulce, cuero pesado"
+          ],
+          [
+            "Sudoración activa",
+            "Arrastre mecánico y mezcla con ácidos grasos",
+            "Aromáticos herbales (romero, salvia, menta)",
+            "Flores blancas cremosas y almizcles animálicos"
+          ],
+          [
+            "Aire acondicionado fuerte",
+            "Enfriamiento súbito que contrae la estela",
+            "EDP cítrico-amaderados versátiles",
+            "Brumas corporales de muy baja concentración"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "donde-aplicar-perfume-en-verano",
+      "heading": "Dónde aplicar el perfume en verano para que no lo arrastre el sudor",
+      "level": 2,
+      "paragraphs": [
+        "En invierno solemos atomizar en los lados del cuello y el pecho, zonas donde se acumula mucho calor y sudor en julio o agosto. Si sudas profusamente en el cuello, las gotas de transpiración disuelven y escurren el perfume en cuestión de horas.",
+        "La estrategia más eficaz en verano es desplazar la aplicación a zonas más frescas o textiles: parte trasera de la nuca (debajo del nacimiento del pelo), antebrazos exteriores, hombros de la camiseta de algodón o parte interna de los codos si no haces esfuerzo físico."
+      ],
+      "callout": {
+        "label": "Evita perfumar piel recién expuesta al sol",
+        "text": "Algunos aceites cítricos naturales (como bergamota sin furanocumarinas o lima) pueden causar manchas por fotosensibilidad bajo sol directo. En playa o piscina, atomiza solo sobre la ropa o en la nuca cubierta."
+      }
+    },
+    {
+      "id": "como-elegir-y-reaplicar-sin-gastar-de-mas",
+      "heading": "Cómo mantener el rendimiento todo el día sin desperdiciar sprays",
+      "level": 2,
+      "paragraphs": [
+        "En lugar de aplicar 10 sprays de golpe por la mañana —lo que solo genera una nube excesiva durante la primera hora—, aplica 3 o 4 sprays al salir de casa tras hidratar la piel con loción ligera sin perfume, y lleva un atomizador de 5 ml en el bolsillo para dar 2 sprays de refuerzo a media tarde."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi perfume dura menos en verano que en invierno?",
+      "answer": "Porque el calor corporal y ambiental acelera la evaporación de las moléculas aromáticas entre un 25 % y un 40 %, y el sudor arrastra físicamente el producto de la epidermis."
+    },
+    {
+      "question": "¿Qué concentración rinde mejor con calor extremo?",
+      "answer": "Un Eau de Parfum fresco-amaderado o marino (como Light Blue Eau Intense o Acqua di Giò Profondo) rinde mucho mejor que un EDT cítrico puro, sin resultar tan pesado como un Elixir invernal."
+    },
+    {
+      "question": "¿Es malo guardar los perfumes en el baño durante el verano?",
+      "answer": "Sí. El calor estival sumado al vapor de la ducha oxida las notas cítricas y puede estropear el frasco en pocos meses. Guárdalos en un cajón oscuro y fresco."
+    },
+    {
+      "question": "¿Ayuda aplicar vaselina en verano para fijar el perfume?",
+      "answer": "En verano la vaselina puede resultar pegajosa si sudas; es preferible usar una loción hidratante fluida de absorción rápida sin perfume o atomizar parte de la dosis sobre la camiseta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-perfumes-frescos-verano-alta-fijacion",
+    "mejores-perfumes-invierno-dulces-hombre",
+    "mejores-perfumes-dulces-gourmand-mujer",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

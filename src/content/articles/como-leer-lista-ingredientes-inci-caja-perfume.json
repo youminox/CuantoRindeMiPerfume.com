@@ -1,0 +1,210 @@
+{
+  "id": 212,
+  "slug": "como-leer-lista-ingredientes-inci-caja-perfume",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "concentraciones-familias-olfativas-y-lujo",
+  "title": "Cómo Leer la Lista INCI de un Perfume y Detectar Alérgenos",
+  "metaDescription": "Qué significan Alcohol Denat, Parfum, Limonene, Linalool o Coumarin en la caja y cómo interpretar su orden. Guía práctica con datos reales y consejos.",
+  "primaryKeyword": "como leer ingredientes inci perfume alergenos",
+  "secondaryKeywords": [
+    "como leer ingredientes inci perfume alergenos precio",
+    "como leer ingredientes inci perfume alergenos duracion",
+    "como leer ingredientes inci perfume alergenos amazon"
+  ],
+  "searchIntentSummary": "Intención informativa práctica resolviendo como leer ingredientes inci perfume alergenos con datos técnicos y cálculo de rendimiento.",
+  "amazonBrandsModels": [
+    "Yves Saint Laurent Libre EDP",
+    "Bleu de Chanel EDP"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "Todas (EDC, EDT, EDP, Extrait)",
+    "olfactoryFamily": "Guía Técnica y Normativa INCI",
+    "longevityHours": "Depende de fijadores y proporción",
+    "spraysRecommended": "8 a 12 sprays por ml",
+    "bestSeason": "Todo el año"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1236,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La lista INCI de la caja de un perfume ordena sus componentes de mayor a menor proporción hasta el 1 %: casi siempre encabezan Alcohol Denat., Parfum (Fragrance) y Aqua (Water), seguidos de filtros UV y los alérgenos declarables cuando superan el 0,001 % en productos sin aclarado. Ese orden no revela la fórmula secreta, pero sí ayuda a estimar concentración, presencia de agua y sustancias potencialmente irritantes.",
+  "products": [
+    {
+      "name": "Yves Saint Laurent Libre Eau de Parfum 90 ml",
+      "badge": "Referencia Floral Moderna",
+      "bestFor": "Analizar un INCI clásico de Eau de Parfum con lavanda, flor de naranjo y vainilla",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "90 ml (~900 sprays)",
+      "longevity": "8 a 10 horas",
+      "priceRange": "95 € – 125 €",
+      "keySpecs": [
+        "Encabezado INCI habitual: Alcohol, Parfum / Fragrance, Aqua / Water",
+        "Declaración transparente de alérgenos naturales como Limonene, Linalool y Coumarin",
+        "Incluye filtros UV (como Ethylhexyl Salicylate) para proteger el color del jugo"
+      ],
+      "pros": [
+        "Fórmula estable que mantiene su salida floral limpia sin oxidarse rápido",
+        "Buen rendimiento de 8 a 10 horas con 3 pulverizaciones en piel hidratada"
+      ],
+      "cons": [
+        "Contiene Linalool y Coumarin, relevantes si tienes historial de dermatitis por fragancias"
+      ],
+      "analysis": "Yves Saint Laurent Libre EDP es un ejemplo claro de cómo se traduce una pirámide olfativa moderna al etiquetado INCI europeo. Su riqueza de lavanda francesa, flor de naranjo y haba tonka implica la presencia declarada de Linalool, Limonene, Coumarin y Geraniol al final de la lista, algo completamente normal en perfumería fina con extractos botánicos y moléculas aromáticas.",
+      "queryES": "Yves Saint Laurent Libre Eau de Parfum 90 ml",
+      "queryUS": "Yves Saint Laurent Libre Eau de Parfum 3 oz"
+    },
+    {
+      "name": "Bleu de Chanel Eau de Parfum 100 ml",
+      "badge": "Referencia Amaderada Cítrica",
+      "bestFor": "Comprobar cómo aparecen los cítricos y resinas en el etiquetado de un EDP masculino",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml (~950 sprays)",
+      "longevity": "8 a 9 horas",
+      "priceRange": "120 € – 145 €",
+      "keySpecs": [
+        "Atomizador presurizado de alta precisión (~0,105 ml por spray)",
+        "Presencia de Limonene, Linalool, Citronellol y Citral derivada de aceites cítricos",
+        "Equilibrio entre etanol desnaturalizado, aceites aromáticos y agua purificada"
+      ],
+      "pros": [
+        "Excelente estabilidad aromática durante años si se conserva lejos del calor",
+        "Alta versatilidad diaria con solo 3 sprays por aplicación"
+      ],
+      "cons": [
+        "Precio por mililitro elevado sin descuentos frecuentes en distribuidores oficiales"
+      ],
+      "analysis": "En Bleu de Chanel EDP, la salida de pomelo, limón y menta se refleja en alérgenos como Limonene y Citral al final de la caja. Leer esa lista confirma que estos compuestos indican extractos cítricos reales regulados por la normativa cosmética.",
+      "queryES": "Bleu de Chanel Eau de Parfum 100 ml",
+      "queryUS": "Bleu de Chanel Eau de Parfum 3.4 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-del-orden-decreciente-inci",
+      "heading": "La regla del orden decreciente y el umbral del 1 %",
+      "level": 2,
+      "paragraphs": [
+        "La nomenclatura INCI (International Nomenclature of Cosmetic Ingredients) obliga a los fabricantes a listar todos los ingredientes de mayor a menor peso dentro del frasco, pero únicamente para aquellos que superan el 1 % del total. Por debajo de ese umbral del 1 %, las marcas pueden ordenar los componentes libremente.",
+        "En el 95 % de los perfumes comerciales verás exactamente los mismos tres primeros puestos: Alcohol Denat. (etanol desnaturalizado), Parfum o Fragrance (el concentrado aromático secreto) y Aqua o Water (agua desmineralizada). El truco de lectura está en observar la posición relativa de Aqua y Parfum: si Aqua aparece antes que Parfum, estás ante una fórmula muy diluida (típica de un Body Mist o Eau de Cologne ligera), mientras que en un EDP o Extrait siempre va Parfum en segundo lugar."
+      ],
+      "bullets": [
+        "Primer puesto (70 % a 85 %): Alcohol Denat., vehículo volátil que proyecta el aroma al evaporarse.",
+        "Segundo puesto (10 % a 30 %): Parfum / Fragrance, mezcla protegida como secreto industrial.",
+        "Tercer puesto (2 % a 15 %): Aqua / Water, ajusta la densidad y suaviza la pulverización."
+      ]
+    },
+    {
+      "id": "por-que-parfum-no-detalla-notas",
+      "heading": "Por qué la palabra Parfum oculta cientos de moléculas",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de una crema hidratante, un perfume no enumera cada aceite esencial ni cada molécula sintética en la caja. La legislación protege la propiedad intelectual permitiendo agrupar entre 40 y 250 ingredientes bajo una sola palabra: Parfum (en Europa) o Fragrance (en Estados Unidos).",
+        "Sin embargo, esa protección tiene un límite sanitario estricto: los compuestos clasificados como alérgenos de contacto deben declararse de forma individual en la lista INCI siempre que su concentración en el producto final supere el 0,001 % (10 partes por millón) en perfumes de aplicación sin aclarado."
+      ],
+      "callout": {
+        "label": "Natural no significa libre de alérgenos",
+        "text": "Un aceite esencial 100 % natural de bergamota o lavanda contiene Limonene y Linalool de forma nativa. Por eso los perfumes con alta proporción de extractos botánicos suelen tener listas INCI más largas que las fragancias puramente sintéticas."
+      }
+    },
+    {
+      "id": "tabla-alergenos-comunes-y-estabilizantes",
+      "heading": "Diccionario de ingredientes y alérgenos frecuentes en la caja",
+      "level": 2,
+      "paragraphs": [
+        "Identificar los nombres latinos o químicos más repetidos al final de la etiqueta te permite saber de un vistazo qué familias olfativas dominan la composición y qué sustancias debes vigilar si tienes piel reactiva."
+      ],
+      "table": {
+        "caption": "Ingredientes y alérgenos habituales en el etiquetado INCI de perfumería",
+        "headers": [
+          "Nombre INCI",
+          "Origen o función",
+          "Perfil olfativo asociado",
+          "Nivel de atención en piel sensible"
+        ],
+        "rows": [
+          [
+            "Alcohol Denat.",
+            "Etanol desnaturalizado (base)",
+            "Neutro / volátil",
+            "Puede resecar piel recién afeitada"
+          ],
+          [
+            "Limonene",
+            "Cítricos (bergamota, limón, naranja)",
+            "Fresco, chispeante, cítrico",
+            "Moderado si se oxida con luz y calor"
+          ],
+          [
+            "Linalool",
+            "Lavanda, palo de rosa, cilantro",
+            "Floral limpio, herbal suave",
+            "Moderado al oxidarse en frascos abiertos"
+          ],
+          [
+            "Coumarin",
+            "Haba tonka, canela, heno",
+            "Dulce, almendrado, avainillado",
+            "Bajo-Moderado en concentraciones reguladas"
+          ],
+          [
+            "Eugenol / Cinnamal",
+            "Clavo, canela, especias cálidas",
+            "Especiado intenso, oriental",
+            "Alto en pieles atópicas o muy sensibles"
+          ],
+          [
+            "BHT / Tocopherol",
+            "Antioxidante estabilizante",
+            "Inodoro (protege el jugo)",
+            "Muy bajo; alarga la vida útil del frasco"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "filtros-uv-colorantes-y-reformulaciones",
+      "heading": "Filtros UV, colorantes y pistas de reformulación",
+      "level": 2,
+      "paragraphs": [
+        "Justo antes o después de los alérgenos aparecen compuestos como Ethylhexyl Methoxycinnamate, Butyl Methoxydibenzoylmethane o Ethylhexyl Salicylate. No son protectores solares para tu piel: actúan como escudos UV dentro del líquido para evitar que la luz degrade las notas cítricas y florales del frasco.",
+        "También puedes encontrar códigos CI seguidos de cinco dígitos (como CI 19140 o CI 42090), que corresponden a colorantes cosméticos para dar al perfume un tono azul, ámbar o rosado uniforme. Si comparas la caja de un lote antiguo con la de un frasco nuevo y notas que desaparece Evernia Prunastri (musgo de roble) o cambia el orden de ciertos alérgenos, estás viendo en directo una reformulación adaptada a las restricciones vigentes de la IFRA."
+      ],
+      "bullets": [
+        "Busca el símbolo PAO (un tarro abierto con '24M' o '36M') para conocer los meses óptimos tras el primer spray.",
+        "Si un perfume te irrita en el cuello, prueba a aplicarlo sobre la ropa o a revisar si repite Cinnamal, Isoeugenol o Hydroxycitronellal."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El orden de los ingredientes indica la concentración exacta de aceite?",
+      "answer": "No con exactitud porcentual, pero sí da una pista clara: en un Extrait o EDP intenso siempre verás Alcohol Denat. seguido de Parfum y después Aqua. Si Aqua aparece en segundo lugar antes de Parfum, la concentración aromática es muy baja."
+    },
+    {
+      "question": "¿Por qué un perfume tiene tantos alérgenos listados si es de lujo?",
+      "answer": "La presencia de Limonene, Linalool, Geraniol o Citronellol es obligatoria por ley cuando superan el 0,001 %, y suele ser mayor precisamente en fragancias que emplean aceites esenciales naturales de cítricos, rosas o lavanda."
+    },
+    {
+      "question": "¿Qué significa Alcohol Denat. en la etiqueta?",
+      "answer": "Es alcohol etílico al que se le ha añadido un agente amargante (como denatonio o ftalato de dietilo en mercados antiguos) para hacerlo no apto para el consumo humano y eximirlo de impuestos de bebidas alcohólicas."
+    },
+    {
+      "question": "¿Cómo sé si un perfume fue reformulado mirando la caja?",
+      "answer": "Comparando la lista INCI de un lote anterior con la actual: la eliminación o reducción de ingredientes restringidos por la IFRA —como Lilial (Butylphenyl Methylpropional) o Evernia Prunastri— confirma un ajuste de fórmula."
+    }
+  ],
+  "relatedSlugs": [
+    "perfumes-elixir-extrait-mayor-concentracion-amazon",
+    "mejores-perfumes-unisex-calidad-precio",
+    "mejores-perfumes-lujo-alta-gama-amazon",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

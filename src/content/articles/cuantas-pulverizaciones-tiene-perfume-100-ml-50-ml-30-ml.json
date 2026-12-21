@@ -1,0 +1,219 @@
+{
+  "id": 36,
+  "slug": "cuantas-pulverizaciones-tiene-perfume-100-ml-50-ml-30-ml",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rendimiento-pulverizaciones-y-calculadora",
+  "title": "Cuántas Pulverizaciones (Sprays) Tiene un Perfume de 30, 50 y 100 ml",
+  "metaDescription": "Tabla exacta de sprays por mililitro según tipo de atomizador (0,07 a 0,13 ml) para calcular cuánto rinde cualquier frasco de perfume. Guía práctica en español.",
+  "primaryKeyword": "cuantas pulverizaciones tiene un perfume de 100 ml",
+  "secondaryKeywords": [
+    "cuantas pulverizaciones tiene un perfume de 100 ml precio",
+    "cuantas pulverizaciones tiene un perfume de 100 ml duracion",
+    "cuantas pulverizaciones tiene un perfume de 100 ml amazon"
+  ],
+  "searchIntentSummary": "Intención informativa práctica resolviendo cuantas pulverizaciones tiene un perfume de 100 ml con datos técnicos y cálculo de rendimiento.",
+  "amazonBrandsModels": [
+    "Versace Eros 200 ml",
+    "Travalo Classic HD 5 ml"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "Todas (EDC, EDT, EDP, Parfum)",
+    "olfactoryFamily": "Guía Técnica de Rendimiento",
+    "longevityHours": "Depende de dosis y atomizador",
+    "spraysRecommended": "8 a 14 sprays por mililitro",
+    "bestSeason": "Todo el año"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1228,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un perfume de 100 ml tiene entre 800 y 1.250 pulverizaciones reales, siendo 1.000 sprays (0,10 ml por pulsación) el promedio estándar de la industria. Con esa misma referencia, un frasco de 50 ml rinde cerca de 500 sprays y uno de 30 ml ofrece unas 300 pulverizaciones, variando según la presión y la boquilla del atomizador.",
+  "products": [
+    {
+      "name": "Versace Eros Eau de Toilette 200 ml",
+      "badge": "Máximo Rendimiento",
+      "bestFor": "Quienes usan un perfume diario y quieren reducir el costo por spray al mínimo",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "200 ml (~2.000 sprays)",
+      "longevity": "7 a 9 horas",
+      "priceRange": "85 € – 115 €",
+      "keySpecs": [
+        "Volumen doble respecto al estándar de 100 ml (~2.000 pulverizaciones)",
+        "Atomizador consistente de ~0,10 ml por pulsación",
+        "Más de 500 aplicaciones usando 4 sprays diarios"
+      ],
+      "pros": [
+        "Costo por mililitro mucho menor que los formatos de 50 o 100 ml",
+        "Dura más de un año y medio con uso diario continuo"
+      ],
+      "cons": [
+        "Frasco pesado y poco práctico para llevar en el equipaje de mano"
+      ],
+      "analysis": "El formato de 200 ml de Versace Eros ilustra perfectamente cómo escalan las pulverizaciones al comprar tamaños grandes. Mientras un frasco de 50 ml apenas supera los cuatro meses de uso diario con 4 sprays, este envase alcanza unas 2.000 pulsaciones reales por un precio muy cercano al de muchos perfumes de 100 ml, reduciendo drásticamente el gasto por puesta.",
+      "queryES": "Versace Eros 200 ml",
+      "queryUS": "Versace Eros 6.7 oz"
+    },
+    {
+      "name": "Travalo Classic HD 5 ml",
+      "badge": "Accesorio Útil",
+      "bestFor": "Llevar tu perfume en el bolsillo o en vuelos sin gastar sprays en pruebas fallidas",
+      "concentration": "Atomizador recargable",
+      "bottleSize": "5 ml (~65 sprays)",
+      "longevity": "N/A (envase)",
+      "priceRange": "14 € – 20 €",
+      "keySpecs": [
+        "Capacidad de 5 ml con sistema de recarga directa por bomba inferior",
+        "Boquilla de alta definición (~0,075 ml por spray, ~65 sprays por carga)",
+        "Apto para cabina de avión y uso diario sin fugas"
+      ],
+      "pros": [
+        "Aprovecha cada mililitro sin evaporación gracias al sellado hermético",
+        "Permite reaplicar fragancias ligeras fuera de casa sin cargar frascos de vidrio"
+      ],
+      "cons": [
+        "Solo compatible con frascos cuyo cabezal de spray sea extraíble"
+      ],
+      "analysis": "Un decantador recargable como Travalo Classic HD de 5 ml ayuda a controlar con exactitud cuántas pulverizaciones gastas fuera de casa. Su boquilla fina dispensa alrededor de 0,075 ml por pulsación, entregando unas 65 pulverizaciones por carga completa sin desperdiciar perfume al trasvasar.",
+      "queryES": "Travalo Classic HD 5 ml",
+      "queryUS": "Travalo Classic HD 5 ml"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-sprays-por-mililitro",
+      "heading": "Cuántos sprays hay por mililitro según el tipo de atomizador",
+      "level": 2,
+      "paragraphs": [
+        "La regla rápida más utilizada en perfumería establece una equivalencia de 10 pulverizaciones por cada mililitro (0,10 ml por spray). Sin embargo, no todos los frascos disparan la misma cantidad de líquido al presionar el pulsador.",
+        "Las boquillas de niebla ultrafina o los atomizadores de bolsillo suelen liberar entre 0,07 y 0,08 ml por clic, lo que estira el contenido hasta 12 o 14 sprays por mililitro. En el extremo opuesto, los atomizadores presurizados de alto caudal —habituales en marcas como Dior, Chanel o Mancera— pueden entregar entre 0,11 y 0,13 ml por pulsación completa, reduciendo la cifra a 8 o 9 sprays por mililitro."
+      ],
+      "bullets": [
+        "Atomizador fino (0,07 ml/spray): ~14 sprays por ml ( ideal para viales y decants).",
+        "Atomizador estándar (0,10 ml/spray): ~10 sprays por ml (referencia general de diseñador).",
+        "Atomizador presurizado ancho (0,125 ml/spray): ~8 sprays por ml (cobertura amplia de un solo clic)."
+      ]
+    },
+    {
+      "id": "tabla-completa-tamanos-frasco",
+      "heading": "Tabla exacta de pulverizaciones para 30, 50, 100 y 200 ml",
+      "level": 2,
+      "paragraphs": [
+        "Conociendo el volumen de tu frasco y el tipo de dispersión de su válvula, puedes calcular con precisión cuántas aplicaciones reales tienes disponibles antes de que el tubo deje de absorber líquido."
+      ],
+      "table": {
+        "caption": "Número estimado de sprays totales según capacidad del frasco y caudal del atomizador",
+        "headers": [
+          "Tamaño del frasco",
+          "Atomizador fino (0,075 ml)",
+          "Atomizador estándar (0,10 ml)",
+          "Atomizador caudal alto (0,125 ml)",
+          "Duración aprox. (4 sprays/día)"
+        ],
+        "rows": [
+          [
+            "10 ml (viaje / decant)",
+            "133 sprays",
+            "100 sprays",
+            "80 sprays",
+            "20 a 33 días"
+          ],
+          [
+            "30 ml",
+            "400 sprays",
+            "300 sprays",
+            "240 sprays",
+            "60 a 100 días"
+          ],
+          [
+            "50 ml",
+            "665 sprays",
+            "500 sprays",
+            "400 sprays",
+            "100 a 166 días"
+          ],
+          [
+            "100 ml",
+            "1.330 sprays",
+            "1.000 sprays",
+            "800 sprays",
+            "200 a 332 días"
+          ],
+          [
+            "200 ml",
+            "2.660 sprays",
+            "2.000 sprays",
+            "1.600 sprays",
+            "400 a 665 días"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuanto-dura-en-meses-segun-uso",
+      "heading": "Cuánto dura un perfume de 100 ml en meses según tu rutina",
+      "level": 2,
+      "paragraphs": [
+        "Traducir los 1.000 sprays de un frasco estándar de 100 ml a meses reales depende directamente de dos factores: cuántas pulsaciones aplicas cada mañana y si utilizas ese perfume todos los días o lo rotas con otros.",
+        "Si aplicas 3 sprays diarios como perfume único de lunes a domingo, un frasco de 100 ml te durará alrededor de 11 meses (333 puestas). Si eres de los que aplican 6 sprays de una fragancia fresca y además reaplican 2 sprays por la tarde, el mismo frasco se agotará en apenas 4 meses."
+      ],
+      "callout": {
+        "label": "El margen residual del frasco",
+        "text": "Ten en cuenta que entre un 2 % y un 4 % del líquido queda adherido a las paredes o debajo del tubo de succión cuando el atomizador empieza a fallar. En un frasco de 100 ml, eso equivale a unos 20 a 40 sprays que no llegan a salir."
+      }
+    },
+    {
+      "id": "factores-que-desperdician-sprays",
+      "heading": "Errores que reducen el rendimiento de tus pulverizaciones",
+      "level": 2,
+      "paragraphs": [
+        "Muchas personas sienten que su frasco se vacía demasiado rápido sin haber aumentado su dosis consciente. En la práctica, hay hábitos cotidianos que desperdician entre un 15 % y un 25 % del perfume.",
+        "Pulsar el atomizador a medio recorrido genera gotas gruesas que escurren por la piel en lugar de formar una bruma uniforme, obligando a repetir el gesto. También se pierde rendimiento cuando se atomiza desde más de 25 centímetros de distancia, ya que gran parte de la nube acaba flotando en el aire del baño en vez de fijarse en el cuello o el pecho."
+      ],
+      "bullets": [
+        "Atomizar a 10–15 cm de la piel para maximizar el contacto de las microgotas.",
+        "Presionar la válvula de forma firme y completa en un solo movimiento.",
+        "Guardar el frasco lejos del vapor de la ducha y la luz solar directa para evitar evaporación por la junta."
+      ]
+    },
+    {
+      "id": "cuando-comprar-30-50-100-ml",
+      "heading": "Cuándo conviene elegir 30 ml, 50 ml o 100 ml",
+      "level": 2,
+      "paragraphs": [
+        "Elegir el tamaño adecuado evita acumular frascos a medio usar o pagar de más por mililitro. El formato de 30 ml es ideal para perfumes intensos de invierno o viajes en cabina; el de 50 ml funciona si rotas entre cuatro o cinco fragancias. Para tu perfume diario, 100 ml o 200 ml reducen el precio por spray entre un 25 % y un 40 %."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas aplicaciones diarias da un perfume de 100 ml?",
+      "answer": "Tomando el estándar de 1.000 sprays por frasco, un perfume de 100 ml ofrece 500 días usando 2 sprays, 333 días con 3 sprays y 250 días con 4 sprays diarios."
+    },
+    {
+      "question": "¿Por qué algunos atomizadores gastan más perfume que otros?",
+      "answer": "Porque cada fabricante calibra el diámetro de la boquilla y la cámara de presión de forma distinta. Los atomizadores presurizados de gama alta entregan entre 0,11 y 0,13 ml por pulsación, mientras que los viales de muestra apenas liberan 0,06 ml."
+    },
+    {
+      "question": "¿Cuánto dura un frasco de 50 ml si lo uso todos los días?",
+      "answer": "Con unos 500 sprays totales y una pauta media de 4 pulverizaciones al día, un perfume de 50 ml dura aproximadamente 4 meses continuos (125 puestas)."
+    },
+    {
+      "question": "¿Los viales de muestra de 2 ml alcanzan para probar bien un perfume?",
+      "answer": "Sí. Un vial de 2 ml con atomizador fino entrega entre 25 y 30 sprays, lo que permite realizar entre 6 y 8 pruebas completas en diferentes climas antes de comprar el frasco grande."
+    }
+  ],
+  "relatedSlugs": [
+    "perfumes-formato-200-ml-mejor-rendimiento-ahorro",
+    "mejores-sets-estuches-regalo-perfumes-amazon",
+    "perfumes-recargables-refill-oficiales-ahorro",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

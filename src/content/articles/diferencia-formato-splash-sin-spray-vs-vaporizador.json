@@ -1,0 +1,201 @@
+{
+  "id": 242,
+  "slug": "diferencia-formato-splash-sin-spray-vs-vaporizador",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rendimiento-pulverizaciones-y-calculadora",
+  "title": "Perfume Splash Sin Atomizador vs Vaporizador: Consumo y Oxidación",
+  "metaDescription": "Por qué los frascos abiertos sin spray oxidan más rápido y cómo convertir una colonia splash en vaporizador con decants. Guía práctica en español.",
+  "primaryKeyword": "perfume splash vs vaporizador consumo",
+  "secondaryKeywords": [
+    "perfume splash vs vaporizador consumo precio",
+    "perfume splash vs vaporizador consumo duracion",
+    "perfume splash vs vaporizador consumo amazon"
+  ],
+  "searchIntentSummary": "Intención informativa práctica resolviendo perfume splash vs vaporizador consumo con datos técnicos y cálculo de rendimiento.",
+  "amazonBrandsModels": [
+    "Calvin Klein CK One 200 ml",
+    "Kit Viales Vidrio 10 ml"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "EDC, Aftershave, EDT y Splash",
+    "olfactoryFamily": "Guía Técnica de Envases",
+    "longevityHours": "Depende de dosis y oxidación",
+    "spraysRecommended": "1 ml = 10 sprays vs 1–2 ml por splash",
+    "bestSeason": "Todo el año"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1262,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un frasco splash sin atomizador consume entre 3 y 6 veces más líquido por aplicación que un vaporizador convencional: cada volcado en la palma libera entre 0,8 y 1,5 ml, frente a los 0,30 o 0,40 ml de cuatro pulverizaciones. Además, la entrada repetida de oxígeno y el contacto con la piel aceleran la oxidación de los cítricos y reducen la vida útil del aroma.",
+  "products": [
+    {
+      "name": "Calvin Klein CK One 200 ml",
+      "badge": "Caso Práctico Splash/Spray",
+      "bestFor": "Quienes compran frascos grandes de 200 ml con tapón de rosca y buscan dosificarlo sin desperdicio",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "200 ml (~2.000 sprays con cabezal)",
+      "longevity": "4 a 5 horas",
+      "priceRange": "28 € – 38 €",
+      "keySpecs": [
+        "Incluye tapón de rosca de serie y atomizador intercambiable en muchas ediciones",
+        "Permite trasvasar fácilmente a viales de bolsillo con pipeta o embudo",
+        "Formato de 200 ml con costo por mililitro muy reducido"
+      ],
+      "pros": [
+        "Excelente relación cantidad-precio para uso diario fresco y cítrico",
+        "Fácil de dividir en atomizadores de 10 ml para proteger el frasco principal"
+      ],
+      "cons": [
+        "Si se aplica directamente como splash sin montar el spray, el frasco se agota en pocos meses"
+      ],
+      "analysis": "Calvin Klein CK One en su formato de 200 ml es el ejemplo más conocido de fragancia diseñada originalmente con cuello abierto y bomba roscable opcional. Quien lo usa vertiendo líquido en la mano consume fácilmente 1,5 ml por mañana, agotando la botella en unas 130 puestas. En cambio, montando el vaporizador o rellenando decants de 10 ml, el mismo contenido supera las 500 aplicaciones con mucha mejor proyección.",
+      "queryES": "Calvin Klein CK One 200 ml",
+      "queryUS": "Calvin Klein CK One 6.7 oz"
+    },
+    {
+      "name": "Kit Viales Vidrio 10 ml",
+      "badge": "Solución de Ahorro",
+      "bestFor": "Convertir colonias splash, aftershaves o frascos de rosca en vaporizadores precisos",
+      "concentration": "Atomizadores recargables",
+      "bottleSize": "Pack x 5 o x 10 unidades de 10 ml",
+      "longevity": "N/A (envase de vidrio)",
+      "priceRange": "9 € – 15 €",
+      "keySpecs": [
+        "Vidrio borosilicato o grueso que no altera las notas cítricas ni amaderadas",
+        "Boquilla de niebla fina con entrega media de 0,08 a 0,09 ml por pulsación",
+        "Incluye mini embudos y pipetas graduadas para trasvase limpio"
+      ],
+      "pros": [
+        "Reduce el consumo por aplicación hasta un 75 % frente al uso directo en palma",
+        "Mantiene el frasco madre cerrado en un armario oscuro, frenando la oxidación"
+      ],
+      "cons": [
+        "Requiere 2 minutos de trasvase cuidadoso para evitar derrames en el cuello del frasco"
+      ],
+      "analysis": "Disponer de un kit de viales de vidrio con atomizador de 10 ml resuelve los dos grandes problemas del formato splash: el exceso de dosis y la exposición al aire. Al rellenar un vial de 10 ml para 25 días de uso y dejar la botella grande sellada, evitas abrir el frasco madre decenas de veces y transformas cualquier colonia clásica en una bruma uniforme.",
+      "queryES": "Kit Viales Vidrio 10 ml atomizador perfume",
+      "queryUS": "10 ml glass perfume atomizer bottles kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-consumo-real-splash-vs-spray",
+      "heading": "Consumo real por aplicación: splash frente a vaporizador",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia matemática entre verter un perfume en la mano y pulverizarlo con válvula es enorme. Un atomizador estándar de perfumería dispensa alrededor de 0,10 ml por clic; incluso aplicando 4 sprays generosos, solo consumes 0,40 ml de fragancia por puesta.",
+        "En un frasco splash sin spray —habitual en aguas de colonia clásicas, aftershaves tradicionales, miniaturas de 5 ml y formatos de 200 o 400 ml— el control del caudal depende del pulso y de la apertura del cuello. Un volcado rápido en la palma suele liberar entre 0,8 y 1,5 ml, y parte de ese líquido queda absorbido en las manos antes de llegar al cuello."
+      ],
+      "bullets": [
+        "Vaporizador estándar (4 sprays): ~0,40 ml por aplicación (250 puestas por cada 100 ml).",
+        "Atomizador fino de vial (4 sprays): ~0,32 ml por aplicación (312 puestas por cada 100 ml).",
+        "Splash moderado en palma: ~1,00 ml por aplicación (100 puestas por cada 100 ml).",
+        "Splash generoso en cuello y pecho: ~1,50 ml por aplicación (66 puestas por cada 100 ml)."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-splash-vaporizador",
+      "heading": "Tabla comparativa de rendimiento, costo y conservación",
+      "level": 2,
+      "paragraphs": [
+        "Para visualizar cuánto dinero y duración pierdes al aplicar directamente desde un frasco abierto, conviene comparar ambos sistemas sobre una botella idéntica de 100 ml."
+      ],
+      "table": {
+        "caption": "Comparativa técnica entre aplicación splash y vaporizador en frasco de 100 ml",
+        "headers": [
+          "Parámetro técnico",
+          "Formato Splash (sin spray)",
+          "Vaporizador estándar (0,10 ml)",
+          "Impacto en el usuario"
+        ],
+        "rows": [
+          [
+            "Volumen medio por uso",
+            "0,80 a 1,50 ml",
+            "0,30 a 0,40 ml",
+            "El splash gasta 3 a 4 veces más líquido"
+          ],
+          [
+            "Puestas totales en 100 ml",
+            "65 a 125 aplicaciones",
+            "250 a 330 aplicaciones",
+            "Un frasco spray rinde más del doble de días"
+          ],
+          [
+            "Superficie de evaporación",
+            "Concentrada y húmeda",
+            "Microgotas dispersas",
+            "El spray proyecta mejor en las primeras 2 horas"
+          ],
+          [
+            "Riesgo de oxidación",
+            "Alto (cuello abierto + contacto)",
+            "Bajo (válvula sellada)",
+            "Las notas cítricas en splash duran menos meses"
+          ],
+          [
+            "Contaminación del líquido",
+            "Posible si toca dedos o piel",
+            "Nula (circuito unidireccional)",
+            "Mayor higiene y estabilidad química en spray"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-oxidan-mas-rapido-los-frascos-splash",
+      "heading": "Por qué los frascos abiertos sin spray se oxidan antes",
+      "level": 2,
+      "paragraphs": [
+        "Cada vez que desenroscas un frasco splash, toda la columna de aire del interior se renueva con oxígeno fresco y humedad ambiental del cuarto de baño. Si además apoyas el dedo o la palma directamente sobre la boca del vidrio para frenar el chorro, introduces lípidos cutáneos y trazas de bacterias dentro del alcohol.",
+        "Ese oxígeno reacciona primero con los terpenos más volátiles, especialmente el limoneno y el linalol presentes en salidas de bergamota, limón, neroli y lavanda. Al cabo de 12 o 18 meses de aperturas frecuentes, un frasco splash pierde chispa inicial, oscurece su color y desarrolla un matiz ligeramente avinagrado o metálico que rara vez aparece en un vaporizador hermético."
+      ],
+      "callout": {
+        "label": "Regla de conservación en formatos de rosca",
+        "text": "Nunca apoyes la boca de un frasco splash directamente contra tu piel. Si no tienes atomizador a mano, deja caer unas gotas limpias en el hueco de la palma sin tocar el borde de vidrio y vuelve a cerrar el tapón de inmediato."
+      }
+    },
+    {
+      "id": "como-convertir-colonia-splash-en-vaporizador",
+      "heading": "Cómo convertir cualquier perfume splash en vaporizador paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Transformar una colonia de rosca, un aftershave o un frasco antiguo en un spray eficiente cuesta pocos euros y multiplica por tres el número de aplicaciones reales. Solo necesitas viales de vidrio oscuro o transparente con rosca de buena calidad y una pipeta Pasteur de plástico graduada.",
+        "En lugar de usar un embudo ancho —donde siempre queda perfume adherido a las paredes—, aspira 9 o 10 ml con la pipeta desde el frasco madre e inyéctalos directo en el vial. Cierra el frasco grande con firmeza y guárdalo en su caja lejos de la luz; cuando se vacíe el vial de 10 ml al cabo de tres o cuatro semanas, repite la operación."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué algunas marcas siguen vendiendo perfumes en formato splash?",
+      "answer": "Principalmente en aguas de colonia familiares de 200 a 500 ml, aftershaves clásicos y miniaturas de colección de 5 ml, donde el costo de fabricar una válvula presurizada encarecería el envase o rompería la estética tradicional."
+    },
+    {
+      "question": "¿Un perfume aplicado en splash dura más en la piel que en spray?",
+      "answer": "Al depositar más mililitros en un solo punto puede sentirse más húmedo al principio, pero proyecta peor porque no atomiza en microgotas y además se desperdicia parte del líquido en las palmas de las manos."
+    },
+    {
+      "question": "¿Se puede poner un cabezal de spray directamente en un frasco splash?",
+      "answer": "Solo si el fabricante incluye una bomba con el mismo paso de rosca (como ocurre en formatos de 200 ml de Calvin Klein). En la mayoría de frascos antiguos o aftershaves, la rosca no es estándar y conviene trasvasar a viales de vidrio de 10 ml."
+    },
+    {
+      "question": "¿Cuánto tarda en estropearse un frasco splash abierto?",
+      "answer": "Si se guarda en un lugar fresco y oscuro, suele mantenerse estable entre 24 y 36 meses. Si permanece en el baño expuesto a luz y calor abriéndose a diario, las notas cítricas pueden degradarse en menos de un año."
+    }
+  ],
+  "relatedSlugs": [
+    "perfumes-formato-200-ml-mejor-rendimiento-ahorro",
+    "mejores-sets-estuches-regalo-perfumes-amazon",
+    "perfumes-recargables-refill-oficiales-ahorro",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

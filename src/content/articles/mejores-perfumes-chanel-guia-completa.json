@@ -1,0 +1,296 @@
+{
+  "id": 77,
+  "slug": "mejores-perfumes-chanel-guia-completa",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "perfumes-disenador-hombre",
+  "title": "Mejores Perfumes Chanel: Bleu, Coco Mademoiselle y Chance",
+  "metaDescription": "Análisis de los iconos masculinos y femeninos de Chanel, sus diferencias de concentración y cuánto rinde cada presentación. Precios en Amazon.",
+  "primaryKeyword": "mejores perfumes chanel",
+  "secondaryKeywords": [
+    "mejores perfumes chanel precio",
+    "mejores perfumes chanel duracion",
+    "mejores perfumes chanel amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) centrada en mejores perfumes chanel con modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Bleu de Chanel EDP",
+    "Chanel Allure Homme Sport",
+    "Chanel Coco Mademoiselle",
+    "Chanel Chance Eau Tendre"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "EDT y Eau de Parfum",
+    "olfactoryFamily": "Amaderada, Chipre Floral y Fresca",
+    "longevityHours": "6 a 10 horas en piel",
+    "spraysRecommended": "3 a 4 pulverizaciones",
+    "bestSeason": "Todo el año (según línea)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "8 min de lectura",
+  "wordCount": 1592,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores perfumes de Chanel destacan por su equilibrio entre materias primas pulidas y versatilidad todo el año: en hombre lideran Bleu de Chanel EDP (máxima elegancia azul y 8–10 h de fijación) y Allure Homme Sport (frescor cítrico cremoso); en mujer brillan Coco Mademoiselle EDP (sofisticación chipre floral) y Chance Eau Tendre (ligereza luminosa diaria).",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de los perfumes más destacados de Chanel",
+    "headers": [
+      "Modelo Chanel",
+      "Concentración",
+      "Duración en piel",
+      "Sprays / frasco aprox.",
+      "Mejor uso"
+    ],
+    "rows": [
+      [
+        "Bleu de Chanel EDP",
+        "Eau de Parfum",
+        "8 a 10 horas",
+        "900 sprays (100 ml)",
+        "Oficina, eventos y todo el año"
+      ],
+      [
+        "Chanel Allure Homme Sport",
+        "Eau de Toilette",
+        "6 a 8 horas",
+        "900 sprays (100 ml)",
+        "Primavera, verano y uso casual"
+      ],
+      [
+        "Chanel Coco Mademoiselle",
+        "Eau de Parfum",
+        "9 a 11 horas",
+        "900 sprays (100 ml)",
+        "Noches, citas y eventos formales"
+      ],
+      [
+        "Chanel Chance Eau Tendre",
+        "Eau de Parfum",
+        "6 a 8 horas",
+        "900 sprays (100 ml)",
+        "Diario diurno y climas templados"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bleu de Chanel EDP",
+      "badge": "Icono Masculino",
+      "bestFor": "Quien busca un único perfume masculino elegante que funcione en oficina, bodas y salidas nocturnas",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 100 ml / 150 ml",
+      "longevity": "8 a 10 horas",
+      "priceRange": "130 € – 175 €",
+      "keySpecs": [
+        "Notas: pomelo, jengibre, incienso, sándalo, cedro y ámbar",
+        "Atomizador presurizado de caudal amplio (~0,11 ml/spray)",
+        "~900 pulverizaciones reales en el frasco de 100 ml",
+        "300 aplicaciones usando 3 sprays por puesta"
+      ],
+      "pros": [
+        "Equilibrio impecable entre frescor cítrico y fondo amaderado con incienso",
+        "Nunca resulta invasivo ni vulgar en entornos profesionales",
+        "Disponible en formato de 150 ml con mejor precio por mililitro"
+      ],
+      "cons": [
+        "Precio elevado y pocos descuentos en campañas generales",
+        "Su atomizador generoso gasta algo más rápido si pulsas fuerte"
+      ],
+      "analysis": "Bleu de Chanel Eau de Parfum es la referencia absoluta de los perfumes azules refinados. Frente a propuestas más estridentes, apuesta por una apertura limpia de pomelo y menta que evoluciona hacia un corazón de jengibre y melón seco sobre incienso suave y sándalo cremoso. En piel rinde entre 8 y 10 horas con una estela elegante que rodea sin invadir. Ten en cuenta que los frascos de Chanel montan un atomizador presurizado generoso (~0,11 ml por pulsación), lo que equivale a unos 900 sprays en 100 ml; con 3 sprays diarios tendrás cerca de 300 días de uso.",
+      "queryES": "Bleu de Chanel Eau de Parfum 100 ml",
+      "queryUS": "Bleu de Chanel Eau de Parfum 3.4 oz"
+    },
+    {
+      "name": "Chanel Allure Homme Sport",
+      "badge": "Mejor Fresco Diario",
+      "bestFor": "Días cálidos, ropa informal, gimnasio y primavera-verano con un toque cremoso distintivo",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "50 ml / 100 ml / 150 ml",
+      "longevity": "6 a 8 horas",
+      "priceRange": "105 € – 145 €",
+      "keySpecs": [
+        "Notas: mandarina sanguina, aldehídos marinos, neroli, haba tonka y almizcle",
+        "~900 pulverizaciones en el envase de 100 ml",
+        "Secado limpio cremoso que supera la media de los EDT frescos",
+        "225 puestas con 4 sprays diarios"
+      ],
+      "pros": [
+        "Fresco y energético sin caer en el olor genérico de gel de ducha",
+        "Muy fácil de gustar a cualquier edad",
+        "Buena fijación para ser un Eau de Toilette veraniego"
+      ],
+      "cons": [
+        "Proyección moderada tras las primeras dos horas",
+        "En invierno frío pierde fuerza frente a Eau Extreme"
+      ],
+      "analysis": "Chanel Allure Homme Sport demuestra que un perfume deportivo puede oler sofisticado. Combina mandarina jugosa y notas marinas luminosas con un fondo sorprendentemente cremoso de haba tonka, vainilla ligera y almizcle blanco. Aunque es un Eau de Toilette, aguanta de 6 a 8 horas en piel en climas templados o cálidos. Con 4 sprays diarios, el frasco de 100 ml rinde algo más de siete meses de uso continuo.",
+      "queryES": "Chanel Allure Homme Sport 100 ml",
+      "queryUS": "Chanel Allure Homme Sport 3.4 oz"
+    },
+    {
+      "name": "Chanel Coco Mademoiselle",
+      "badge": "Clásico Femenino",
+      "bestFor": "Mujeres que buscan elegancia atemporal con gran fijación desde la mañana hasta la noche",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 100 ml / 200 ml",
+      "longevity": "9 a 11 horas",
+      "priceRange": "135 € – 180 €",
+      "keySpecs": [
+        "Notas: naranja siciliana, bergamota, rosa turca, jazmín y pachulí limpio",
+        "~900 pulverizaciones en el frasco de 100 ml",
+        "Estela distinguida y duradera sin exceso de azúcar",
+        "300 aplicaciones con 3 sprays por puesta"
+      ],
+      "pros": [
+        "Duración sobresaliente de más de 9 horas en piel y días en ropa",
+        "Pachulí fraccionado limpio que aporta clase sin resultar terroso",
+        "Funciona igual de bien con traje de oficina que con vestido de noche"
+      ],
+      "cons": [
+        "Perfil muy conocido que mucha gente identifica al instante",
+        "Puede resultar intenso si se exceden 4 sprays en verano"
+      ],
+      "analysis": "Chanel Coco Mademoiselle Eau de Parfum es uno de los chipres florales modernos mejor construidos del mercado. Abre con una explosión brillante de naranja y bergamota que da paso a rosa y jazmín sostenidos por un pachulí sumamente pulido, vetiver y vainilla ligera. En piel alcanza entre 9 y 11 horas reales con solo 3 pulverizaciones. Su presentación de 100 ml aporta cerca de 900 sprays presurizados, rindiendo unas 300 aplicaciones completas.",
+      "queryES": "Chanel Coco Mademoiselle Eau de Parfum 100 ml",
+      "queryUS": "Chanel Coco Mademoiselle Eau de Parfum 3.4 oz"
+    },
+    {
+      "name": "Chanel Chance Eau Tendre",
+      "badge": "Luminoso y Delicado",
+      "bestFor": "Uso diario en oficina, primavera y verano para quienes prefieren aromas limpios y suaves",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 100 ml / 150 ml",
+      "longevity": "6 a 8 horas",
+      "priceRange": "125 € – 165 €",
+      "keySpecs": [
+        "Notas: membrillo, pomelo, jazmín, rosa y almizcle blanco",
+        "Versión EDP notablemente más duradera que el EDT rosa claro",
+        "~900 sprays en 100 ml (~225 a 300 días de uso)",
+        "Estela aérea, limpia y nada invasiva"
+      ],
+      "pros": [
+        "Sensación de limpieza elegante y frescor afrutado natural",
+        "Imposible que resulte pesado en espacios cerrados",
+        "La versión EDP corrige la corta duración del EDT original"
+      ],
+      "cons": [
+        "Proyección discreta pensada para distancias cortas",
+        "Precio alto para un perfil floral afrutado suave"
+      ],
+      "analysis": "Chanel Chance Eau Tendre en concentración Eau de Parfum eleva la delicadeza del clásico frasco redondo añadiendo rosa aterciopelada y almizcles más persistentes al dúo de pomelo y membrillo. Ofrece entre 6 y 8 horas en piel con una estela pulcra ideal para trabajar, estudiar o días calurosos. Aplicando 3 o 4 sprays, el frasco de 100 ml dura entre siete y diez meses.",
+      "queryES": "Chanel Chance Eau Tendre Eau de Parfum 100 ml",
+      "queryUS": "Chanel Chance Eau Tendre Eau de Parfum 3.4 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "caudal-atomizador-chanel",
+      "heading": "El detalle técnico de Chanel: su atomizador presurizado",
+      "level": 2,
+      "paragraphs": [
+        "Quienes cambian por primera vez de un perfume estándar a una botella de Chanel suelen notar una nube más densa y amplia al presionar la válvula. La casa francesa utiliza atomizadores presurizados de excelente calidad que entregan alrededor de 0,11 ml por pulsación completa.",
+        "Esto significa que un frasco de 100 ml de Chanel rinde aproximadamente 900 sprays en lugar de los 1.000 habituales de boquillas más estrechas. A cambio, la distribución sobre la piel es tan uniforme que normalmente basta con 3 pulverizaciones en lugar de 4 o 5 para conseguir la misma cobertura."
+      ],
+      "callout": {
+        "label": "Regla de dosificación Chanel",
+        "text": "Con atomizadores presurizados de Chanel, presiona firme hasta el fondo para aprovechar la bruma fina; 3 sprays (dos en cuello y uno en pecho) ofrecen el equilibrio perfecto entre estela y duración."
+      }
+    },
+    {
+      "id": "edt-vs-edp-vs-parfum-chanel",
+      "heading": "Cómo cambia el rendimiento entre EDT, EDP y Parfum en Chanel",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de una misma línea como Bleu de Chanel o Coco Mademoiselle, elegir entre Eau de Toilette y Eau de Parfum modifica tanto la duración como el carácter de las notas.",
+        "En Chanel, los EDT suelen priorizar una salida cítrica más chispeante y ligera para clima cálido, mientras que los EDP redondean las maderas, el ámbar o las flores para ganar entre dos y tres horas extra de fijación."
+      ],
+      "table": {
+        "caption": "Diferencia de rendimiento y costo por puesta en la gama Chanel (frascos de 100 ml)",
+        "headers": [
+          "Perfume Chanel",
+          "Sprays aprox. (100 ml)",
+          "Dosis recomendada",
+          "Puestas totales",
+          "Costo aprox. / puesta"
+        ],
+        "rows": [
+          [
+            "Bleu de Chanel EDP",
+            "~900 sprays",
+            "3 sprays",
+            "300 puestas",
+            "0,43 € – 0,58 €"
+          ],
+          [
+            "Allure Homme Sport EDT",
+            "~900 sprays",
+            "4 sprays",
+            "225 puestas",
+            "0,46 € – 0,64 €"
+          ],
+          [
+            "Coco Mademoiselle EDP",
+            "~900 sprays",
+            "3 sprays",
+            "300 puestas",
+            "0,45 € – 0,60 €"
+          ],
+          [
+            "Chance Eau Tendre EDP",
+            "~900 sprays",
+            "3 sprays",
+            "300 puestas",
+            "0,41 € – 0,55 €"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "autenticidad-al-comprar-chanel",
+      "heading": "Qué revisar al comprar perfumes Chanel online",
+      "level": 2,
+      "paragraphs": [
+        "Chanel mantiene una política de distribución muy estricta y raramente participa en liquidaciones agresivas. Por ello, es una de las marcas más imitadas en marketplaces de terceros.",
+        "Antes de comprar en Amazon, comprueba que el vendedor sea un distribuidor verificado o directamente Amazon, desconfía de precios por debajo de la mitad de tarifa y verifica al recibir el producto que el código de lote de cuatro dígitos esté grabado con láser o tinta limpia tanto en la caja como en la base del frasco."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál Chanel elegir según tu estilo y presupuesto",
+    "paragraphs": [
+      "Si buscas un único perfume masculino para absolutamente todo —oficina, cenas, eventos formales y uso diario— Bleu de Chanel EDP es la compra más segura y equilibrada de la marca. Si vives en zonas muy cálidas o prefieres algo más deportivo y juvenil, Allure Homme Sport cumple con creces.",
+      "En el catálogo femenino, Coco Mademoiselle EDP es imbatible cuando quieres presencia elegante y más de nueve horas de duración, mientras que Chance Eau Tendre EDP brilla como firma diurna fresca y sofisticada.",
+      "Si usas tu Chanel favorito a diario, considera los formatos de 150 ml (en Bleu o Allure) o 200 ml (en Coco Mademoiselle): aunque el desembolso inicial es mayor, el precio por mililitro baja de forma notable."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el perfume de Chanel que más dura en piel?",
+      "answer": "Entre los más populares de la marca, Coco Mademoiselle EDP (9 a 11 horas) y Bleu de Chanel EDP (8 a 10 horas) ofrecen la mayor fijación real."
+    },
+    {
+      "question": "¿Es mejor Bleu de Chanel EDT, EDP o Parfum?",
+      "answer": "El Eau de Parfum es el punto dulce: dura claramente más que el EDT y proyecta mejor que el Parfum en clima templado, siendo el más versátil de los tres."
+    },
+    {
+      "question": "¿Cuántos sprays tiene un frasco de Chanel de 100 ml?",
+      "answer": "Debido a su atomizador presurizado de caudal amplio (~0,11 ml por pulsación), un frasco de 100 ml de Chanel entrega alrededor de 900 sprays reales."
+    },
+    {
+      "question": "¿Vale la pena la versión EDP de Chance Eau Tendre frente al EDT?",
+      "answer": "Sí. Aunque el EDT es ligeramente más fresco en la salida, el EDP añade cuerpo floral y almizcle que suman unas dos horas extra de duración."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-perfumes-hombre-larga-duracion",
+    "dior-sauvage-eau-de-parfum-analisis-duracion-rendimiento",
+    "bleu-de-chanel-eau-de-parfum-analisis-opiniones",
+    "mejores-perfumes-mujer-elegantes-duraderos"
+  ]
+}

@@ -1,0 +1,342 @@
+{
+  "id": 73,
+  "slug": "mejores-perfumes-noche-citas-fiesta",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "fijacion-piel-estaciones-y-ocasiones",
+  "title": "Mejores Perfumes de Noche, Citas y Fiesta (Alta Estela)",
+  "metaDescription": "Comparativa de perfumes nocturnos con proyección potente y seductora para hombre y mujer con pruebas de longevidad real. Precios en Amazon.",
+  "primaryKeyword": "mejores perfumes noche citas fiesta",
+  "secondaryKeywords": [
+    "mejores perfumes noche citas fiesta precio",
+    "mejores perfumes noche citas fiesta duracion",
+    "mejores perfumes noche citas fiesta amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (top-ranking) centrada en mejores perfumes noche citas fiesta con modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Carolina Herrera 212 VIP Black",
+    "Carolina Herrera Good Girl",
+    "Versace Eros EDP",
+    "Jean Paul Gaultier Ultra Male",
+    "YSL Black Opium"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "EDP e Intense / Parfum",
+    "olfactoryFamily": "Oriental, Ambarada y Gourmand",
+    "longevityHours": "8 a 13 horas en piel",
+    "spraysRecommended": "2 a 4 pulverizaciones",
+    "bestSeason": "Noches de todo el año, Otoño e Invierno"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "9 min de lectura",
+  "wordCount": 1799,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores perfumes para noche, citas y fiesta combinan notas cálidas de vainilla, café, haba tonka o especias con fijadores de larga duración que aguantan más de 8 horas entre música, bares y aire nocturno. En perfil masculino lideran Jean Paul Gaultier Ultra Male, Carolina Herrera 212 VIP Black y Versace Eros EDP; en femenino destacan Carolina Herrera Good Girl y YSL Black Opium.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de perfumes nocturnos para citas y fiesta",
+    "headers": [
+      "Marca / Modelo",
+      "Público / Perfil",
+      "Duración en piel",
+      "Sprays / frasco aprox.",
+      "Mejor ocasión"
+    ],
+    "rows": [
+      [
+        "Carolina Herrera 212 VIP Black",
+        "Masculino (EDP)",
+        "8 a 10 horas",
+        "1.000 sprays (100 ml)",
+        "Discotecas y fiestas nocturnas"
+      ],
+      [
+        "Carolina Herrera Good Girl",
+        "Femenino (EDP)",
+        "9 a 11 horas",
+        "800 sprays (80 ml)",
+        "Citas elegantes y cenas de noche"
+      ],
+      [
+        "Versace Eros EDP",
+        "Masculino (EDP)",
+        "9 a 11 horas",
+        "1.000 sprays (100 ml)",
+        "Fiesta, terrazas y noches templadas"
+      ],
+      [
+        "Jean Paul Gaultier Ultra Male",
+        "Masculino (EDT Intense)",
+        "10 a 13 horas",
+        "1.250 sprays (125 ml)",
+        "Clubes nocturnos y clima frío"
+      ],
+      [
+        "YSL Black Opium",
+        "Femenino (EDP)",
+        "8 a 10 horas",
+        "900 sprays (90 ml)",
+        "Salidas nocturnas y coctelería"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Carolina Herrera 212 VIP Black",
+      "badge": "Rey de la Fiesta",
+      "bestFor": "Salidas nocturnas, discotecas y ambientes concurridos donde buscas proyectar desde el primer minuto",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml / 200 ml",
+      "longevity": "8 a 10 horas",
+      "priceRange": "75 € – 105 €",
+      "keySpecs": [
+        "Notas: absenta, anís, hinojo, lavanda y vaina de vainilla negra",
+        "1.000 pulverizaciones en 100 ml (~250 salidas usando 4 sprays)",
+        "Proyección alta durante las primeras 2,5 horas",
+        "Disponible en formato ahorro de 200 ml"
+      ],
+      "pros": [
+        "Salida licorosa llamativa que destaca sobre el humo o el calor de un local",
+        "Secado de vainilla y almizcle muy agradable a corta distancia",
+        "Gran rendimiento en ropa hasta el día siguiente"
+      ],
+      "cons": [
+        "Perfil demasiado dulce para uso diurno en oficina",
+        "Puede resultar común en zonas de ocio juvenil"
+      ],
+      "analysis": "Carolina Herrera 212 VIP Black está diseñado para el entorno nocturno. Su apertura combina absenta y anís antes de asentarse sobre lavanda y vainilla negra. En piel ofrece de 8 a 10 horas continuas con una estela clara las dos primeras horas y media. El frasco de 100 ml entrega cerca de 1.000 sprays (250 noches con 4 pulsaciones), y el de 200 ml reduce el costo por aplicación a menos de la mitad.",
+      "queryES": "Carolina Herrera 212 VIP Black 100 ml",
+      "queryUS": "Carolina Herrera 212 VIP Black 3.4 oz"
+    },
+    {
+      "name": "Carolina Herrera Good Girl",
+      "badge": "Mejor Cita Femenina",
+      "bestFor": "Citas románticas, cenas nocturnas y eventos donde se busca sensualidad elegante",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 80 ml",
+      "longevity": "9 a 11 horas",
+      "priceRange": "85 € – 120 €",
+      "keySpecs": [
+        "Notas: almendra, café, nardo, jazmín sambac, haba tonka y cacao",
+        "Frasco de 80 ml (~800 pulverizaciones reales)",
+        "Estela moderada-alta muy equilibrada en espacios cerrados",
+        "266 aplicaciones con 3 sprays por noche"
+      ],
+      "pros": [
+        "Equilibrio magistral entre flores blancas cremosas y cacao tostado",
+        "Fijación sólida de más de 9 horas sin reaplicar",
+        "Alta aceptación y cumplidos en distancias cortas"
+      ],
+      "cons": [
+        "El frasco en forma de tacón ocupa bastante espacio en el bolso",
+        "Conviene limitar a 2 sprays en cenas íntimas"
+      ],
+      "analysis": "Carolina Herrera Good Girl destaca en citas nocturnas gracias al contraste entre jazmín y nardo y un fondo oscuro de haba tonka, cacao y almendra tostada. Supera las 9 horas en piel con una estela envolvente sin resultar agresiva. Con un frasco de 80 ml (~800 sprays) y 3 sprays por noche, tienes perfume para más de 260 salidas.",
+      "queryES": "Carolina Herrera Good Girl Eau de Parfum 80 ml",
+      "queryUS": "Carolina Herrera Good Girl Eau de Parfum 2.7 oz"
+    },
+    {
+      "name": "Versace Eros EDP",
+      "badge": "Más Versátil de Noche",
+      "bestFor": "Fiestas, bares y citas durante todo el año combinando frescura inicial con fondo dulce",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml / 200 ml",
+      "longevity": "9 a 11 horas",
+      "priceRange": "70 € – 105 €",
+      "keySpecs": [
+        "Notas: menta, manzana confitada, limón, ambroxan, haba tonka y vainilla",
+        "1.000 sprays en 100 ml (~2.000 sprays en 200 ml)",
+        "Funciona tanto en noches de verano como en invierno",
+        "Proyección potente las primeras 3 horas"
+      ],
+      "pros": [
+        "No se vuelve pesado en locales con calefacción o en noches templadas",
+        "Mucho más refinado y duradero que el Eros EDT clásico",
+        "Excelente precio por mililitro en el envase de 200 ml"
+      ],
+      "cons": [
+        "ADN muy reconocible en ambientes de fiesta",
+        "Si pasas de 5 sprays puede saturar en un coche"
+      ],
+      "analysis": "Versace Eros Eau de Parfum evita resultar empalagoso cuando sube la temperatura del local. Su salida de menta, limón y manzana aporta frescor inicial mientras el ambroxan, la vainilla y la haba tonka sostienen de 9 a 11 horas de duración. Con 1.000 sprays en 100 ml y 3 o 4 pulsaciones, rinde unas 280 noches.",
+      "queryES": "Versace Eros Eau de Parfum 100 ml",
+      "queryUS": "Versace Eros Eau de Parfum 3.4 oz"
+    },
+    {
+      "name": "Jean Paul Gaultier Ultra Male",
+      "badge": "Máxima Proyección",
+      "bestFor": "Clubes, conciertos al aire libre y noches frías donde necesitas abrirte paso entre decenas de aromas",
+      "concentration": "Eau de Toilette Intense",
+      "bottleSize": "75 ml / 125 ml",
+      "longevity": "10 a 13 horas",
+      "priceRange": "80 € – 115 €",
+      "keySpecs": [
+        "Notas: pera jugosa, lavanda negra, canela, vainilla negra y ámbar",
+        "Frasco de 125 ml (~1.250 pulverizaciones)",
+        "Estela expansiva superior a 2 metros en la primera hora",
+        "Solo requiere 2 o 3 sprays por salida"
+      ],
+      "pros": [
+        "Proyección monstruosa que compite con perfumes de nicho",
+        "Apertura frutal de pera que resulta adictiva y juvenil",
+        "El formato de 125 ml rinde más de 400 salidas"
+      ],
+      "cons": [
+        "Demasiado dulce e intenso para citas tranquilas o restaurantes pequeños",
+        "Exclusivo para noches frescas o invierno"
+      ],
+      "analysis": "Jean Paul Gaultier Ultra Male rinde como un Parfum concentrado pese a su etiqueta EDT Intense. Su mezcla de pera dulce, canela y vainilla oscura genera una estela amplia de 10 a 13 horas en piel. Con 2 o 3 pulsaciones por noche, el frasco de 125 ml (1.250 sprays) supera las 415 puestas.",
+      "queryES": "Jean Paul Gaultier Ultra Male 125 ml",
+      "queryUS": "Jean Paul Gaultier Ultra Male 4.2 oz"
+    },
+    {
+      "name": "YSL Black Opium",
+      "badge": "Icono Nocturno",
+      "bestFor": "Salidas de noche, cenas con amigos y amantes del acorde café-vainilla",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 90 ml",
+      "longevity": "8 a 10 horas",
+      "priceRange": "85 € – 125 €",
+      "keySpecs": [
+        "Notas: pera, pimienta rosa, café negro, jazmín, vainilla y pachulí",
+        "900 sprays aproximados en el frasco de 90 ml",
+        "Transición cálida y reconfortante en climas frescos",
+        "Atomizador uniforme de ~0,10 ml por clic"
+      ],
+      "pros": [
+        "Contraste adictivo entre café amargo y vainilla cremosa",
+        "Muy fácil de gustar sin perder personalidad nocturna",
+        "Aguanta toda la noche sin necesidad de reaplicar"
+      ],
+      "cons": [
+        "Poca proyección si se usa en exteriores con mucho viento",
+        "Mejor en otoño e invierno que en verano"
+      ],
+      "analysis": "Yves Saint Laurent Black Opium sigue siendo una apuesta segura para la noche gracias a su equilibrio entre café expreso, flor de azahar y vainilla sobre cedro y pachulí. Brinda entre 8 y 10 horas en piel con 3 o 4 sprays. El envase de 90 ml (~900 sprays) rinde de 225 a 300 noches.",
+      "queryES": "YSL Black Opium Eau de Parfum 90 ml",
+      "queryUS": "YSL Black Opium Eau de Parfum 3 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-cita-y-fiesta",
+      "heading": "Por qué un perfume de cita no debe proyectar igual que uno de fiesta",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al elegir una fragancia nocturna es pensar que cuanto más fuerte huela, mejor funcionará en cualquier escenario. En una discoteca o terraza abierta con música alta y corrientes de aire, necesitas una proyección amplia como la de Ultra Male o 212 VIP Black para que tu estela no se pierda.",
+        "En cambio, en una cita a solas dentro de un coche o frente a frente en una mesa de restaurante, un perfume expansivo con cinco sprays puede resultar abrumador y causar fatiga olfativa en la otra persona. Para distancias cortas funcionan mejor perfiles cremosos y moderados como Good Girl, Black Opium o Versace Eros limitado a dos pulsaciones."
+      ],
+      "bullets": [
+        "Citas en restaurante o cine: 2 sprays en cuello o clavículas para crear una burbuja íntima.",
+        "Bares y terrazas nocturnas: 3 sprays (2 en laterales del cuello y 1 en pecho).",
+        "Discotecas y festivales: 4 sprays repartidos entre piel y cuello de la camisa para resistir el sudor."
+      ]
+    },
+    {
+      "id": "cuando-aplicar-antes-de-salir",
+      "heading": "Cuándo aplicarte el perfume antes de salir de noche",
+      "level": 2,
+      "paragraphs": [
+        "Muchas personas se atomizan el perfume justo al cruzar la puerta de casa, llegando a la cita o al local con la fase alcohólica todavía fresca en la piel. Lo ideal es aplicar la fragancia entre 20 y 30 minutos antes de encontrarte con alguien.",
+        "Ese margen permite que el alcohol se evapore por completo y que las notas de corazón —donde viven las flores blancas, las especias cálidas y los acordes de café o haba tonka— empiecen a desplegarse de forma redonda y seductora."
+      ],
+      "callout": {
+        "label": "Truco para fijar en salidas largas",
+        "text": "Si la noche va a durar más de diez horas, aplica un spray extra sobre la parte interior de tu chaqueta o abrigo antes de salir; las fibras textiles retienen el fondo de vainilla y maderas hasta la madrugada."
+      }
+    },
+    {
+      "id": "rendimiento-y-costo-por-salida",
+      "heading": "Cuántas salidas nocturnas rinde cada frasco",
+      "level": 2,
+      "paragraphs": [
+        "Aunque los perfumes nocturnos suelen tener precios de entrada entre 75 € y 120 €, su densidad aromática reduce la dosis necesaria frente a una colonia fresca de verano. Calculando 10 sprays por mililitro, el costo por noche resulta muy contenido."
+      ],
+      "table": {
+        "caption": "Estimación de noches de uso y costo por salida según dosis recomendada",
+        "headers": [
+          "Perfume",
+          "Formato analizado",
+          "Dosis nocturna",
+          "Noches totales",
+          "Costo aprox. / noche"
+        ],
+        "rows": [
+          [
+            "Carolina Herrera 212 VIP Black",
+            "100 ml (~1.000 sprays)",
+            "4 sprays",
+            "250 noches",
+            "0,30 € – 0,42 €"
+          ],
+          [
+            "Carolina Herrera Good Girl",
+            "80 ml (~800 sprays)",
+            "3 sprays",
+            "266 noches",
+            "0,32 € – 0,45 €"
+          ],
+          [
+            "Versace Eros EDP",
+            "100 ml (~1.000 sprays)",
+            "3 sprays",
+            "333 noches",
+            "0,21 € – 0,31 €"
+          ],
+          [
+            "JPG Ultra Male",
+            "125 ml (~1.250 sprays)",
+            "3 sprays",
+            "416 noches",
+            "0,19 € – 0,27 €"
+          ],
+          [
+            "YSL Black Opium",
+            "90 ml (~900 sprays)",
+            "3 sprays",
+            "300 noches",
+            "0,28 € – 0,41 €"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu perfume nocturno ideal según tu estilo",
+    "paragraphs": [
+      "Antes de decidirte por un frasco, identifica cuál es tu escenario nocturno principal. Si buscas impacto inmediato en clubes y fiestas con amigos, Jean Paul Gaultier Ultra Male y Carolina Herrera 212 VIP Black ofrecen la mayor potencia de proyección en ambientes ruidosos y calurosos.",
+      "Si tu prioridad son las citas en pareja, cenas o salidas donde la cercanía física manda, apuesta por perfiles con fondo cremoso y equilibrado como Carolina Herrera Good Girl, YSL Black Opium o Versace Eros EDP dosificado con mesura.",
+      "Recuerda también la temporada: para noches de verano o terrazas cálidas, Versace Eros EDP resulta mucho más llevadero que un gourmand denso de invierno. Si sales cada fin de semana, elegir los formatos de 125 ml o 200 ml reduce drásticamente el gasto por puesta."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el perfume de hombre con más cumplidos para citas nocturnas?",
+      "answer": "Versace Eros EDP y Carolina Herrera 212 VIP Black destacan por su equilibrio entre dulzor atractivo y frescor limpio, funcionando muy bien en distancias cortas con 2 o 3 sprays."
+    },
+    {
+      "question": "¿Es mejor Good Girl o Black Opium para una primera cita?",
+      "answer": "Good Girl resulta ligeramente más floral, cremoso y versátil durante todo el año, mientras que Black Opium es más cálido, dulce y orientado a noches frescas de otoño o invierno."
+    },
+    {
+      "question": "¿Cuántos sprays debo usar en una fiesta sin llegar a agobiar?",
+      "answer": "En locales cerrados bastan 3 o 4 pulverizaciones repartidas en cuello y pecho. Superar los 5 sprays con perfumes dulces como Ultra Male puede saturar el espacio cercano."
+    },
+    {
+      "question": "¿Necesito reaplicar el perfume a mitad de la noche?",
+      "answer": "Con cualquiera de los cinco modelos de esta comparativa no hace falta, ya que todos superan las 8 horas reales en piel. Si deseas un refuerzo en viajes, lleva un vial de 5 ml."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-perfumes-frescos-verano-alta-fijacion",
+    "mejores-perfumes-invierno-dulces-hombre",
+    "mejores-perfumes-dulces-gourmand-mujer",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

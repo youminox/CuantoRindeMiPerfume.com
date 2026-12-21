@@ -1,0 +1,195 @@
+{
+  "id": 288,
+  "slug": "como-leer-notas-de-corazon-y-fondo-para-elegir-bien",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fijacion-piel-estaciones-y-ocasiones",
+  "title": "Por Qué Debes Elegir un Perfume por sus Notas de Fondo y No",
+  "metaDescription": "La salida dura menos de 20 minutos mientras el secado te acompaña 8 horas: guía práctica para no equivocarte al probar. Guía práctica en español.",
+  "primaryKeyword": "como elegir perfume segun secado fondo",
+  "secondaryKeywords": [
+    "como elegir perfume segun secado fondo precio",
+    "como elegir perfume segun secado fondo duracion",
+    "como elegir perfume segun secado fondo amazon"
+  ],
+  "searchIntentSummary": "Intención informativa práctica resolviendo como elegir perfume segun secado fondo con datos técnicos y cálculo de rendimiento.",
+  "amazonBrandsModels": [
+    "Tiras Olfativas Papel Secante Pack 200",
+    "Bleu de Chanel EDP"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "Pirámide Olfativa (EDT / EDP / Parfum)",
+    "olfactoryFamily": "Guía de Compra y Prueba en Piel",
+    "longevityHours": "Salida: 15 min | Fondo: 4 a 12 h",
+    "spraysRecommended": "2 sprays de prueba en muñeca",
+    "bestSeason": "Todo el año"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "readTime": "7 min de lectura",
+  "wordCount": 1271,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Elegir un perfume por los primeros segundos tras pulverizar es el error más caro en perfumería: las notas de salida se evaporan en 15 a 30 minutos, mientras que el corazón y las notas de fondo definen el aroma que llevarás durante 6 a 10 horas. Para acertar antes de comprar, prueba en piel y espera al menos dos horas hasta evaluar el secado.",
+  "products": [
+    {
+      "name": "Tiras Olfativas de Papel Secante (Pack 200 unidades)",
+      "badge": "Herramienta de Prueba",
+      "bestFor": "Comparar la evolución de varios perfumes en casa durante 24 horas sin saturar tus muñecas",
+      "concentration": "Papel absorbente sin blanqueadores aromáticos",
+      "bottleSize": "200 tiras (secantes)",
+      "longevity": "Retiene notas de fondo hasta 48 h",
+      "priceRange": "7 € – 12 €",
+      "keySpecs": [
+        "Papel poroso de celulosa pura diseñado para no alterar el aroma",
+        "Permite anotar el nombre del perfume y la hora exacta de pulverización",
+        "Ideal para evaluar el secado real de viales de muestra antes de gastar el frasco"
+      ],
+      "pros": [
+        "Muestra con claridad la transición entre salida, corazón y fondo sin interferencia del pH",
+        "Permite descartar fragancias con fondos desagradables antes de llevarlas en piel"
+      ],
+      "cons": [
+        "No sustituye la prueba final en piel, donde el calor corporal acelera las resinas y maderas"
+      ],
+      "analysis": "Contar con un paquete de tiras olfativas en casa cambia por completo la forma de elegir perfume. En lugar de oler cuatro fragancias seguidas en una tienda saturada de aromas, puedes pulverizar tus muestras en secantes etiquetados con la hora y volver a olerlos a las 2, 6 y 12 horas para descubrir qué queda realmente cuando desaparece el gancho cítrico inicial.",
+      "queryES": "tiras olfativas papel secante perfume",
+      "queryUS": "perfume test strips blotter paper"
+    },
+    {
+      "name": "Bleu de Chanel Eau de Parfum 100 ml",
+      "badge": "Referencia de Secado Equilibrado",
+      "bestFor": "Comprobar cómo una salida cítrica fresca da paso a un corazón de jengibre e incienso y un fondo amaderado duradero",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml (~1.000 sprays)",
+      "longevity": "8 a 9 horas",
+      "priceRange": "125 € – 155 €",
+      "keySpecs": [
+        "Salida: pomelo, limón y menta | Corazón: jengibre, nuez moscada y melón",
+        "Fondo: incienso, ámbar, cedro, sándalo y pachulí",
+        "Transición limpia que mantiene frescura y elegancia hasta el final del día"
+      ],
+      "pros": [
+        "Su secado amaderado e incensado sigue siendo agradable 8 horas después de aplicarlo",
+        "Versatilidad sobresaliente para trabajo y eventos sin volverse empalagoso"
+      ],
+      "cons": [
+        "Precio elevado si buscas una compra impulsiva sin haber probado su fondo en piel"
+      ],
+      "analysis": "Bleu de Chanel EDP es un ejemplo didáctico de por qué importa el secado. Quien lo juzga en el primer minuto solo percibe pomelo fresco y podría confundirlo con una colonia veraniega ligera. Sin embargo, a partir de la segunda hora emerge su verdadero carácter de incienso suave, ámbar y sándalo, que es el responsable de su éxito y de sus 8 a 9 horas de rendimiento.",
+      "queryES": "Bleu de Chanel Eau de Parfum 100 ml",
+      "queryUS": "Bleu de Chanel Eau de Parfum 3.4 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-piramide-olfativa",
+      "heading": "La física detrás de la pirámide olfativa: volatilidad y peso molecular",
+      "level": 2,
+      "paragraphs": [
+        "La división en notas de salida, corazón y fondo no es un recurso poético, sino pura química de evaporación. Cada ingrediente tiene un peso molecular y una presión de vapor distintos: las moléculas ligeras escapan primero hacia tu nariz y las pesadas permanecen adheridas a la piel.",
+        "Las casas comerciales invierten mucho presupuesto en que los primeros cinco minutos tras pulverizar resulten irresistibles porque la mayoría de las ventas impulsivas ocurren en ese margen. Pero tú no compras un perfume para disfrutarlo quince minutos, sino para convivir con su secado todo el día."
+      ],
+      "table": {
+        "caption": "Duración y función real de cada fase de la pirámide olfativa",
+        "headers": [
+          "Fase olfativa",
+          "Tiempo activo en piel",
+          "Ingredientes típicos",
+          "Peso en la experiencia diaria"
+        ],
+        "rows": [
+          [
+            "Notas de salida (cabeza)",
+            "0 a 30 minutos",
+            "Bergamota, limón, pomelo, menta, pimienta rosa",
+            "Muy bajo (~5 % del tiempo total)"
+          ],
+          [
+            "Notas de corazón (cuerpo)",
+            "30 min a 3 horas",
+            "Lavanda, rosa, jazmín, salvia, canela, manzana",
+            "Medio (~30 % del tiempo total)"
+          ],
+          [
+            "Notas de fondo (secado)",
+            "3 a 12+ horas",
+            "Vainilla, sándalo, cedro, ámbar, almizcle, oud, vetiver",
+            "Muy alto (~65 % del tiempo total)"
+          ],
+          [
+            "Fijadores sintéticos modernos",
+            "2 a 16 horas",
+            "Ambroxan, Iso E Super, Cashmeran, haba tonka",
+            "Sostienen la estela y el carácter final"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-comunes-en-perfumeria",
+      "heading": "Por qué tantos frascos acaban olvidados en el cajón por culpa de la salida",
+      "level": 2,
+      "paragraphs": [
+        "El arrepentimiento tras comprar un perfume suele seguir el mismo patrón: lo pruebas en una tira de papel en la tienda, te enamoras de la frescura frutal o cítrica inicial y pasas por caja en diez minutos. Al día siguiente, cuando lo llevas puesto cuatro horas en la oficina, descubres un fondo de vainilla empalagosa, pachulí terroso o almizcle metálico que te resulta cargante.",
+        "También ocurre el efecto contrario: perfumes con salidas muy intensas o especiadas (como ciertos orientales o fougères clásicos) que parecen demasiado fuertes en el primer minuto, pero que al cabo de una hora se transforman en un velo cremoso y elegante."
+      ],
+      "bullets": [
+        "Nunca juzgues un perfume oliendo directamente el atomizador sin pulverizar.",
+        "Evita oler la muñeca antes de que transcurran 60 segundos: solo inhalarás alcohol evaporándose.",
+        "Si pruebas más de tres fragancias seguidas en tienda, tu olfato se satura y deja de distinguir los matices del fondo."
+      ]
+    },
+    {
+      "id": "protocolo-prueba-antes-de-comprar",
+      "heading": "Protocolo práctico en 3 pasos para probar un perfume por su fondo",
+      "level": 2,
+      "paragraphs": [
+        "Para acertar en compras de gama media y alta, aplica un método sencillo que elimina la prisa comercial. Consiste en separar el momento de la prueba del momento de la compra, dejando que el tiempo haga su trabajo sobre tu propia piel.",
+        "Cada persona tiene un pH, una temperatura y un nivel de hidratación cutánea distintos. Un secado que en un amigo suena limpio y amaderado puede volverse excesivamente dulce o jabonoso en tu muñeca."
+      ],
+      "callout": {
+        "label": "Regla de las 2 horas antes de pagar",
+        "text": "Pulveriza 2 sprays en una muñeca limpia (sin crema perfumada), sal de la tienda y sigue con tu día. Si después de 2 a 4 horas sigues acercándote el brazo con gusto y el aroma mantiene buena presencia, es un candidato sólido."
+      }
+    },
+    {
+      "id": "como-leer-fichas-notas-antes-comprar-online",
+      "heading": "Cómo interpretar las fichas de notas cuando compras online",
+      "level": 2,
+      "paragraphs": [
+        "Al comprar por internet sin haber olido el frasco, centra tu atención en las últimas cuatro o cinco notas de la ficha técnica. Si detestas los perfumes demasiado dulces, desconfía de combinaciones cargadas de praliné, caramelo, haba tonka y benjuí en el fondo, aunque la descripción hable de una salida fresca de limón.",
+        "Por el contrario, si buscas duración superior a 8 horas, busca fondos anclados en maderas densas (cedro, sándalo, vetiver), resinas (incienso, ládano) o moléculas fijadoras como el ambroxan. Si el fondo solo enumera almizcle blanco ligero y maderas blancas, probablemente requerirá reaplicación a media tarde."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo hay que esperar para oler las notas de fondo de un perfume?",
+      "answer": "En la mayoría de los Eau de Toilette y Eau de Parfum, las notas de fondo empiezan a dominar claramente entre las 2 y las 3 horas desde la aplicación, y permanecen activas hasta el final de la vida del perfume."
+    },
+    {
+      "question": "¿Por qué un perfume huele diferente en el papel secante que en mi piel?",
+      "answer": "El papel está a temperatura ambiente y no tiene grasa ni humedad, por lo que retiene las notas de salida mucho más tiempo. En la piel, el calor corporal (unos 36,5 °C) acelera la evaporación y hace emerger el corazón y el fondo con mayor rapidez."
+    },
+    {
+      "question": "¿Los perfumes lineales también tienen notas de fondo?",
+      "answer": "Sí, aunque en las fragancias lineales (como muchos aromas cítricos o florales modernos) todas las notas se perciben casi desde el principio hasta el final sin cambios bruscos, variando sobre todo la intensidad."
+    },
+    {
+      "question": "¿Cómo puedo probar el secado de perfumes caros sin comprar el frasco grande?",
+      "answer": "La opción más rentable es adquirir viales de muestra de 2 ml o decants de 5 ml. Con 2 ml tienes unos 25 sprays para comprobar el secado real en distintas temperaturas antes de invertir en 100 ml."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-perfumes-frescos-verano-alta-fijacion",
+    "mejores-perfumes-invierno-dulces-hombre",
+    "mejores-perfumes-dulces-gourmand-mujer",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

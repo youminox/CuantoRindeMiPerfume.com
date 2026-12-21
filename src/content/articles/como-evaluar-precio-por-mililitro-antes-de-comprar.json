@@ -1,0 +1,199 @@
+{
+  "id": 164,
+  "slug": "como-evaluar-precio-por-mililitro-antes-de-comprar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "perfumes-economicos-y-calidad-precio",
+  "title": "Cómo Comparar el Precio por Mililitro en Amazon Antes de Comprar",
+  "metaDescription": "Aprende a detectar cuándo un frasco de 100 ml cuesta casi lo mismo que uno de 50 ml y evita pagar sobreprecio. Guía práctica con datos reales y consejos.",
+  "primaryKeyword": "precio por mililitro perfume como comparar",
+  "secondaryKeywords": [
+    "precio por mililitro perfume como comparar precio",
+    "precio por mililitro perfume como comparar duracion",
+    "precio por mililitro perfume como comparar amazon"
+  ],
+  "searchIntentSummary": "Intención informativa práctica resolviendo precio por mililitro perfume como comparar con datos técnicos y cálculo de rendimiento.",
+  "amazonBrandsModels": [
+    "Versace Eros 200 ml",
+    "Armaf Club de Nuit Intense Man 150 ml"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "Todas (EDT, EDP, Parfum, Elixir)",
+    "olfactoryFamily": "Guía de Ahorro y Rendimiento",
+    "longevityHours": "Depende de concentración y dosis",
+    "spraysRecommended": "Cálculo real por cada 10 ml",
+    "bestSeason": "Todo el año"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1181,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evaluar el precio por mililitro de un perfume antes de comprar, divide el precio total del frasco entre su capacidad en mililitros (por ejemplo, 75 € / 100 ml = 0,75 €/ml) y compáralo con el formato superior e inferior. En perfumería, subir de 50 ml a 100 ml suele duplicar los sprays por solo un 25 % o 35 % más de dinero, mientras que los formatos de 150 o 200 ml reducen el costo por puesta hasta un 45 %.",
+  "products": [
+    {
+      "name": "Versace Eros Eau de Toilette 200 ml",
+      "badge": "Ahorro en Diseñador",
+      "bestFor": "Compradores frecuentes que buscan bajar el precio por mililitro al nivel de un perfume económico",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "200 ml (~2.000 sprays)",
+      "longevity": "7 a 9 horas",
+      "priceRange": "85 € – 115 €",
+      "keySpecs": [
+        "Precio habitual de ~0,48 € a 0,57 € por mililitro en formato de 200 ml",
+        "Frente a ~1,20 €/ml que suele costar el frasco de 50 ml",
+        "Equivale a ~2.000 pulverizaciones reales"
+      ],
+      "pros": [
+        "Duplica el contenido del envase de 100 ml con un sobreprecio mínimo",
+        "Ideal para uso diario sin preocuparse por gastar sprays"
+      ],
+      "cons": [
+        "Frasco pesado poco práctico para llevar en mochila o avión"
+      ],
+      "analysis": "Versace Eros en su presentación de 200 ml es el ejemplo más claro de cómo el tamaño altera la rentabilidad. Mientras el frasco de 50 ml ronda los 60 € (1,20 €/ml), el gigante de 200 ml suele situarse cerca de los 95 € (0,47 €/ml). En términos prácticos, pagas menos de la mitad por cada aplicación.",
+      "queryES": "Versace Eros 200 ml",
+      "queryUS": "Versace Eros 6.7 oz"
+    },
+    {
+      "name": "Armaf Club de Nuit Intense Man Pure Parfum 150 ml",
+      "badge": "Mejor Costo por Spray",
+      "bestFor": "Quienes buscan máxima duración amaderada-cítrica con un costo por puesta casi simbólico",
+      "concentration": "Pure Parfum",
+      "bottleSize": "150 ml (~1.500 sprays)",
+      "longevity": "9 a 12 horas",
+      "priceRange": "45 € – 65 €",
+      "keySpecs": [
+        "Costo medio de ~0,35 €/ml en formato de 150 ml",
+        "Alta concentración que reduce la dosis necesaria a 3 sprays",
+        "Aproximadamente 500 aplicaciones completas por frasco"
+      ],
+      "pros": [
+        "Combina precio por mililitro bajísimo con concentración Pure Parfum",
+        "Cada puesta de 3 sprays cuesta alrededor de 0,10 €"
+      ],
+      "cons": [
+        "Presentación voluminosa de 150 ml que ocupa bastante espacio en el tocador"
+      ],
+      "analysis": "Armaf Club de Nuit Intense Man en edición Pure Parfum de 150 ml demuestra que el ahorro real no solo depende del precio por mililitro, sino de la concentración. Al necesitar apenas 3 sprays para aguantar toda la jornada, sus 1.500 pulverizaciones rinden cerca de un año y medio de uso continuo.",
+      "queryES": "Armaf Club de Nuit Intense Man Pure Parfum 150 ml",
+      "queryUS": "Armaf Club de Nuit Intense Man Pure Parfum 5 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-precio-por-mililitro",
+      "heading": "La fórmula rápida para calcular el precio real por mililitro y por puesta",
+      "level": 2,
+      "paragraphs": [
+        "Las tiendas online y perfumerías fijan los precios de forma escalonada para empujar al comprador hacia los tamaños medianos o grandes. Un frasco de 30 ml rara vez cuesta la mitad que uno de 60 ml; por lo general cuesta entre un 65 % y un 75 % del precio del formato superior, porque el vidrio, el tapón, el atomizador y la caja representan una parte fija del costo.",
+        "Para no dejarte engañar por el precio de etiqueta, divide siempre el importe entre los mililitros totales. Después, multiplica ese resultado por 0,10 ml (el volumen medio de un spray estándar) y por el número de pulverizaciones que usas al día. Ese dato final es tu costo real por puesta."
+      ],
+      "bullets": [
+        "Paso 1: Precio del frasco / mililitros = €/ml (o $/ml).",
+        "Paso 2: (€/ml) × 0,10 = costo aproximado de 1 spray.",
+        "Paso 3: Costo de 1 spray × número de sprays diarios = costo real por uso."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-tamanos",
+      "heading": "Ejemplo real: cuánto ahorras al pasar de 30 ml a 100 ml o 200 ml",
+      "level": 2,
+      "paragraphs": [
+        "Tomando como referencia precios medios habituales de un Eau de Parfum de diseñador en Amazon, la diferencia entre comprar el frasco pequeño por impulso y elegir el formato grande es enorme cuando se traduce a meses de uso."
+      ],
+      "table": {
+        "caption": "Comparativa de precio por mililitro y costo por puesta según el tamaño del envase",
+        "headers": [
+          "Tamaño del frasco",
+          "Precio medio orientativo",
+          "Precio por mililitro",
+          "Sprays totales (~0,10 ml)",
+          "Costo por puesta (3 sprays)"
+        ],
+        "rows": [
+          [
+            "30 ml",
+            "58 €",
+            "1,93 €/ml",
+            "300 sprays",
+            "0,58 € por puesta"
+          ],
+          [
+            "50 ml",
+            "78 €",
+            "1,56 €/ml",
+            "500 sprays",
+            "0,47 € por puesta"
+          ],
+          [
+            "100 ml",
+            "102 €",
+            "1,02 €/ml",
+            "1.000 sprays",
+            "0,31 € por puesta"
+          ],
+          [
+            "200 ml",
+            "135 €",
+            "0,68 €/ml",
+            "2.000 sprays",
+            "0,20 € por puesta"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-comunes-en-amazon",
+      "heading": "Tres errores frecuentes al comparar precios de perfumes en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es comparar un frasco de 100 ml en concentración Eau de Toilette con otro de 50 ml en Eau de Parfum o Elixir pensando solo en los mililitros. Si el EDT dura 5 horas y te obliga a usar 6 sprays al día, mientras el EDP dura 10 horas con 3 sprays, el frasco de 50 ml más concentrado puede darte exactamente las mismas aplicaciones útiles.",
+        "El segundo fallo consiste en ignorar las recargas oficiales (refills). Marcas como YSL, Prada, Mugler o Dior venden botellas de recarga de 100 ml o 150 ml sin atomizador que bajan el precio por mililitro entre un 20 % y un 30 % frente al envase completo."
+      ],
+      "callout": {
+        "label": "Regla del 25 % en coleccionistas",
+        "text": "Si tienes más de diez perfumes en tu estantería y rotas a diario, comprar 200 ml puede ser un falso ahorro: tardarás más de cinco años en acabarlo. En colecciones grandes, 50 ml suele ofrecer mejor equilibrio entre desembolso y rotación."
+      }
+    },
+    {
+      "id": "cuando-si-conviene-frasco-pequeno",
+      "heading": "Cuándo conviene pagar más por mililitro en un envase de 30 ml o 50 ml",
+      "level": 2,
+      "paragraphs": [
+        "Pagar un precio por mililitro más alto no siempre es mala decisión. Tiene todo el sentido cuando compras un perfume muy potente de invierno que solo usarás treinta noches al año, o cuando viajas con frecuencia en avión y necesitas cumplir la norma de líquidos de 100 ml sin facturar maleta.",
+        "También conviene elegir 30 ml o 50 ml si aún estás probando una familia olfativa nueva y no estás seguro de que vaya a gustarte dentro de seis meses. Gastar 110 € en 100 ml que acabarán olvidados en un cajón es mucho más caro que pagar 60 € por un formato compacto que sí terminas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué a veces un frasco de 100 ml cuesta casi igual que uno de 50 ml en Amazon?",
+      "answer": "Por promociones puntuales de distribuidores o exceso de stock en el tamaño estándar de 100 ml, que es el más vendido. En ocasiones la diferencia cae a 10 € o 15 €, haciendo que el de 50 ml pierda todo sentido económico."
+    },
+    {
+      "question": "¿Cómo sé cuántos sprays tiene exactamente un frasco?",
+      "answer": "Multiplica los mililitros por 10 como regla general (100 ml ≈ 1.000 sprays). Si el atomizador es presurizado de caudal alto, calcula unos 8 a 9 sprays por mililitro."
+    },
+    {
+      "question": "¿Es mejor comprar un set de regalo o el frasco suelto?",
+      "answer": "Solo si el precio del cofre iguala o rebaja el del frasco individual, o si incluye un vaporizador de viaje de 10–15 ml recargable que realmente vayas a usar."
+    },
+    {
+      "question": "¿Caduca un perfume de 200 ml antes de terminarlo?",
+      "answer": "Si se guarda en un lugar fresco, seco y sin luz solar directa (lejos del baño), un perfume sellado con su atomizador original se conserva en perfecto estado durante 5 a 10 años."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-perfumes-economicos-hombre-calidad-precio",
+    "nautica-voyage-eau-de-toilette-analisis-calidad-precio",
+    "mejores-perfumes-economicos-mujer-amazon",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

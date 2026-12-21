@@ -1,0 +1,194 @@
+{
+  "id": 246,
+  "slug": "como-probar-perfumes-tienda-sin-saturar-olfato",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fijacion-piel-estaciones-y-ocasiones",
+  "title": "Cómo Probar Perfumes en Tienda sin Saturar el Olfato en 3 Minutos",
+  "metaDescription": "Por qué los granos de café no limpian el olfato, cómo usar tiras secantes y por qué siempre debes esperar el secado en piel. Guía práctica en español.",
+  "primaryKeyword": "como probar perfumes en tienda correctamente",
+  "secondaryKeywords": [
+    "como probar perfumes en tienda correctamente precio",
+    "como probar perfumes en tienda correctamente duracion",
+    "como probar perfumes en tienda correctamente amazon"
+  ],
+  "searchIntentSummary": "Intención informativa práctica resolviendo como probar perfumes en tienda correctamente con datos técnicos y cálculo de rendimiento.",
+  "amazonBrandsModels": [
+    "Tiras Olfativas Papel Secante Pack 200",
+    "Kit Viales Vidrio 5 ml"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "EDC, EDT, EDP y Extrait",
+    "olfactoryFamily": "Metodología de Cata Olfativa",
+    "longevityHours": "Evaluación de salida a fondo (0–6 h)",
+    "spraysRecommended": "1 spray por secante / máximo 4 en piel",
+    "bestSeason": "Todo el año"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 1151,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para probar perfumes en tienda sin saturar tu olfato, limita la sesión a un máximo de 4 o 5 fragancias en tiras secantes, deja evaporar el alcohol 15 segundos antes de acercar el papel y pasa solo 2 finalistas a tu piel (muñecas o antebrazos). Evita oler granos de café, ya que añaden más carga aromática en lugar de reiniciar la nariz; es mucho más eficaz oler tu propia piel limpia o el tejido neutro de tu manga.",
+  "products": [
+    {
+      "name": "Tiras Olfativas Papel Secante Pack 200",
+      "badge": "Herramienta de Cata",
+      "bestFor": "Comparar secados en casa con calma o anotar la evolución de cada perfume sin mezclar olores",
+      "concentration": "Papel absorbente sin blanqueadores",
+      "bottleSize": "200 tiras secantes (mouillettes)",
+      "longevity": "Retiene fondo hasta 48 h",
+      "priceRange": "7 € – 12 €",
+      "keySpecs": [
+        "Papel de algodón poroso libre de aromas químicos añadidos",
+        "Permite escribir nombre del perfume y hora de aplicación",
+        "Ideal para evaluar el secado tras salir de la perfumería"
+      ],
+      "pros": [
+        "Evita depender de las tiras finas o perfumadas del ambiente de la tienda",
+        "Permite comparar la evolución de varios perfumes 6 horas después en casa"
+      ],
+      "cons": [
+        "El secante no reproduce el pH ni el calor corporal de la piel"
+      ],
+      "analysis": "Llevar tus propias tiras secantes o guardar las de la tienda bien etiquetadas en bolsillos separados evita la compra impulsiva por una salida atractiva. Un secante de buena porosidad muestra con fidelidad las notas medias y de fondo al cabo de tres horas, lejos del ruido olfativo de la perfumería.",
+      "queryES": "Tiras Olfativas Papel Secante perfume 200",
+      "queryUS": "Perfume testing strips blotter paper 200"
+    },
+    {
+      "name": "Kit Viales Vidrio 5 ml",
+      "badge": "Prueba en Casa",
+      "bestFor": "Probar muestras o decants durante varios días antes de invertir en un frasco de 100 ml",
+      "concentration": "Envases recargables de 5 ml",
+      "bottleSize": "Pack de viales con spray (~50 sprays/ud)",
+      "longevity": "N/A (envase de prueba)",
+      "priceRange": "8 € – 14 €",
+      "keySpecs": [
+        "Cada vial de 5 ml rinde unas 50 a 60 pulverizaciones",
+        "Suficiente para 12 a 15 pruebas reales en jornadas completas",
+        "Vidrio transparente para controlar el consumo restante"
+      ],
+      "pros": [
+        "Te permite medir la duración real en tu piel antes de gastar 100 €",
+        "Tamaño cómodo para llevar al trabajo y comprobar cómo evoluciona"
+      ],
+      "cons": [
+        "Requiere comprar decants o pedir muestras en mostrador"
+      ],
+      "analysis": "Incluso probando bien en tienda, tres minutos no bastan para saber si un perfume te dará dolor de cabeza a la cuarta hora o si desaparecerá antes de comer. Usar viales de 5 ml para convivir con una fragancia durante una semana reduce casi a cero las compras fallidas.",
+      "queryES": "Kit Viales Vidrio 5 ml atomizador",
+      "queryUS": "5 ml glass perfume sample spray bottles"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-satura-el-olfato-en-perfumeria",
+      "heading": "Por qué se satura tu nariz en menos de tres minutos",
+      "level": 2,
+      "paragraphs": [
+        "Las perfumerías concentran decenas de vapores de alcohol, almizcles sintéticos y ambientadores en el aire. Cuando hueles seis o siete perfumes seguidos sin descanso, los receptores olfativos sufren adaptación sensorial temporal: el cerebro reduce la sensibilidad a las moléculas repetidas para protegerse de la sobrecarga.",
+        "El resultado es engañoso: a partir del cuarto perfume empiezas a percibir todos los frascos iguales, más planos o artificialmente suaves, y terminas eligiendo el que tiene la salida más agresiva en lugar del que mejor evoluciona en tu piel."
+      ]
+    },
+    {
+      "id": "mito-granos-de-cafe-vs-piel-neutra",
+      "heading": "Por qué los granos de café no limpian el olfato (y qué funciona de verdad)",
+      "level": 2,
+      "paragraphs": [
+        "El tarro de granos de café en el mostrador es uno de los mitos más extendidos del sector. Estudios de neurociencia olfativa han demostrado que el café tostado contiene cientos de compuestos volátiles intensos que no resetean la nariz; simplemente superponen un olor fuerte sobre los anteriores y aceleran la fatiga.",
+        "Para recuperar la referencia neutra entre prueba y prueba, lo más efectivo es oler una zona limpia de tu propia piel (como el dorso de la mano sin perfume o el pliegue del codo) o el algodón neutro de tu camisa, además de salir un minuto a respirar aire exterior."
+      ],
+      "callout": {
+        "label": "Distancia correcta al secante",
+        "text": "Nunca pegues la tira secante a la punta de la nariz ni inhales justo después de pulverizar. Espera 15 segundos a que se evapore el etanol y mantén el papel a unos 3 o 4 centímetros para evitar quemar los receptores."
+      }
+    },
+    {
+      "id": "protocolo-paso-a-paso-en-tienda",
+      "heading": "Protocolo en 4 pasos para elegir sin equivocarte",
+      "level": 2,
+      "paragraphs": [
+        "Seguir un orden estricto te permite descartar rápido lo que no encaja contigo y concentrar tu atención en los candidatos reales antes de que tu olfato se bloquee."
+      ],
+      "table": {
+        "caption": "Guía cronológica para evaluar perfumes en tienda y en piel",
+        "headers": [
+          "Fase de prueba",
+          "Tiempo transcurrido",
+          "Soporte recomendado",
+          "Qué debes evaluar"
+        ],
+        "rows": [
+          [
+            "1. Evaporación inicial",
+            "0 a 30 segundos",
+            "Tira secante (mouillette)",
+            "Solo dejar ir el alcohol; no juzgar todavía"
+          ],
+          [
+            "2. Notas de salida",
+            "1 a 10 minutos",
+            "Tira secante (máx. 5)",
+            "Descartar lo que te desagrade de entrada"
+          ],
+          [
+            "3. Corazón en piel",
+            "15 a 60 minutos",
+            "Antebrazos (máx. 2–4)",
+            "Cómo reacciona la fragancia con tu pH y calor"
+          ],
+          [
+            "4. Secado real (fondo)",
+            "2 a 6 horas",
+            "Piel tras salir de tienda",
+            "Duración real, proyección y si te resulta cómodo"
+          ]
+        ]
+      },
+      "bullets": [
+        "Anota el nombre en el extremo contrario de cada tira secante para no confundirlas.",
+        "Empieza siempre por los perfumes más frescos y ligeros, y deja los dulces, ahumados o intensos para el final.",
+        "No frotes las muñecas tras aplicar en piel: la fricción calienta la zona, aplasta las notas de salida y distorsiona la evolución."
+      ]
+    },
+    {
+      "id": "por-que-esperar-el-secado-antes-de-comprar",
+      "heading": "Por qué nunca debes comprar por los primeros cinco minutos",
+      "level": 2,
+      "paragraphs": [
+        "Las notas de salida (cítricos, menta, pimienta, frutas acuosas) representan apenas entre el 10 % y el 20 % de la vida de un perfume en tu piel. Su función es llamar la atención en tienda, pero desaparecen en menos de media hora.",
+        "Lo que vas a oler durante las seis u ocho horas siguientes es el corazón y el fondo (maderas, almizcles, vainilla, ámbar, vetiver o resinas). Si te llevas el frasco sin esperar al menos una hora con el perfume puesto en la muñeca, corres el riesgo de descubrir en casa que el secado te resulta demasiado dulce, polvoso o fugaz."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos perfumes puedo probar en piel en una sola visita?",
+      "answer": "Lo ideal es probar máximo 2 (una muñeca para cada uno), o como mucho 4 si usas muñecas y parte alta de los antebrazos. Más allá de eso los vapores se mezclan en el aire y no sabrás cuál estás oliendo."
+    },
+    {
+      "question": "¿Por qué un perfume huele distinto en el papel secante que en mi piel?",
+      "answer": "El papel es inerte y frío, por lo que retiene las notas de salida mucho más tiempo. La piel humana tiene temperatura (unos 36 °C), sebo natural y pH propio, factores que aceleran la evaporación y modifican el secado."
+    },
+    {
+      "question": "¿Sirve probar el perfume directamente sobre la ropa en la tienda?",
+      "answer": "No es lo más recomendable como única prueba, porque en la tela el perfume no evoluciona igual que en la piel y algunas fórmulas con colorantes o aceites oscuros pueden manchar prendas claras."
+    },
+    {
+      "question": "¿Qué hago si ya tengo la nariz completamente saturada?",
+      "answer": "Guarda las tiras secantes etiquetadas en bolsillos distintos, sal de la tienda, bebe agua y vuelve a oler las tiras al cabo de una o dos horas al aire libre."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-perfumes-frescos-verano-alta-fijacion",
+    "mejores-perfumes-invierno-dulces-hombre",
+    "mejores-perfumes-dulces-gourmand-mujer",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

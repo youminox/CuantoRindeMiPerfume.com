@@ -1,0 +1,278 @@
+{
+  "id": 65,
+  "slug": "mejores-perfumes-frescos-verano-mujer",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "perfumes-disenador-mujer",
+  "title": "Mejores Perfumes Frescos de Verano para Mujer",
+  "metaDescription": "Fragancias femeninas cítricas, florales luminosas y acuáticas que rinden mejor bajo el sol y el calor húmedo. Incluye tabla comparativa y precios en Amazon.",
+  "primaryKeyword": "mejores perfumes frescos verano mujer",
+  "secondaryKeywords": [
+    "mejores perfumes frescos verano mujer precio",
+    "mejores perfumes frescos verano mujer duracion",
+    "mejores perfumes frescos verano mujer amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (top-ranking) centrada en mejores perfumes frescos verano mujer con modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Dolce & Gabbana Light Blue Mujer",
+    "Versace Bright Crystal",
+    "Chanel Chance Eau Tendre",
+    "Elizabeth Arden Green Tea",
+    "Giorgio Armani Acqua di Gioia"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "EDT / EDP / Eau Fraîche",
+    "olfactoryFamily": "Cítrica, Floral Acuática y Verde",
+    "longevityHours": "4 a 9 horas en calor",
+    "spraysRecommended": "4 a 6 pulverizaciones",
+    "bestSeason": "Primavera y Verano (>25 °C)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1600,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores perfumes frescos de verano para mujer combinan cítricos chispeantes, notas acuáticas y almizcles blancos que no agobian por encima de los 30 °C. Giorgio Armani Acqua di Gioia lidera en fijación (7 a 9 horas), mientras que Dolce & Gabbana Light Blue, Chanel Chance Eau Tendre, Versace Bright Crystal y Elizabeth Arden Green Tea cubren distintos presupuestos.",
+  "comparisonTable": {
+    "caption": "Comparativa de rendimiento, sprays por frasco y costo por puesta en verano",
+    "headers": [
+      "Perfume",
+      "Familia fresca",
+      "Duración en calor",
+      "Sprays recomendados",
+      "Costo aprox. por puesta"
+    ],
+    "rows": [
+      [
+        "Armani Acqua di Gioia EDP",
+        "Floral acuática mentolada",
+        "7 a 9 horas",
+        "3 a 4 sprays",
+        "0,28 € – 0,38 €"
+      ],
+      [
+        "D&G Light Blue Mujer EDT",
+        "Cítrica amaderada (limón y cedro)",
+        "5 a 6 horas",
+        "4 a 5 sprays",
+        "0,25 € – 0,35 €"
+      ],
+      [
+        "Chanel Chance Eau Tendre EDP",
+        "Floral frutal limpia (membrillo)",
+        "6 a 8 horas",
+        "3 a 4 sprays",
+        "0,40 € – 0,52 €"
+      ],
+      [
+        "Versace Bright Crystal EDT",
+        "Floral frutal acuática (granada)",
+        "5 a 6 horas",
+        "4 a 5 sprays",
+        "0,22 € – 0,30 €"
+      ],
+      [
+        "Elizabeth Arden Green Tea",
+        "Verde cítrica de té",
+        "3 a 4 horas",
+        "6 a 8 sprays",
+        "0,10 € – 0,15 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Giorgio Armani Acqua di Gioia Eau de Parfum",
+      "badge": "Mayor Duración Verano",
+      "bestFor": "Días largos de playa, ciudad y noches cálidas donde buscas frescor que no desaparezca en dos horas",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 100 ml",
+      "longevity": "7 a 9 horas",
+      "priceRange": "75 € – 105 € (100 ml)",
+      "keySpecs": [
+        "Notas: limón de Amalfi, menta triturada, jazmín de agua, azúcar moreno y cedro",
+        "~1.000 pulverizaciones en el frasco de 100 ml",
+        "Base de cedro y ládano que ancla los cítricos bajo el calor"
+      ],
+      "pros": [
+        "Fijación excepcional para un perfume fresco de verano",
+        "Equilibrio perfecto entre menta refrescante y feminidad floral"
+      ],
+      "cons": [
+        "El toque dulce de azúcar moreno en el fondo puede notarse si se sobreaplica"
+      ],
+      "analysis": "Acqua di Gioia resuelve el gran problema de los perfumes veraniegos: la evaporación rápida. Su salida de limón y menta machacada transmite sensación inmediata de agua fría, pero a diferencia de otras fragancias acuáticas, se apoya sobre jazmín, cedro y un sutil matiz de azúcar moreno que retiene el aroma en piel entre 7 y 9 horas. Con 3 o 4 sprays cubre toda la jornada laboral o una tarde de terraza, rindiendo alrededor de 280 puestas en el formato de 100 ml.",
+      "queryES": "Giorgio Armani Acqua di Gioia 100 ml",
+      "queryUS": "Giorgio Armani Acqua di Gioia 3.4 oz"
+    },
+    {
+      "name": "Dolce & Gabbana Light Blue Mujer",
+      "badge": "Clásico Mediterráneo",
+      "bestFor": "Amantes del limón chispeante, la manzana verde y un secado seco de madera de cedro",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "50 ml / 100 ml / 200 ml",
+      "longevity": "5 a 6 horas",
+      "priceRange": "55 € – 80 € (100 ml)",
+      "keySpecs": [
+        "Notas: limón siciliano, manzana Granny Smith, bambú, rosa blanca y cedro",
+        "Disponible en 200 ml (~2.000 sprays) para uso diario intenso",
+        "Cero dulzor empalagoso incluso a 35 °C"
+      ],
+      "pros": [
+        "Refrescante al instante en climas húmedos y muy calurosos",
+        "Excelente relación cantidad-precio en formatos de 100 y 200 ml"
+      ],
+      "cons": [
+        "Requiere una reaplicación a media tarde si pasas más de 8 horas fuera"
+      ],
+      "analysis": "Light Blue de Dolce & Gabbana sigue siendo el estándar del verano mediterráneo desde su lanzamiento. Combina limón siciliano crujiente y manzana verde con un corazón aéreo de bambú y un fondo seco de cedro y almizcle. No contiene vainilla pesada ni notas gourmand, por lo que nunca resulta cargante bajo el sol. Dura unas 5 a 6 horas en piel con 4 o 5 sprays; si quieres extenderlo hasta la noche, la versión Light Blue Eau Intense añade un extra de fijación.",
+      "queryES": "Dolce Gabbana Light Blue Mujer 100 ml",
+      "queryUS": "Dolce Gabbana Light Blue Women 3.4 oz"
+    },
+    {
+      "name": "Chanel Chance Eau Tendre Eau de Parfum",
+      "badge": "Más Elegante",
+      "bestFor": "Oficina, eventos de día en verano y mujeres que buscan un aroma limpio, floral y afrutado",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 100 ml",
+      "longevity": "6 a 8 horas",
+      "priceRange": "115 € – 145 € (100 ml)",
+      "keySpecs": [
+        "Notas: membrillo, pomelo, jazmín, rosa y almizcle blanco",
+        "Atomizador fino Chanel (~1.000 sprays en 100 ml)",
+        "Aura pulcra y sofisticada a ras de piel"
+      ],
+      "pros": [
+        "Huele a limpieza y elegancia sin esfuerzo",
+        "La versión EDP mejora notablemente la duración frente al EDT"
+      ],
+      "cons": [
+        "Precio elevado y proyección moderada (burbuja íntima)"
+      ],
+      "analysis": "Chance Eau Tendre en su concentración Eau de Parfum es la opción más refinada de esta selección. Abre con un acorde luminoso de pomelo y membrillo que enseguida se funde con jazmín suave, rosa y un almizcle blanco algodonoso. No proyecta de forma agresiva, sino que envuelve a quien lo lleva con una estela pulcra durante 6 a 8 horas con 3 o 4 sprays. Resulta infalible para trabajar en verano o asistir a celebraciones diurnas.",
+      "queryES": "Chanel Chance Eau Tendre Eau de Parfum 100 ml",
+      "queryUS": "Chanel Chance Eau Tendre Eau de Parfum 3.4 oz"
+    },
+    {
+      "name": "Versace Bright Crystal",
+      "badge": "Calidad-Precio Diseñador",
+      "bestFor": "Uso diario juvenil y femenino con toque acuático de granada, peonía y flor de loto",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "50 ml / 90 ml / 200 ml",
+      "longevity": "5 a 6 horas",
+      "priceRange": "48 € – 68 € (90 ml)",
+      "keySpecs": [
+        "Notas: yuzu, granada helada, peonía, magnolia, loto y almizcle",
+        "Frasco estándar de 90 ml (~900 sprays)",
+        "Floral acuático muy versátil y fácil de regalar"
+      ],
+      "pros": [
+        "Precio muy competitivo en Amazon frente a otras casas de lujo",
+        "Aroma ligero, cristalino y agradable en cualquier edad"
+      ],
+      "cons": [
+        "Estela suave a partir de la tercera hora"
+      ],
+      "analysis": "Versace Bright Crystal equilibra la frescura cítrica del yuzu con el punto jugoso y ligeramente ácido de la granada, descansando sobre flores acuáticas de peonía y loto. Es un perfume luminoso y nada invasivo que funciona estupendamente en primavera y verano con 4 o 5 pulverizaciones. Su frasco de 90 ml ofrece unas 200 aplicaciones por un costo muy contenido.",
+      "queryES": "Versace Bright Crystal 90 ml",
+      "queryUS": "Versace Bright Crystal 3 oz"
+    },
+    {
+      "name": "Elizabeth Arden Green Tea",
+      "badge": "Más Económico",
+      "bestFor": "Aplicar sin medida tras la ducha, días de calor extremo y presupuesto ajustado",
+      "concentration": "Eau de Toilette / Scent Spray",
+      "bottleSize": "100 ml",
+      "longevity": "3 a 4 horas",
+      "priceRange": "15 € – 22 € (100 ml)",
+      "keySpecs": [
+        "Notas: té verde, limón, bergamota, menta, ruibarbo y musgo de roble",
+        "~1.000 pulverizaciones por menos de 20 €",
+        "Sensación inmediata de frescor herbario y limpio"
+      ],
+      "pros": [
+        "Costo por spray mínimo (~0,018 €): permite reaplicar sin remordimientos",
+        "Creada por Francis Kurkdjian con un perfil verde muy natural"
+      ],
+      "cons": [
+        "Fijación corta de 3 a 4 horas en piel seca"
+      ],
+      "analysis": "Green Tea de Elizabeth Arden es un clásico imbatible para el verano más caluroso. Con notas verdes de té, menta y limón, ofrece un alivio inmediato cuando el termómetro supera los 32 °C. Su duración es breve (3 a 4 horas), pero al costar menos de 20 € los 100 ml puedes aplicar 6 u 8 sprays y reaplicar a mediodía manteniendo un gasto por aplicación ridículamente bajo.",
+      "queryES": "Elizabeth Arden Green Tea 100 ml",
+      "queryUS": "Elizabeth Arden Green Tea 3.3 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-duran-menos-en-verano",
+      "heading": "Por qué los perfumes frescos se evaporan antes con el calor",
+      "level": 2,
+      "paragraphs": [
+        "Las moléculas cítricas (limoneno, citral) y acuáticas tienen un peso molecular mucho menor que la vainilla, el ámbar o el pachulí. Con temperaturas superiores a 28 °C y mayor sudoración, estas moléculas se volatilizan más rápido, proyectando con fuerza la primera hora pero desapareciendo antes.",
+        "Por eso, al elegir un perfume fresco de verano conviene buscar fórmulas que incluyan una base limpia de cedro, almizcle blanco o ambroxan suave —como Acqua di Gioia o Light Blue—, capaces de retener las notas altas durante más tiempo."
+      ],
+      "bullets": [
+        "Piel hidratada: aplicar crema corporal sin perfume suma hasta 90 minutos extra de fijación.",
+        "Ropa ligera: atomizar un spray en el hombro de la camisa de algodón o lino duplica la duración.",
+        "Evita frotar las muñecas: la fricción rompe las notas cítricas de salida."
+      ]
+    },
+    {
+      "id": "como-reaplicar-sin-gastar-de-mas",
+      "heading": "Estrategia de sprays y decantadores para todo el día",
+      "level": 2,
+      "paragraphs": [
+        "En verano resulta más inteligente llevar un pequeño decantador recargable de 5 ml en el bolso que aplicar 10 sprays de golpe por la mañana. Cuatro pulverizaciones al salir de casa y dos de refuerzo tras la comida mantienen el frescor constante sin saturar a quienes te rodean en el transporte o la oficina."
+      ],
+      "callout": {
+        "label": "Precaución con el sol directo",
+        "text": "Evita atomizar perfumes ricos en cítricos directamente sobre zonas del cuello o escote expuestas al sol de playa: algunos aceites cítricos y el alcohol pueden provocar manchas o irritación fotosensible."
+      }
+    },
+    {
+      "id": "que-familia-fresca-elegir",
+      "heading": "Cítrica, floral acuática o té verde: cuál encaja contigo",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas sensación chispeante y seca sin nada de dulzor, ve directo a Dolce & Gabbana Light Blue o Elizabeth Arden Green Tea. Si prefieres un toque femenino más suave, floral y envolvente, Chanel Chance Eau Tendre EDP y Versace Bright Crystal ofrecen mayor redondez. Y si tu prioridad absoluta es que aguante de la mañana a la noche sin reaplicar, Acqua di Gioia EDP gana por fijación."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu perfume fresco de verano en Amazon",
+    "paragraphs": [
+      "Fíjate siempre en el equilibrio entre precio por mililitro y frecuencia de reaplicación. Un frasco económico como Elizabeth Arden Green Tea (100 ml por ~18 €) o Versace Bright Crystal (90 ml) te permite refrescarte varias veces al día sin gastar apenas presupuesto.",
+      "Si prefieres olvidarte del bolso y aplicar una sola vez por la mañana, invierte en concentraciones Eau de Parfum diseñadas para el calor como Giorgio Armani Acqua di Gioia EDP o Chanel Chance Eau Tendre EDP."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el perfume fresco de mujer que más dura en verano?",
+      "answer": "De esta comparativa, Giorgio Armani Acqua di Gioia EDP es el que mayor fijación alcanza bajo el calor (7 a 9 horas en piel), seguido por Chanel Chance Eau Tendre EDP (6 a 8 horas)."
+    },
+    {
+      "question": "¿Es mejor comprar Light Blue EDT o Light Blue Eau Intense?",
+      "answer": "Si te gusta el aroma clásico y ligero para reaplicar, el EDT de 100 o 200 ml es ideal. Si priorizas duración de más de 7 horas sin retocar, Light Blue Eau Intense ofrece un almizcle más persistente."
+    },
+    {
+      "question": "¿Dónde aplicar el perfume en verano si voy a tomar el sol?",
+      "answer": "Aplícalo en la nuca (bajo el cabello), detrás de las rodillas o directamente sobre la ropa, evitando la piel expuesta directamente a los rayos UV."
+    },
+    {
+      "question": "¿Cuántos sprays se recomiendan con perfumes frescos de verano?",
+      "answer": "En Eau de Parfum frescos bastan 3 o 4 sprays; en Eau de Toilette ligeros como Light Blue o Green Tea puedes aplicar de 4 a 6 pulverizaciones."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-perfumes-mujer-elegantes-duraderos",
+    "carolina-herrera-good-girl-perfume-analisis-duracion",
+    "yves-saint-laurent-libre-eau-de-parfum-analisis",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "id": 101,
+  "slug": "perfumes-gimnasio-deporte-frescos-no-agobian",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "fijacion-piel-estaciones-y-ocasiones",
+  "title": "Perfumes para Gimnasio y Deporte que No Agobian",
+  "metaDescription": "Fragancias ligeras, limpias y energizantes pensadas para entrenar sin saturar al resto con el calor corporal. Incluye tabla comparativa y precios en Amazon.",
+  "primaryKeyword": "perfumes gimnasio deporte frescos",
+  "secondaryKeywords": [
+    "perfumes gimnasio deporte frescos precio",
+    "perfumes gimnasio deporte frescos duracion",
+    "perfumes gimnasio deporte frescos amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en perfumes gimnasio deporte frescos con modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Chanel Allure Homme Sport",
+    "Versace Pour Homme",
+    "Nautica Voyage",
+    "Azzaro Chrome",
+    "Elizabeth Arden Green Tea"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "EDT y Aguas Frescas",
+    "olfactoryFamily": "Cítrica, Acuática y Té Verde",
+    "longevityHours": "4 a 7 horas limpias",
+    "spraysRecommended": "2 a 3 pulverizaciones",
+    "bestSeason": "Todo el año (entrenamiento)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "8 min de lectura",
+  "wordCount": 1602,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores perfumes para gimnasio y deporte son fragancias cítricas, acuáticas o de té verde de proyección corta que refrescan sin saturar al subir la temperatura corporal. Versace Pour Homme y Chanel Allure Homme Sport destacan por su frescura limpia masculina, Nautica Voyage y Azzaro Chrome lideran en precio para uso diario y Elizabeth Arden Green Tea es la opción femenina más ligera.",
+  "comparisonTable": {
+    "caption": "Comparativa de ligereza, duración durante el entreno y sprays recomendados",
+    "headers": [
+      "Perfume Deportivo",
+      "Concentración",
+      "Duración en piel",
+      "Sprays / frasco aprox.",
+      "Mejor para"
+    ],
+    "rows": [
+      [
+        "Chanel Allure Homme Sport",
+        "Eau de Toilette",
+        "6 a 8 horas",
+        "1.000 sprays (100 ml)",
+        "Gimnasio premium y post-ducha"
+      ],
+      [
+        "Versace Pour Homme",
+        "Eau de Toilette",
+        "6 a 7 horas",
+        "1.000 sprays (100 ml)",
+        "Entreno limpio sin notas dulces"
+      ],
+      [
+        "Nautica Voyage",
+        "Eau de Toilette",
+        "5 a 6 horas",
+        "1.000 sprays (100 ml)",
+        "Bolsa del gym con bajo presupuesto"
+      ],
+      [
+        "Azzaro Chrome",
+        "Eau de Toilette",
+        "6 a 7 horas",
+        "1.000 sprays (100 ml)",
+        "Deporte al aire libre y calor"
+      ],
+      [
+        "Elizabeth Arden Green Tea",
+        "Eau Parfumée",
+        "3 a 5 horas",
+        "1.000 sprays (100 ml)",
+        "Yoga, pilates y gimnasio femenino"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Chanel Allure Homme Sport",
+      "badge": "Más Elegante",
+      "bestFor": "Quien busca un aroma deportivo refinado de mandarina, aldehídos limpios y almizcle",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "50 ml / 100 ml",
+      "longevity": "6 a 8 horas",
+      "priceRange": "95 € – 125 €",
+      "keySpecs": [
+        "Notas: naranja, mandarina, notas marinas, neroli, cedro y almizcle blanco",
+        "1.000 pulverizaciones aprox. en 100 ml",
+        "Sensación cremosa y limpia tras la ducha",
+        "Proyección elegante que no molesta en sala de pesas"
+      ],
+      "pros": [
+        "Equilibrio impecable entre frescura cítrica y fondo limpio",
+        "Sirve tanto para entrenar como para seguir con tu día después",
+        "Atomizador presurizado de dispersión finísima"
+      ],
+      "cons": [
+        "Precio elevado para llevarlo golpeándose en la mochila",
+        "La versión Eau Extrême es algo más dulce para cardio intenso"
+      ],
+      "analysis": "Chanel Allure Homme Sport EDT es la referencia de lujo para el deporte y el post-entrenamiento. Combina mandarina brillante y notas acuáticas con neroli, cedro y un almizcle blanco ligeramente cremoso que se integra con la piel sin resultar estridente cuando suben las pulsaciones. Rinde de 6 a 8 horas. Con 2 o 3 sprays antes o después de entrenar, el frasco de 100 ml (~1.000 sprays) supera las 330 aplicaciones.",
+      "queryES": "Chanel Allure Homme Sport 100 ml",
+      "queryUS": "Chanel Allure Homme Sport 3.4 oz"
+    },
+    {
+      "name": "Versace Pour Homme",
+      "badge": "Equilibrio Perfecto",
+      "bestFor": "Entrenamiento en espacios cerrados con frescor puro de limón y neroli",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "100 ml / 200 ml",
+      "longevity": "6 a 7 horas",
+      "priceRange": "40 € – 58 €",
+      "keySpecs": [
+        "Notas: limón, bergamota, neroli, jacinto, salvia, cedro y almizcle",
+        "Frasco de 100 ml (~1.000 pulverizaciones)",
+        "Cero notas dulces que empalaguen con el sudor",
+        "Precio muy accesible para uso diario"
+      ],
+      "pros": [
+        "Huele a limpieza pura desde el primer segundo",
+        "No agobia a compañeros de gimnasio ni en clases colectivas",
+        "Excelente relación calidad-precio en Amazon"
+      ],
+      "cons": [
+        "Frasco de cristal pesado si lo cargas cada día",
+        "Menor carácter nocturno"
+      ],
+      "analysis": "Versace Pour Homme es probablemente la apuesta más segura para entrenar en salas cerradas. A diferencia de los perfumes dulces modernos, su combinación de limón, neroli y salvia se vuelve aún más refrescante cuando sube el calor corporal. Con apenas 2 o 3 sprays en el pecho y nuca cubre sin esfuerzo la sesión y la vuelta a casa, rindiendo más de 330 puestas por cada 100 ml.",
+      "queryES": "Versace Pour Homme 100 ml",
+      "queryUS": "Versace Pour Homme 3.4 oz"
+    },
+    {
+      "name": "Nautica Voyage Eau de Toilette",
+      "badge": "Mejor Económico",
+      "bestFor": "Llevar fijo en la mochila del gimnasio sin miedo a golpes ni gasto",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "100 ml",
+      "longevity": "5 a 6 horas",
+      "priceRange": "18 € – 28 €",
+      "keySpecs": [
+        "Notas: manzana verde, hojas verdes, flor de loto, mimosa, cedro y almizcle",
+        "1.000 sprays por menos de 25 € habitualmente",
+        "Frescura acuática y verde muy ligera",
+        "Costo inferior a 0,08 € por sesión"
+      ],
+      "pros": [
+        "Precio imbatible para usar a diario sin remordimientos",
+        "Aroma limpio a manzana acuática imposible de odiar",
+        "Ideal para reaplicar tras la ducha del vestuario"
+      ],
+      "cons": [
+        "Duración limitada a 5 o 6 horas",
+        "No destaca por complejidad aromática"
+      ],
+      "analysis": "Nautica Voyage es el rey indiscutible de la bolsa del gimnasio. Por alrededor de veinte euros obtienes un frasco de 100 ml (~1.000 sprays) con un aroma acuático de manzana verde y hojas frescas que nunca satura en una clase de spinning o musculación. Usando 3 sprays antes o después de ducharte, cada sesión cuesta menos de ocho céntimos.",
+      "queryES": "Nautica Voyage 100 ml",
+      "queryUS": "Nautica Voyage 3.4 oz"
+    },
+    {
+      "name": "Azzaro Chrome Eau de Toilette",
+      "badge": "Deporte Exterior",
+      "bestFor": "Running, tenis, pádel y entrenamientos al aire libre bajo el sol",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "100 ml / 200 ml",
+      "longevity": "6 a 7 horas",
+      "priceRange": "30 € – 48 €",
+      "keySpecs": [
+        "Notas: limón, romero, bergamota, ciclamen, musgo y almizcle limpio",
+        "1.000 pulverizaciones en 100 ml",
+        "Resiste el sudor mejor que colonias cítricas débiles",
+        "Sensación nítida de aire fresco"
+      ],
+      "pros": [
+        "Mantiene sensación vigorizante durante ejercicio intenso",
+        "Precio muy contenido en 100 ml y 200 ml",
+        "Limpio y directo sin vainilla"
+      ],
+      "cons": [
+        "Toque metálico inicial que conviene dosificar en 2 o 3 sprays",
+        "Menos suave que Versace Pour Homme en interiores pequeños"
+      ],
+      "analysis": "Azzaro Chrome EDT rinde especialmente bien en deportes al aire libre gracias a su mezcla de limón, romero y almizcle cristalino. Mientras otras aguas frescas desaparecen a los treinta minutos de empezar a sudar, Chrome conserva un rastro limpio durante toda la actividad y las horas posteriores. Sus 1.000 sprays permiten más de 330 entrenamientos con 3 pulsaciones.",
+      "queryES": "Azzaro Chrome 100 ml",
+      "queryUS": "Azzaro Chrome 3.4 oz"
+    },
+    {
+      "name": "Elizabeth Arden Green Tea",
+      "badge": "Top Femenino / Unisex",
+      "bestFor": "Yoga, pilates, cardio femenino y post-ducha ultraligera",
+      "concentration": "Eau Parfumée (Agua fresca)",
+      "bottleSize": "100 ml",
+      "longevity": "3 a 5 horas",
+      "priceRange": "14 € – 24 €",
+      "keySpecs": [
+        "Notas: té verde, menta, bergamota, limón, ruibarbo, jazmín y almizcle",
+        "1.000 pulverizaciones en el frasco de 100 ml",
+        "Creada por Francis Kurkdjian",
+        "Proyección íntima de cero agobio"
+      ],
+      "pros": [
+        "Extremadamente ligera y relajante para espacios cerrados",
+        "Precio mínimo en Amazon (ronda los 15 € – 20 €)",
+        "Perfecta para reaplicar tras entrenar"
+      ],
+      "cons": [
+        "Fijación corta de 3 a 5 horas",
+        "Pide llevar decant o frasco si quieres olerla todo el día"
+      ],
+      "analysis": "Elizabeth Arden Green Tea es el agua fresca femenina más inteligente para hacer deporte. Su acorde de té verde, menta y limón refresca la piel al instante sin dejar estela pesada en salas de pilates o cardio. Al ser un Eau Parfumée ligero, dura entre 3 y 5 horas y permite aplicar 4 o 5 sprays sin saturar jamás, costando menos de 0,10 € por uso.",
+      "queryES": "Elizabeth Arden Green Tea 100 ml",
+      "queryUS": "Elizabeth Arden Green Tea 3.3 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-calor-corporal-cambia-el-perfume",
+      "heading": "Por qué el calor corporal del ejercicio multiplica la proyección",
+      "level": 2,
+      "paragraphs": [
+        "Al entrenar, la circulación periférica aumenta y la temperatura de la piel sube varios grados. Ese calor adicional actúa como un difusor natural que acelera de golpe la evaporación de cualquier fragancia aplicada en el cuello o el pecho.",
+        "Si entras al gimnasio con un perfume dulce, especiado o ambarado (tipo vainilla, oud o cuero), esa explosión térmica lo vuelve asfixiante para ti y para quienes entrenan en las máquinas vecinas. Por eso, el deporte exige notas cítricas, verdes, acuáticas o de té con proyección corta."
+      ],
+      "bullets": [
+        "Evita en el gimnasio: vainilla, caramelo, oud, tabaco, canela y extractos potentes.",
+        "Elige para entrenar: limón, bergamota, manzana verde, menta, té verde y almizcle blanco.",
+        "Dosis máxima antes de entrenar: 2 sprays bajo la camiseta o en la nuca."
+      ]
+    },
+    {
+      "id": "tabla-costo-por-sesion-gimnasio",
+      "heading": "Rendimiento y costo real por sesión de entrenamiento",
+      "level": 2,
+      "paragraphs": [
+        "Usar un perfume específico para la mochila del gimnasio protege tus frascos caros de golpes y cambios de temperatura en la taquilla, además de mantener el gasto diario al mínimo."
+      ],
+      "table": {
+        "caption": "Aplicaciones totales y gasto por entrenamiento en frascos de 100 ml",
+        "headers": [
+          "Perfume",
+          "Frasco / Sprays",
+          "Dosis entreno",
+          "Sesiones totales",
+          "Costo aprox. / sesión"
+        ],
+        "rows": [
+          [
+            "Chanel Allure Homme Sport",
+            "100 ml (~1.000 sprays)",
+            "2 sprays",
+            "500 sesiones",
+            "0,19 € – 0,25 €"
+          ],
+          [
+            "Versace Pour Homme",
+            "100 ml (~1.000 sprays)",
+            "3 sprays",
+            "333 sesiones",
+            "0,12 € – 0,17 €"
+          ],
+          [
+            "Nautica Voyage",
+            "100 ml (~1.000 sprays)",
+            "3 sprays",
+            "333 sesiones",
+            "0,06 € – 0,08 €"
+          ],
+          [
+            "Azzaro Chrome",
+            "100 ml (~1.000 sprays)",
+            "3 sprays",
+            "333 sesiones",
+            "0,09 € – 0,14 €"
+          ],
+          [
+            "Elizabeth Arden Green Tea",
+            "100 ml (~1.000 sprays)",
+            "4 sprays",
+            "250 sesiones",
+            "0,06 € – 0,10 €"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "antes-o-despues-de-entrenar",
+      "heading": "Cuándo aplicarlo: antes del entreno o tras la ducha",
+      "level": 2,
+      "paragraphs": [
+        "Lo más higiénico y efectivo es aplicar un desodorante neutro sin perfume antes de entrenar y reservar los 2 o 3 sprays de fragancia fresca para después de la ducha en el vestuario, cuando la piel está limpia y ligeramente húmeda."
+      ],
+      "callout": {
+        "label": "Cuida tus frascos en el coche o mochila",
+        "text": "Nunca dejes un frasco de 100 ml dentro del coche mientras entrenas en verano. Lleva mejor un atomizador recargable de 5 ml en la bolsa y deja la botella grande en casa."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué perfume deportivo elegir según tu rutina",
+    "paragraphs": [
+      "Si entrenas a primera hora y vas directo a la oficina después de ducharte en el gimnasio, Versace Pour Homme o Chanel Allure Homme Sport te ofrecen ese salto de calidad que funciona igual de bien con camisa que con ropa deportiva.",
+      "Si únicamente buscas un frasco económico y fresco para la mochila del gimnasio sin preocuparte por el precio, Nautica Voyage (hombre) y Elizabeth Arden Green Tea (mujer/unisex) cumplen con creces por alrededor de veinte euros. Para deportes al aire libre bajo el sol, Azzaro Chrome aguanta mejor el ritmo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos sprays debo ponerme antes de ir al gimnasio?",
+      "answer": "Como máximo 2 sprays en el pecho debajo de la camiseta o en la nuca. El calor corporal multiplicará su proyección mientras entrenas."
+    },
+    {
+      "question": "¿Cuál es el perfume más barato y limpio para la bolsa del gym?",
+      "answer": "Nautica Voyage (18 € – 28 € en 100 ml) para hombre y Elizabeth Arden Green Tea (14 € – 24 € en 100 ml) para mujer o uso unisex."
+    },
+    {
+      "question": "¿Sirve Dior Sauvage o Versace Eros para hacer deporte?",
+      "answer": "No es recomendable. Ambos tienen alta proyección dulce o ambroxan denso que con el sudor y el calor de una sala cerrada resultan agobiantes para quienes entrenan cerca."
+    },
+    {
+      "question": "¿Puedo llevar el perfume en la mochila sin que se estropee?",
+      "answer": "Sí si la mochila permanece en una taquilla interior fresca. Si entrenas al sol o dejas la mochila en el maletero del coche, usa un decantador pequeño de 5 ml."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-perfumes-frescos-verano-alta-fijacion",
+    "mejores-perfumes-invierno-dulces-hombre",
+    "mejores-perfumes-dulces-gourmand-mujer",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

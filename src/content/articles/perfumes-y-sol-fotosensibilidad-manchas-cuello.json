@@ -1,0 +1,210 @@
+{
+  "id": 282,
+  "slug": "perfumes-y-sol-fotosensibilidad-manchas-cuello",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fijacion-piel-estaciones-y-ocasiones",
+  "title": "Perfume y Exposición al Sol: Qué Es la Fotosensibilidad Cutánea",
+  "metaDescription": "Por qué la bergamota y el alcohol bajo radiación UV pueden manchar el cuello en la playa y dónde aplicar fragancia en verano. Guía práctica en español.",
+  "primaryKeyword": "perfume y sol manchas piel fotosensibilidad",
+  "secondaryKeywords": [
+    "perfume y sol manchas piel fotosensibilidad precio",
+    "perfume y sol manchas piel fotosensibilidad duracion",
+    "perfume y sol manchas piel fotosensibilidad amazon"
+  ],
+  "searchIntentSummary": "Intención informativa práctica resolviendo perfume y sol manchas piel fotosensibilidad con datos técnicos y cálculo de rendimiento.",
+  "amazonBrandsModels": [
+    "Dolce & Gabbana Light Blue Mujer",
+    "Nautica Voyage"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "EDT / EDP con base etílica",
+    "olfactoryFamily": "Cítrica, Aromática y Floral",
+    "longevityHours": "4 a 7 horas en verano",
+    "spraysRecommended": "3 a 4 sprays en zonas cubiertas",
+    "bestSeason": "Primavera y Verano (aplicación segura)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-11",
+  "publishedAt": "2027-04-11",
+  "updatedAt": "2027-04-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1309,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Aplicar perfume directamente sobre el cuello o el escote antes de exponerse al sol puede provocar dermatitis de berloque: manchas oscuras persistentes causadas por la reacción de las furocumarinas (presentes en aceites cítricos como la bergamota) y el alcohol con la radiación ultravioleta. Para evitarlo en verano, pulveriza la fragancia sobre la ropa, el cabello o zonas cubiertas.",
+  "products": [
+    {
+      "name": "Dolce & Gabbana Light Blue Eau de Toilette",
+      "badge": "Clásico de Verano",
+      "bestFor": "Uso diurno en calor aplicando sobre prendas claras o detrás de las orejas bajo el cabello",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "100 ml (~1.000 sprays)",
+      "longevity": "5 a 6 horas",
+      "priceRange": "55 € – 75 €",
+      "keySpecs": [
+        "Acorde de limón siciliano, manzana Granny Smith, bambú y cedro",
+        "Atomizador estándar de ~0,10 ml por pulsación",
+        "Base alcohólica rápida que conviene aplicar sobre tela en días de sol intenso"
+      ],
+      "pros": [
+        "Aroma limpio y refrescante que no resulta pesado con temperaturas superiores a 30 °C",
+        "Buena fijación en fibras de algodón y lino sin manchar tejidos claros"
+      ],
+      "cons": [
+        "Su salida cítrica exige evitar la exposición solar directa si se pulveriza en piel descubierta"
+      ],
+      "analysis": "Dolce & Gabbana Light Blue es uno de los perfumes más usados en vacaciones de playa, precisamente el escenario donde más errores de aplicación se cometen. Al combinar cítricos luminosos con una base ligera de cedro y almizcle, rinde mucho mejor en verano cuando se aplica en el interior de la camisa o en la nuca protegida por el pelo, evitando así cualquier irritación por radiación UV.",
+      "queryES": "Dolce Gabbana Light Blue mujer 100 ml",
+      "queryUS": "Dolce Gabbana Light Blue women 3.3 oz"
+    },
+    {
+      "name": "Nautica Voyage Eau de Toilette",
+      "badge": "Opción Económica Segura",
+      "bestFor": "Reaplicaciones frecuentes en ropa deportiva o camisetas de verano sin gastar mucho",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "100 ml (~1.000 sprays)",
+      "longevity": "5 a 7 horas",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "Notas de manzana verde, hojas verdes, flor de loto y almizcle amaderado",
+        "Frasco de 100 ml con ~1.000 pulverizaciones reales",
+        "Bajo costo por puesta (~0,08 € con 4 sprays)"
+      ],
+      "pros": [
+        "Excelente relación calidad-precio para pulverizar sobre ropa de verano",
+        "Perfil acuático limpio que evita notas dulces densas bajo el calor"
+      ],
+      "cons": [
+        "En piel sudorosa se evapora más rápido que en prendas secas"
+      ],
+      "analysis": "Nautica Voyage demuestra que no hace falta aplicar fragancia sobre el cuello descubierto para disfrutar de frescor todo el día. Al ser un frasco económico de 100 ml, puedes usar 4 sprays sobre la camiseta o los hombros de la prenda sin miedo a desperdiciar producto y manteniendo la piel del cuello completamente libre de sustancias fotosensibilizantes.",
+      "queryES": "Nautica Voyage 100 ml",
+      "queryUS": "Nautica Voyage 3.4 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mecanismo-dermatitis-berloque",
+      "heading": "Por qué el perfume mancha la piel bajo el sol: la dermatitis de berloque",
+      "level": 2,
+      "paragraphs": [
+        "La reacción que produce manchas marrones en los laterales del cuello tras un día de playa se conoce en dermatología como fitofotodermatitis o dermatitis de berloque. No ocurre por simple suciedad, sino por una reacción fotoquímica entre ciertos compuestos aromáticos y los rayos UVA.",
+        "Cuando el alcohol etílico actúa como vehículo, facilita que los aceites esenciales penetren en la capa superficial de la epidermis mientras reseca levemente la barrera lipídica. Si en ese momento la zona recibe radiación solar directa, las moléculas fotosensibles absorben energía UV y desencadenan una inflamación leve seguida de hiperpigmentación."
+      ],
+      "bullets": [
+        "Fase inflamatoria (primeras 24–48 horas): puede aparecer un enrojecimiento discreto o ligero picor apenas perceptible.",
+        "Fase pigmentaria (días posteriores): la piel produce melanina en exceso en el contorno exacto donde cayó el spray o escurrió la gota.",
+        "Persistencia: las manchas de cuello y escote pueden tardar entre 2 y 6 meses en atenuarse si no se protegen con filtro solar."
+      ]
+    },
+    {
+      "id": "ingredientes-fotosensibles-frecuentes",
+      "heading": "Qué ingredientes de perfumería provocan fotosensibilidad cutánea",
+      "level": 2,
+      "paragraphs": [
+        "No todas las materias primas reaccionan igual ante la luz ultravioleta. El principal responsable histórico en perfumería es el bergapteno (5-metoxipsoraleno), una furocumarina natural presente en los aceites esenciales cítricos obtenidos por presión en frío.",
+        "Aunque la regulación IFRA limita estrictamente el porcentaje de furocumarinas en los perfumes comerciales actuales de la Unión Europea y Estados Unidos, la combinación de fragancia, sudor, fricción y sol intenso en la playa sigue suponiendo un riesgo real de irritación e hiperpigmentación en pieles reactivas."
+      ],
+      "table": {
+        "caption": "Riesgo de fotosensibilidad según familia de ingredientes y método de extracción",
+        "headers": [
+          "Ingrediente / Familia",
+          "Compuesto activo implicado",
+          "Nivel de riesgo bajo sol directo",
+          "Recomendación práctica"
+        ],
+        "rows": [
+          [
+            "Bergamota y lima prensadas en frío",
+            "Bergapteno y psoralenos",
+            "Alto si no es libre de FCF",
+            "Evitar en cuello descubierto antes de tomar el sol"
+          ],
+          [
+            "Limón, mandarina y naranja amarga",
+            "Furocumarinas y terpenos oxidados",
+            "Medio-Alto",
+            "Aplicar sobre ropa o usar versión bergamota FCF"
+          ],
+          [
+            "Higuera, comino y raíz de angélica",
+            "Cumarinas y psoralenos naturales",
+            "Medio",
+            "Limitar a zonas cubiertas o uso nocturno"
+          ],
+          [
+            "Alcohol desnaturalizado (etanol)",
+            "Disolvente volátil",
+            "Indirecto (reseca y sensibiliza)",
+            "Hidratar la piel y evitar pulverizar sobre quemaduras"
+          ],
+          [
+            "Almizcles sintéticos, ámbar y maderas",
+            "Moléculas sintéticas estables",
+            "Bajo",
+            "Apto para tarde-noche; vigilar calor excesivo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "zonas-seguras-aplicacion-verano",
+      "heading": "Dónde aplicar el perfume en verano sin manchar el cuello",
+      "level": 2,
+      "paragraphs": [
+        "Renunciar al perfume entre junio y septiembre no es necesario si cambias los puntos de pulverización. El cuello lateral y el escote son las zonas más expuestas al sol vertical y, paradójicamente, donde casi todo el mundo atomiza por costumbre.",
+        "Desplazar los sprays hacia áreas sombreadas o textiles protege la melanina de tu piel y, además, mejora la duración de las fragancias frescas, que sobre tela limpia tardan mucho más en evaporarse que sobre piel caliente y húmeda por el sudor."
+      ],
+      "callout": {
+        "label": "Regla de oro para días de playa o piscina",
+        "text": "Si vas a exponerte al sol directo con traje de baño, no apliques perfume alcohólico en ningún punto de la piel antes de salir. Espera a la ducha de la tarde o pulveriza únicamente dos toques ligeros en el cabello o en la ropa tras vestirte."
+      }
+    },
+    {
+      "id": "ropa-vs-piel-rendimiento-estival",
+      "heading": "Perfume en la ropa vs. en la piel: cómo afecta a la fijación y al frasco",
+      "level": 2,
+      "paragraphs": [
+        "Aplicar 2 o 3 sprays a unos 20 centímetros de distancia sobre camisetas de algodón o camisas de lino evita el contacto del etanol y los cítricos con la radiación UV. Al no haber calor corporal directo ni sudoración, las notas medias aguantan entre un 25 % y un 40 % más de tiempo.",
+        "Eso sí, conviene evitar tejidos delicados como la seda natural o prendas blancas con perfumes de alto contenido en vainilla o resinas oscuras, ya que los aceites concentrados pueden dejar cercos amarillentos. En esos casos, la nuca cubierta por el pelo o la parte posterior de las rodillas bajo pantalones largos siguen siendo alternativas seguras."
+      ]
+    },
+    {
+      "id": "que-hacer-si-ya-tienes-mancha",
+      "heading": "Qué hacer si notas una mancha oscura por perfume y sol",
+      "level": 2,
+      "paragraphs": [
+        "Si ya ha aparecido una pigmentación irregular en el cuello tras usar fragancia al sol, lo primero es suspender la aplicación de cualquier perfume en esa área y usar protector solar SPF 50+ de amplio espectro todos los días, incluso en días nublados.",
+        "En la mayoría de los casos leves, la renovación celular natural aclara la marca de forma progresiva. Si tras ocho semanas no mejora o presenta bordes muy definidos, un dermatólogo puede valorar tratamientos despigmentantes suaves con ácido azelaico o vitamina C."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Todos los perfumes manchan la piel si te da el sol?",
+      "answer": "No todos producen manchas, pero cualquier perfume con base alcohólica y aceites esenciales cítricos (especialmente bergamota, limón o lima) aumenta el riesgo de irritación y pigmentación bajo radiación UV directa."
+    },
+    {
+      "question": "¿Sirve aplicar protector solar encima del perfume para evitar manchas?",
+      "answer": "No es recomendable. Mezclar alcohol y aceites aromáticos con filtros solares altera la película uniforme del fotoprotector y puede aumentar la irritación. Es mucho más seguro aplicar el protector en la piel y el perfume sobre la ropa."
+    },
+    {
+      "question": "¿Las brumas corporales o perfumes sin alcohol también manchan?",
+      "answer": "Aunque eliminan el efecto secante del etanol, si contienen aceites esenciales cítricos fotosensibles siguen requiriendo precaución bajo sol intenso. Verifica siempre la lista de ingredientes o aplícalos en zonas cubiertas."
+    },
+    {
+      "question": "¿Puedo usar perfume cítrico por la noche en verano sin riesgo?",
+      "answer": "Sí. Al caer el sol desaparece la radiación ultravioleta que activa las furocumarinas, por lo que puedes aplicar tu fragancia favorita en cuello y muñecas con total normalidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-perfumes-frescos-verano-alta-fijacion",
+    "mejores-perfumes-invierno-dulces-hombre",
+    "mejores-perfumes-dulces-gourmand-mujer",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

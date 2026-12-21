@@ -1,0 +1,337 @@
+{
+  "id": 113,
+  "slug": "perfumes-frutales-tropicales-mango-pina-frutos-rojos",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "concentraciones-familias-olfativas-y-lujo",
+  "title": "Perfumes Frutales Tropicales de Larga Duración en Amazon",
+  "metaDescription": "Fragancias jugosas de mango, piña, maracuyá y frutos rojos que mantienen su dulzor sin volverse sintéticas. Incluye tabla comparativa y precios en Amazon.",
+  "primaryKeyword": "perfumes frutales tropicales mango pina",
+  "secondaryKeywords": [
+    "perfumes frutales tropicales mango pina precio",
+    "perfumes frutales tropicales mango pina duracion",
+    "perfumes frutales tropicales mango pina amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en perfumes frutales tropicales mango pina con modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Lattafa Yara Tous",
+    "Lattafa Qaed Al Fursan",
+    "Lattafa Bade'e Al Oud Sublime",
+    "Al Haramain Amber Oud Gold Edition",
+    "Carolina Herrera Very Good Girl"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "Eau de Parfum (EDP)",
+    "olfactoryFamily": "Frutal Tropical, Floral y Ambarada",
+    "longevityHours": "7 a 12 horas en piel",
+    "spraysRecommended": "3 a 5 pulverizaciones",
+    "bestSeason": "Primavera, Verano y Climas Templados"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "8 min de lectura",
+  "wordCount": 1672,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los perfumes frutales tropicales de larga duración combinan notas volátiles de mango, piña o frutos rojos con fijadores densos como almizcle blanco, vainilla o maderas ambaradas. Al Haramain Amber Oud Gold Edition lidera en potencia y estela, mientras Lattafa Yara Tous, Qaed Al Fursan, Bade'e Al Oud Sublime y Carolina Herrera Very Good Girl cubren desde perfiles cremosos hasta opciones ácidas y chispeantes.",
+  "comparisonTable": {
+    "caption": "Comparativa de perfumes frutales tropicales con mejor fijación y costo en Amazon",
+    "headers": [
+      "Marca / Modelo",
+      "Fruta protagonista",
+      "Duración en piel",
+      "Sprays / frasco aprox.",
+      "Mejor para"
+    ],
+    "rows": [
+      [
+        "Lattafa Yara Tous",
+        "Mango y maracuyá cremosos",
+        "7 a 9 horas",
+        "1.000 sprays (100 ml)",
+        "Verano diurno y vacaciones"
+      ],
+      [
+        "Lattafa Qaed Al Fursan",
+        "Piña asada y azafrán",
+        "8 a 10 horas",
+        "900 sprays (90 ml)",
+        "Uso unisex todo el año"
+      ],
+      [
+        "Lattafa Bade'e Al Oud Sublime",
+        "Manzana roja, lichi y ciruela",
+        "8 a 10 horas",
+        "1.000 sprays (100 ml)",
+        "Salidas alegres y primavera"
+      ],
+      [
+        "Al Haramain Amber Oud Gold Edition",
+        "Melón, piña y frutas dulces",
+        "11 a 14 horas",
+        "1.200 sprays (120 ml)",
+        "Eventos al aire libre y noche"
+      ],
+      [
+        "Carolina Herrera Very Good Girl",
+        "Grosella roja y lichi",
+        "8 a 10 horas",
+        "800 sprays (80 ml)",
+        "Citas y eventos elegantes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lattafa Yara Tous",
+      "badge": "Mejor Mango Cremoso",
+      "bestFor": "Amantes del mango maduro mezclado con coco ligero y flores blancas solares",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml",
+      "longevity": "7 a 9 horas",
+      "priceRange": "22 € – 32 €",
+      "keySpecs": [
+        "Notas: mango, coco, maracuyá, jazmín y vainilla",
+        "Frasco de 100 ml (~1.000 pulverizaciones)",
+        "~250 puestas aplicando 4 sprays",
+        "Estela moderada apta para calor"
+      ],
+      "pros": [
+        "Mango realista sin olor artificial a golosina barata",
+        "Precio muy competitivo para 100 ml de EDP",
+        "Secado limpio con almizcle suave"
+      ],
+      "cons": [
+        "Proyección moderada tras la tercera hora",
+        "Requiere piel hidratada para lucir en clima seco"
+      ],
+      "analysis": "Lattafa Yara Tous (el frasco amarillo de la línea Yara) destaca por capturar la pulpa jugosa del mango y el maracuyá sobre una crema suave de coco y flor de naranjo. A diferencia de otros perfumes tropicales que desaparecen en dos horas, su base de cachemira y almizcle le permite aguantar entre 7 y 9 horas en piel. Con 4 pulverizaciones obtienes unas 250 aplicaciones por frasco, resultando en un costo aproximado de 0,10 € por puesta.",
+      "queryES": "Lattafa Yara Tous 100 ml",
+      "queryUS": "Lattafa Yara Tous 3.4 oz"
+    },
+    {
+      "name": "Lattafa Qaed Al Fursan",
+      "badge": "Rey de la Piña",
+      "bestFor": "Quien busca piña jugosa unisex con fondo amaderado y excelente relación precio-rendimiento",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "90 ml",
+      "longevity": "8 a 10 horas",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "Notas: piña, azafrán, abeto bálsamo, ámbar y cedro",
+        "Frasco de 90 ml (~900 pulverizaciones)",
+        "~225 aplicaciones con 4 sprays",
+        "Perfil unisex versátil para capa (layering)"
+      ],
+      "pros": [
+        "Salida de piña natural muy reconocible desde el primer segundo",
+        "Azafrán y cedro evitan que se sienta infantil",
+        "Ideal para combinar sobre perfumes amaderados"
+      ],
+      "cons": [
+        "La nota de piña pierde fuerza tras las primeras 4 horas",
+        "Botella oscura que no deja ver el nivel restante"
+      ],
+      "analysis": "Lattafa Qaed Al Fursan se ha ganado un sitio fijo entre los perfumes frutales económicos gracias a una piña dulce y ligeramente caramelizada que abre con mucha energía. El azafrán y el cedro del fondo aportan estructura masculina-unisex, logrando entre 8 y 10 horas en piel y más de 18 horas en tela. Su envase de 90 ml entrega unas 900 pulsaciones reales, con un costo por uso de apenas unos céntimos.",
+      "queryES": "Lattafa Qaed Al Fursan 90 ml",
+      "queryUS": "Lattafa Qaed Al Fursan 3.0 oz"
+    },
+    {
+      "name": "Lattafa Bade'e Al Oud Sublime",
+      "badge": "Frutos Rojos Jugosos",
+      "bestFor": "Seguidores de aromas chispeantes de manzana roja, lichi, ciruela y rosa fresca",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml",
+      "longevity": "8 a 10 horas",
+      "priceRange": "25 € – 36 €",
+      "keySpecs": [
+        "Notas: manzana, lichi, rosa, ciruela, jazmín y musgo",
+        "Frasco de 100 ml (~1.000 pulverizaciones)",
+        "~250 a 330 aplicaciones según dosis",
+        "Sin oud medicinal pese al nombre"
+      ],
+      "pros": [
+        "Acorde frutal vibrante y limpio desde la salida hasta el secado",
+        "Excelente fijación en ropa y cabello",
+        "Presentación sólida con atomizador uniforme"
+      ],
+      "cons": [
+        "El nombre induce a pensar en oud intenso cuando es frutal floral",
+        "Puede resultar muy dulce si se exceden 5 sprays"
+      ],
+      "analysis": "Pese a llevar la palabra Oud en el nombre, Bade'e Al Oud Sublime es una explosión frutal roja dominada por lichi jugoso, manzana crujiente y ciruela sobre un fondo limpio de rosa y musgo. Ofrece entre 8 y 10 horas de duración real sin notas ahumadas pesadas. Con 3 o 4 sprays basta para proyectar durante toda la tarde.",
+      "queryES": "Lattafa Badee Al Oud Sublime 100 ml",
+      "queryUS": "Lattafa Badee Al Oud Sublime 3.4 oz"
+    },
+    {
+      "name": "Al Haramain Amber Oud Gold Edition",
+      "badge": "Máxima Potencia",
+      "bestFor": "Quien busca una bomba frutal tropical con estela gigante y más de 12 horas de duración",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "60 ml / 120 ml",
+      "longevity": "11 a 14 horas",
+      "priceRange": "42 € – 65 €",
+      "keySpecs": [
+        "Notas: bergamota, melón, piña, ámbar, vainilla y almizcle",
+        "Frasco de 120 ml (~1.200 pulverizaciones)",
+        "~600 puestas usando 2 sprays",
+        "Proyección superior a 2 metros las primeras horas"
+      ],
+      "pros": [
+        "Rendimiento extremo superior a la media de perfumes frutales",
+        "Solo requiere 2 pulverizaciones por puesta",
+        "Disponible en formatos de 60, 120 y 200 ml"
+      ],
+      "cons": [
+        "Muy intenso para oficinas pequeñas o calor extremo",
+        "Fondo de almizcle blanco muy marcado"
+      ],
+      "analysis": "Al Haramain Amber Oud Gold Edition lleva el perfil tropical de melón, piña y frutas dulces a un nivel de potencia poco común. Gracias a su alta carga de almizcle blanco y ámbar sintético de larga cadena, supera con holgura las 12 horas en piel. Aplicando únicamente 2 sprays en el cuello, el frasco de 120 ml rinde cerca de 600 días de uso.",
+      "queryES": "Al Haramain Amber Oud Gold Edition 120 ml",
+      "queryUS": "Al Haramain Amber Oud Gold Edition 4.0 oz"
+    },
+    {
+      "name": "Carolina Herrera Very Good Girl",
+      "badge": "Diseño Sofisticado",
+      "bestFor": "Citas, noches templadas y eventos donde se prefiere fruto rojo ácido con rosa y vetiver",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 80 ml",
+      "longevity": "8 a 10 horas",
+      "priceRange": "85 € – 120 €",
+      "keySpecs": [
+        "Notas: grosella roja, lichi, rosa y vetiver con vainilla",
+        "Frasco de 80 ml (~800 pulverizaciones)",
+        "~265 aplicaciones con 3 sprays",
+        "Contraste ácido-elegante muy equilibrado"
+      ],
+      "pros": [
+        "La grosella roja y el vetiver aportan sofisticación frente a frutales simples",
+        "Estela femenina elegante y duradera",
+        "Atomizador consistente de boquilla fina"
+      ],
+      "cons": [
+        "Precio por mililitro bastante más alto que las opciones árabes",
+        "El tacón de 80 ml ocupa mucho espacio en el equipaje"
+      ],
+      "analysis": "Carolina Herrera Very Good Girl se aleja del praliné del Good Girl clásico para apostar por una salida brillante de grosella roja y lichi tropical. En el corazón aparece la rosa aterciopelada y un fondo limpio de vetiver y vainilla que evita cualquier sensación empalagosa. Dura entre 8 y 10 horas en piel con 3 sprays.",
+      "queryES": "Carolina Herrera Very Good Girl 80 ml",
+      "queryUS": "Carolina Herrera Very Good Girl 2.7 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-frutas-tropicales-duran-poco",
+      "heading": "Por qué muchos perfumes de mango o piña se evaporan rápido y cómo evitarlo",
+      "level": 2,
+      "paragraphs": [
+        "Las moléculas aromáticas que recrean la piña fresca, el mango o los frutos rojos suelen ser ésteres ligeros de bajo peso molecular. En la piel, estas notas se volatilizan en los primeros 45 a 90 minutos si no cuentan con una base pesada que frene su salida.",
+        "Los cinco modelos seleccionados resuelven ese límite químico anclando las frutas sobre almizcles modernos, ámbar gris sintético, vainilla seca o maderas como cedro y vetiver. Así, incluso cuando la fruta inicial se suaviza, el carácter tropical sigue percibiéndose durante horas."
+      ],
+      "bullets": [
+        "Busca bases de almizcle blanco o cashmeran para mantener la sensación jugosa y limpia.",
+        "En climas cálidos (>28 °C), prioriza frutas con acidez (lichi, grosella, maracuyá) frente a cócteles muy azucarados.",
+        "Aplica un spray adicional sobre la camisa o el vestido si buscas prolongar la nota de salida frutal."
+      ]
+    },
+    {
+      "id": "tabla-costo-rendimiento-frutales",
+      "heading": "Rendimiento real y costo por aplicación en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "Calculamos el número de puestas totales dividiendo los sprays aproximados del frasco estándar entre la dosis óptima de cada fragancia."
+      ],
+      "table": {
+        "caption": "Estimación de aplicaciones y costo por puesta de perfumes tropicales",
+        "headers": [
+          "Perfume",
+          "Frasco / Sprays totales",
+          "Dosis recomendada",
+          "Puestas totales",
+          "Costo aprox. por puesta"
+        ],
+        "rows": [
+          [
+            "Lattafa Yara Tous",
+            "100 ml (~1.000 sprays)",
+            "4 sprays",
+            "250 puestas",
+            "0,09 € – 0,13 €"
+          ],
+          [
+            "Lattafa Qaed Al Fursan",
+            "90 ml (~900 sprays)",
+            "4 sprays",
+            "225 puestas",
+            "0,08 € – 0,12 €"
+          ],
+          [
+            "Bade'e Al Oud Sublime",
+            "100 ml (~1.000 sprays)",
+            "3 sprays",
+            "333 puestas",
+            "0,08 € – 0,11 €"
+          ],
+          [
+            "Amber Oud Gold Edition",
+            "120 ml (~1.200 sprays)",
+            "2 sprays",
+            "600 puestas",
+            "0,07 € – 0,11 €"
+          ],
+          [
+            "Very Good Girl EDP",
+            "80 ml (~800 sprays)",
+            "3 sprays",
+            "266 puestas",
+            "0,32 € – 0,45 €"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-aplicar-frutales-sin-saturar",
+      "heading": "Dosis recomendada para que el dulzor tropical no resulte sintético",
+      "level": 2,
+      "paragraphs": [
+        "Los acordes de mango, melón y piña pueden saturar el olfato rápidamente si se aplican justo debajo de la barbilla. Para disfrutar de su frescura durante horas sin fatiga olfativa, conviene atomizar a 15 centímetros de distancia en los laterales del cuello y en la parte posterior de los hombros.",
+        "Con perfumes de alta potencia como Al Haramain Amber Oud Gold Edition, dos pulsaciones son el límite recomendado en interiores. En cambio, con Lattafa Yara Tous o Qaed Al Fursan puedes usar cuatro sprays con total comodidad al aire libre."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu perfume frutal tropical según el perfil que buscas",
+    "paragraphs": [
+      "Si quieres un aroma cremoso, soleado y de precio contenido para el día a día en verano, Lattafa Yara Tous ofrece el mejor acorde de mango y coco sin resultar pesado. Si prefieres un perfil unisex con protagonismo absoluto de la piña y un toque amaderado limpio, Qaed Al Fursan es la compra más equilibrada.",
+      "Para quienes priorizan la máxima estela y duración por encima de todo, Al Haramain Amber Oud Gold Edition entrega un rendimiento de más de 12 horas con solo dos sprays. Por último, si buscas un frasco de diseñador refinado con fruto rojo ácido y rosa elegante para citas o eventos, Carolina Herrera Very Good Girl justifica la inversión."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el perfume tropical de esta lista que más horas dura en piel?",
+      "answer": "Al Haramain Amber Oud Gold Edition es el más duradero, superando con facilidad las 11 a 14 horas en piel y más de 24 horas en prendas de algodón."
+    },
+    {
+      "question": "¿Lattafa Qaed Al Fursan sirve para mujer o es solo de hombre?",
+      "answer": "Es completamente unisex. Su salida de piña dulce resulta muy atractiva en cualquier piel, aunque el secado de azafrán y cedro le da un punto ligeramente más seco y amaderado."
+    },
+    {
+      "question": "¿Huele a oud el Lattafa Bade'e Al Oud Sublime?",
+      "answer": "No tiene oud animal ni ahumado perceptible. Es un perfume frutal y floral alegre centrado en manzana roja, lichi, ciruela y rosa fresca."
+    },
+    {
+      "question": "¿Cuántos sprays debo usar con un perfume de mango o melón en verano?",
+      "answer": "Entre 2 y 4 pulverizaciones según la potencia del frasco. Con Amber Oud Gold Edition bastan 2 sprays; con Yara Tous o Very Good Girl puedes aplicar 3 o 4."
+    }
+  ],
+  "relatedSlugs": [
+    "perfumes-elixir-extrait-mayor-concentracion-amazon",
+    "mejores-perfumes-unisex-calidad-precio",
+    "mejores-perfumes-lujo-alta-gama-amazon",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

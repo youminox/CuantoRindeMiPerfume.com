@@ -1,0 +1,207 @@
+{
+  "id": 234,
+  "slug": "rendimiento-perfume-en-piel-vs-ropa-consumo-ml",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rendimiento-pulverizaciones-y-calculadora",
+  "title": "Cómo Reducir tu Consumo de Perfumes Sin Perder Proyección",
+  "metaDescription": "Estrategia combinada de hidratación y puntos clave que te permite pasar de 7 a 4 sprays diarios duplicando la vida del frasco. Guía práctica en español.",
+  "primaryKeyword": "gastar menos perfume aplicando piel y ropa",
+  "secondaryKeywords": [
+    "gastar menos perfume aplicando piel y ropa precio",
+    "gastar menos perfume aplicando piel y ropa duracion",
+    "gastar menos perfume aplicando piel y ropa amazon"
+  ],
+  "searchIntentSummary": "Intención informativa práctica resolviendo gastar menos perfume aplicando piel y ropa con datos técnicos y cálculo de rendimiento.",
+  "amazonBrandsModels": [
+    "CeraVe Crema Hidratante Sin Perfume",
+    "Yves Saint Laurent Y EDP"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "Aplicable a EDT, EDP y Parfum",
+    "olfactoryFamily": "Técnica de Aplicación y Ahorro",
+    "longevityHours": "+30 % a +50 % de fijación efectiva",
+    "spraysRecommended": "4 sprays estratégicos (2 piel + 2 ropa)",
+    "bestSeason": "Todo el año"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1236,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para gastar menos perfume sin perder estela ni horas de duración, combina piel hidratada con aplicación textil controlada: hidrata el cuello y las clavículas con crema sin aroma antes de vestirte, aplica 2 sprays en puntos de pulso cálidos para proyectar y otros 2 sprays a 15 cm sobre la ropa (hombros o cuello interior) para fijar el secado. Así pasas de 7 a 4 sprays diarios y casi duplicas la vida de tu frasco.",
+  "products": [
+    {
+      "name": "CeraVe Crema Hidratante Sin Perfume",
+      "badge": "Base de Fijación",
+      "bestFor": "Crear una barrera lipídica neutra en piel seca que frena la evaporación rápida del perfume",
+      "concentration": "Crema hidratante sin fragancia",
+      "bottleSize": "340 g / 454 g",
+      "longevity": "Aumenta +2 a +3 horas la fijación",
+      "priceRange": "13 € – 19 €",
+      "keySpecs": [
+        "Fórmula 100 % libre de perfume que no altera la pirámide olfativa",
+        "Contiene ceramidas y ácido hialurónico que retienen los aceites aromáticos",
+        "Acabado mate no graso que no mancha la camisa al vestirte"
+      ],
+      "pros": [
+        "Reduce la necesidad de reaplicar fragancias frescas o cítricas a mediodía",
+        "Un tarro dura meses aplicando una capa fina solo en cuello y muñecas"
+      ],
+      "cons": [
+        "Requiere esperar 2 minutos a que absorba antes de pulverizar encima"
+      ],
+      "analysis": "La piel seca absorbe y evapora los compuestos volátiles del perfume mucho más rápido que una piel con película hidrolipídica equilibrada. Usar una crema sin perfume como CeraVe antes de atomizar sella la superficie cutánea sin introducir olores parásitos, permitiendo que 2 sprays rindan como 4 sobre piel reseca.",
+      "queryES": "CeraVe Crema Hidratante sin perfume 340 g",
+      "queryUS": "CeraVe Moisturizing Cream fragrance free"
+    },
+    {
+      "name": "Yves Saint Laurent Y EDP",
+      "badge": "Ejemplo Versátil",
+      "bestFor": "Comprobar cómo un EDP aromático rinde todo el día con solo 4 sprays combinados (piel + ropa)",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml (~1.000 sprays)",
+      "longevity": "8 a 10 horas",
+      "priceRange": "92 € – 120 €",
+      "keySpecs": [
+        "Notas de manzana, salvia, jengibre, ambroxan y cedro",
+        "Atomizador consistente de ~0,10 ml por pulsación",
+        "Con 4 sprays diarios el frasco de 100 ml alcanza ~250 puestas (más de 8 meses)"
+      ],
+      "pros": [
+        "Equilibrio ideal entre proyección en piel y fijación persistente en algodón o lana",
+        "Con la técnica 2+2 evita saturar en espacios cerrados"
+      ],
+      "cons": [
+        "Si se sobreaplica en ropa oscura con más de 5 sprays puede resultar invasivo"
+      ],
+      "analysis": "Yves Saint Laurent Y EDP es el caso perfecto para aplicar la regla de 4 sprays: dos pulverizaciones en los laterales del cuello hidratado activan la salida fresca de manzana y jengibre, mientras que dos sprays ligeros sobre los hombros de la camiseta retienen el fondo ambarado hasta el final de la jornada.",
+      "queryES": "Yves Saint Laurent Y Eau de Parfum 100 ml",
+      "queryUS": "Yves Saint Laurent Y Eau de Parfum 3.3 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "piel-vs-ropa-como-funciona-fisica-evaporacion",
+      "heading": "Piel frente a ropa: por qué la combinación gasta menos mililitros",
+      "level": 2,
+      "paragraphs": [
+        "Cuando pulverizas exclusivamente sobre la piel, el calor corporal (alrededor de 36,5 °C) acelera la evaporación del alcohol y empuja las moléculas aromáticas hacia el aire. Eso te da una gran proyección durante la primera hora, pero agota las notas medias antes de tiempo, empujándote a usar 6 o 7 sprays para compensar.",
+        "En cambio, las fibras textiles como el algodón, el lino o la lana están más frías y son porosas. Retienen las moléculas pesadas del perfume entre 12 y 48 horas, pero proyectan mucho menos hacia fuera. Al combinar ambos soportes, la piel aporta la difusión inicial y la ropa actúa como reserva lenta de fondo."
+      ],
+      "bullets": [
+        "Solo piel: máxima proyección inicial, evaporación rápida en 3–6 horas.",
+        "Solo ropa: fijación muy larga pero evolución plana y estela corta.",
+        "Método híbrido (2 piel + 2 ropa): difusión equilibrada y hasta un 40 % menos de consumo mensual."
+      ]
+    },
+    {
+      "id": "calculo-ahorro-anual-7-vs-4-sprays",
+      "heading": "Impacto real en tu bolsillo: pasar de 7 sprays a 4 sprays diarios",
+      "level": 2,
+      "paragraphs": [
+        "En un frasco estándar de 100 ml (1.000 pulverizaciones reales), cada spray adicional al día recorta semanas enteras de uso. Quien se aplica 7 sprays diarios —y a menudo reaplica otros 2 por la tarde— consume un frasco de 100 € en poco más de tres meses.",
+        "Al bajar a 4 sprays estratégicos sobre piel hidratada y tejido, no solo estiras el mismo envase hasta superar los ocho meses, sino que evitas la fatiga olfativa (anosmia temporal), un fenómeno muy común cuando saturas la nariz cerca de la garganta y crees erróneamente que el perfume ya no huele."
+      ],
+      "table": {
+        "caption": "Consumo mensual y vida útil de un frasco de 100 ml (1.000 sprays) según rutina",
+        "headers": [
+          "Rutina diaria",
+          "Sprays al día",
+          "Días que dura 100 ml",
+          "Meses de uso continuo",
+          "Frascos al año (100 ml)"
+        ],
+        "rows": [
+          [
+            "Sobreaplicación habitual",
+            "8 sprays",
+            "125 días",
+            "~4,1 meses",
+            "2,9 frascos/año"
+          ],
+          [
+            "Piel seca sin hidratación",
+            "7 sprays",
+            "142 días",
+            "~4,7 meses",
+            "2,5 frascos/año"
+          ],
+          [
+            "Uso estándar solo piel",
+            "5 sprays",
+            "200 días",
+            "~6,6 meses",
+            "1,8 frascos/año"
+          ],
+          [
+            "Método híbrido (2 piel + 2 ropa)",
+            "4 sprays",
+            "250 días",
+            "~8,3 meses",
+            "1,4 frascos/año"
+          ],
+          [
+            "Perfume intenso o Elixir",
+            "2 sprays",
+            "500 días",
+            "~16,4 meses",
+            "0,7 frascos/año"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "puntos-exactos-regla-2-mas-2",
+      "heading": "Dónde aplicar exactamente los 4 sprays para máximo rendimiento",
+      "level": 2,
+      "paragraphs": [
+        "El primer error al intentar ahorrar perfume es rociar las muñecas y frotarlas entre sí. La fricción genera calor instantáneo que rompe las notas de salida y además transfieres gran parte del líquido al teclado, al escritorio o a los puños de la chaqueta.",
+        "La colocación más eficiente para 4 sprays es: dos pulsaciones en piel hidratada (una en la nuca, justo debajo de la línea del pelo, y otra en el pecho o clavícula para que el calor corporal suba suavemente hacia tu nariz sin saturarla) y dos pulsaciones ligeras sobre los hombros de la camiseta o camisa a unos 15 centímetros de distancia."
+      ],
+      "callout": {
+        "label": "Precaución con tejidos delicados",
+        "text": "Nunca pulverices perfumes oscuros, con alto contenido de vainilla o aceites naturales directamente sobre seda natural, satén o cuellos de camisa blancos de cerca. Haz siempre la bruma a 15–20 cm sobre prendas de algodón, punto o lana de tono medio u oscuro."
+      }
+    },
+    {
+      "id": "errores-que-anulan-el-ahorro",
+      "heading": "Hábitos que desperdician hasta un 25 % del frasco sin que lo notes",
+      "level": 2,
+      "paragraphs": [
+        "Aparte de aplicar sobre piel reseca, dos costumbres cotidianas arruinan el rendimiento: atomizar en el aire para caminar a través de la nube —donde más del 60 % del perfume acaba en las baldosas del baño— y guardar los frascos junto a la ducha, donde la humedad y el calor degradan las notas frescas obligándote a echar más cantidad cada mes.",
+        "Si además quieres evitar la ceguera olfativa, aleja los sprays de la zona frontal de la garganta. Al colocar uno en la nuca y dos en los hombros, percibirás ráfagas limpias cada vez que te muevas durante toda la jornada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El perfume huele distinto en la ropa que en la piel?",
+      "answer": "Sí, ligeramente. En la ropa tarda más en evolucionar y resalta más las notas de salida y medias de forma lineal, mientras que en la piel el calor acelera la transición hacia el fondo amaderado o almizclado."
+    },
+    {
+      "question": "¿Puedo usar vaselina en lugar de crema hidratante para fijar el perfume?",
+      "answer": "Funciona como barrera oclusiva en zonas muy pequeñas como detrás de las orejas o muñecas, pero resulta pegajosa y puede manchar cuellos de camisa. Una crema hidratante sin perfume de absorción rápida es más limpia y cómoda."
+    },
+    {
+      "question": "¿Aplicar perfume en la ropa estropea las prendas?",
+      "answer": "A 15–20 cm de distancia no daña algodón, poliéster ni lana. Solo debes evitar rociar a quemarropa sobre seda, cuero, perlas o telas blancas delicadas si el líquido del perfume tiene coloración oscura o ámbar."
+    },
+    {
+      "question": "¿Por qué dejo de oler mi perfume a la hora si otras personas sí lo notan?",
+      "answer": "Se llama fatiga olfativa o adaptación nasal. Ocurre cuando pulverizas justo debajo de la barbilla y tu nariz recibe el estímulo constante. Aplicando en la nuca y en los hombros reduces esa saturación y lo percibes mejor durante más horas."
+    }
+  ],
+  "relatedSlugs": [
+    "perfumes-formato-200-ml-mejor-rendimiento-ahorro",
+    "mejores-sets-estuches-regalo-perfumes-amazon",
+    "perfumes-recargables-refill-oficiales-ahorro",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

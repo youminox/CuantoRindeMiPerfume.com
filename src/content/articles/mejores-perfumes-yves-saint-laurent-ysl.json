@@ -1,0 +1,251 @@
+{
+  "id": 107,
+  "slug": "mejores-perfumes-yves-saint-laurent-ysl",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "perfumes-disenador-mujer",
+  "title": "Mejores Perfumes Yves Saint Laurent (YSL): Y, Libre y Opium",
+  "metaDescription": "Comparativa de la perfumería moderna de YSL en Amazon: proyección, versiones recargables y rendimiento en horas. Incluye tabla comparativa y precios en Amazon.",
+  "primaryKeyword": "mejores perfumes yves saint laurent",
+  "secondaryKeywords": [
+    "mejores perfumes yves saint laurent precio",
+    "mejores perfumes yves saint laurent duracion",
+    "mejores perfumes yves saint laurent amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) centrada en mejores perfumes yves saint laurent con modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Yves Saint Laurent Libre EDP",
+    "Yves Saint Laurent Black Opium",
+    "Yves Saint Laurent Y EDP",
+    "Yves Saint Laurent MYSLF"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "Eau de Parfum (con opciones recargables)",
+    "olfactoryFamily": "Floral Ambarada, Gourmand y Fougère",
+    "longevityHours": "7 a 11 horas en piel",
+    "spraysRecommended": "3 a 4 pulverizaciones",
+    "bestSeason": "Todo el año según línea"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2027-01-14",
+  "updatedAt": "2027-01-14",
+  "readTime": "7 min de lectura",
+  "wordCount": 1443,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores perfumes de Yves Saint Laurent combinan estela pulida, alta fijación y frascos recargables que abaratan el uso continuo. En mujer destacan Libre EDP por su elegancia floral de lavanda y flor de naranjo (9 a 11 horas) y Black Opium por su adicción nocturna de café y vainilla; en hombre brillan Y EDP por su potencia limpia todo el año y MYSLF como aroma versátil de diario.",
+  "comparisonTable": {
+    "caption": "Comparativa de los perfumes más exitosos de Yves Saint Laurent en Amazon",
+    "headers": [
+      "Modelo YSL",
+      "Público / Estilo",
+      "Duración en piel",
+      "Sprays / frasco (100 ml)",
+      "Mejor ocasión"
+    ],
+    "rows": [
+      [
+        "YSL Libre EDP",
+        "Mujer (Floral Ambarado)",
+        "9 a 11 horas",
+        "~900 sprays (90 ml)",
+        "Oficina, eventos y todo el año"
+      ],
+      [
+        "YSL Black Opium EDP",
+        "Mujer (Café y Vainilla)",
+        "7 a 9 horas",
+        "~900 sprays (90 ml)",
+        "Noches, citas e invierno"
+      ],
+      [
+        "YSL Y EDP",
+        "Hombre (Fougère Amaderado)",
+        "9 a 11 horas",
+        "~1.000 sprays (100 ml)",
+        "Uso diario 4 estaciones"
+      ],
+      [
+        "YSL MYSLF EDP",
+        "Hombre (Floral Amaderado)",
+        "7 a 8 horas",
+        "~1.000 sprays (100 ml)",
+        "Trabajo, primavera y diario"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yves Saint Laurent Libre EDP",
+      "badge": "Más Elegante",
+      "bestFor": "Mujeres que buscan un perfume con autoridad, presencia limpia y gran duración de día y noche",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 90 ml (recargable)",
+      "longevity": "9 a 11 horas",
+      "priceRange": "85 € – 125 €",
+      "keySpecs": [
+        "Notas: lavanda francesa, flor de naranjo, mandarina, vainilla de Madagascar y ámbar gris",
+        "Frasco de 90 ml con ~900 pulverizaciones",
+        "Sistema recargable que reduce costo y residuos al reponer",
+        "Estela firme las primeras 3 horas con solo 3 sprays"
+      ],
+      "pros": [
+        "Fijación superior a la media de florales femeninos",
+        "Equilibrio distinguido entre frescor de lavanda y calidez de vainilla",
+        "Disponible en recarga oficial de 100 ml"
+      ],
+      "cons": [
+        "La nota de lavanda puede resultar algo seria para quienes prefieren florales muy dulces",
+        "Precio elevado fuera de oferta"
+      ],
+      "analysis": "Yves Saint Laurent Libre Eau de Parfum se ha consolidado como el pilar femenino moderno de la firma por una razón técnica clara: su contraste entre lavanda aromática (tradicionalmente masculina) y flor de naranjo luminosa sobre vainilla crea una estela nítida que aguanta de 9 a 11 horas en piel. En el formato de 90 ml entrega alrededor de 900 sprays; usando 3 pulsaciones por jornada, cubre cerca de 300 días con la ventaja añadida de poder rellenarlo mediante recarga oficial.",
+      "queryES": "Yves Saint Laurent Libre Eau de Parfum 90 ml",
+      "queryUS": "Yves Saint Laurent Libre Eau de Parfum 3 oz"
+    },
+    {
+      "name": "Yves Saint Laurent Black Opium",
+      "badge": "Mejor Nocturno",
+      "bestFor": "Citas, salidas nocturnas y amantes de los gourmand modernos con café y vainilla",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 90 ml",
+      "longevity": "7 a 9 horas",
+      "priceRange": "78 € – 115 €",
+      "keySpecs": [
+        "Notas: pera, pimienta rosa, café negro, jazmín y vainilla",
+        "Frasco de 90 ml (~900 pulverizaciones)",
+        "Proyección cálida y envolvente las primeras 2,5 horas",
+        "Rinde unas 225 puestas con 4 sprays"
+      ],
+      "pros": [
+        "Acorde adictivo de café y flores blancas fácil de gustar",
+        "Muy efectivo en otoño e invierno",
+        "Buena fijación en bufandas y abrigos"
+      ],
+      "cons": [
+        "Los lotes actuales proyectan algo más moderado que en su lanzamiento",
+        "Menos recomendable para días calurosos de verano"
+      ],
+      "analysis": "Black Opium Eau de Parfum sigue siendo uno de los perfumes femeninos más reconocibles para la noche. Su apertura frutal de pera da paso rápidamente a un acorde tostado de café, jazmín y vainilla dulce que se siente acogedor y sensual sin resultar pesado. Alcanza entre 7 y 9 horas en piel hidratada con 4 sprays, por lo que el envase de 90 ml ofrece más de siete meses de uso nocturno frecuente.",
+      "queryES": "Yves Saint Laurent Black Opium EDP 90 ml",
+      "queryUS": "Yves Saint Laurent Black Opium Eau de Parfum 3 oz"
+    },
+    {
+      "name": "Yves Saint Laurent Y EDP",
+      "badge": "Todoterreno Masculino",
+      "bestFor": "Hombres que quieren un único perfume limpio, afrutado y potente para todo el año",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "60 ml / 100 ml (recargable)",
+      "longevity": "9 a 11 horas",
+      "priceRange": "80 € – 115 €",
+      "keySpecs": [
+        "Notas: manzana verde, jengibre, salvia, bayas de enebro y madera de ámbar",
+        "Frasco de 100 ml (~1.000 sprays totales)",
+        "Proyección alta incluso en días frescos",
+        "Compatible con recarga oficial de 150 ml"
+      ],
+      "pros": [
+        "Rendimiento muy por encima de la media de perfumes azules",
+        "Funciona en oficina, universidad, citas y fiestas",
+        "Con 3 sprays cubre toda la jornada laboral"
+      ],
+      "cons": [
+        "Salida sintética dulce-afrutada que conviene no sobreaplicar en calor extremo",
+        "Perfil olfativo bastante extendido"
+      ],
+      "analysis": "Y Eau de Parfum es el gran éxito masculino actual de Yves Saint Laurent gracias a su potencia y versatilidad. Combina una salida vibrante de manzana y jengibre con salvia aromática y un fondo amaderado ambarado que se aferra a la piel entre 9 y 11 horas. Al requerir solo 3 pulverizaciones en la mayoría de situaciones, el frasco de 100 ml supera las 330 aplicaciones y permite rellenarlo con el refill de 150 ml para bajar el costo por mililitro.",
+      "queryES": "Yves Saint Laurent Y Eau de Parfum 100 ml",
+      "queryUS": "Yves Saint Laurent Y Eau de Parfum 3.3 oz"
+    },
+    {
+      "name": "Yves Saint Laurent MYSLF",
+      "badge": "Más Versátil Diario",
+      "bestFor": "Uso diario en oficina, entrevistas y climas templados con perfil limpio y moderno",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "60 ml / 100 ml (recargable)",
+      "longevity": "7 a 8 horas",
+      "priceRange": "82 € – 115 €",
+      "keySpecs": [
+        "Notas: bergamota de Calabria, flor de azahar de Túnez y Ambrofix amaderado",
+        "100 ml recargables (~1.000 sprays)",
+        "Proyección limpia y no invasiva para espacios cerrados",
+        "Dosis recomendada de 4 sprays"
+      ],
+      "pros": [
+        "Aroma limpio, luminoso y muy fácil de llevar a diario",
+        "Cero riesgo de saturar en oficinas o reuniones",
+        "Diseño de frasco recargable en todos sus tamaños"
+      ],
+      "cons": [
+        "Menor potencia y complejidad que Y EDP",
+        "Pide 4 o 5 sprays en piel seca"
+      ],
+      "analysis": "MYSLF apuesta por un perfil floral blanco masculino centrado en la flor de azahar sobre bergamota fresca y maderas ambaradas limpias. Aunque no busca la explosividad de Y EDP, ofrece entre 7 y 8 horas constantes a distancia cómoda, convirtiéndose en una opción muy fiable para quienes trabajan en interiores y buscan un perfume pulcro de cuatro estaciones.",
+      "queryES": "Yves Saint Laurent MYSLF Eau de Parfum 100 ml",
+      "queryUS": "Yves Saint Laurent MYSLF Eau de Parfum 3.3 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sistema-recargable-ysl",
+      "heading": "El ahorro real de los frascos recargables de Yves Saint Laurent",
+      "level": 2,
+      "paragraphs": [
+        "Yves Saint Laurent ha convertido sus líneas principales (Libre, Y y MYSLF) al formato recargable con rosca. Esto permite conservar el frasco original con atomizador y comprar únicamente la botella de recarga (normalmente de 100 ml o 150 ml), que suele costar entre un 20 % y un 30 % menos por mililitro en Amazon.",
+        "Además, la boquilla de transferencia de los refills oficiales corta el flujo automáticamente al llenarse el frasco, evitando derrames de alcohol y manteniendo intacto el rendimiento de los 10 sprays por mililitro."
+      ],
+      "bullets": [
+        "Recarga YSL Y EDP 150 ml: equivale a 1,5 frascos estándar (~1.500 sprays).",
+        "Recarga YSL Libre EDP 100 ml: ahorra vidrio y reduce el precio por puesta.",
+        "Verifica siempre que tu frasco original indique 'Refillable' en la caja antes de comprar el repuesto."
+      ]
+    },
+    {
+      "id": "como-elegir-version-flanker",
+      "heading": "EDP, Le Parfum o Intense: qué concentración conviene más en YSL",
+      "level": 2,
+      "paragraphs": [
+        "Tanto Libre como Black Opium y la línea Y cuentan con múltiples variantes (EDT, EDP, Intense, Le Parfum). En términos de relación rendimiento-precio, las versiones Eau de Parfum suelen ser el punto óptimo: ofrecen entre 8 y 11 horas de fijación sin perder frescura ni disparar el precio como los flankers Le Parfum.",
+        "Solo conviene dar el salto a Libre Intense o Black Opium Le Parfum si vives en zonas muy frías y buscas un extra de vainilla densa para la noche."
+      ],
+      "callout": {
+        "label": "Tip de dosificación en Y EDP y Libre",
+        "text": "Ambos proyectan con fuerza durante las dos primeras horas. Con 3 sprays (dos laterales en cuello y uno en pecho) obtienes toda la estela sin cansar el olfato."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al comprar un perfume Yves Saint Laurent en Amazon",
+    "paragraphs": [
+      "En el catálogo femenino, elige Libre EDP si buscas una fragancia firma elegante que funcione desde las nueve de la mañana en la oficina hasta una cena nocturna. Opta por Black Opium si ya tienes perfumes frescos para el día y quieres un aroma dulce de café y vainilla reservado para salidas y clima frío.",
+      "En el catálogo masculino, Y EDP es la compra más segura si quieres máxima duración y cumplidos durante todo el año con 3 sprays. MYSLF es preferible si trabajas en espacios cerrados y valoras un perfil limpio de flor de azahar menos dulce que el de Y."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el perfume de Yves Saint Laurent que más dura?",
+      "answer": "En mujer lidera Libre EDP (y su versión Intense) con 9 a 11 horas reales; en hombre destaca Y EDP con una fijación similar de 9 a 11 horas en piel."
+    },
+    {
+      "question": "¿Todos los frascos de YSL Libre y YSL Y son recargables?",
+      "answer": "Los lotes recientes ya vienen preparados con rosca recargable, pero algunos stocks antiguos no la tienen. Comprueba si en la base o caja aparece la palabra 'Rechargeable / Refillable'."
+    },
+    {
+      "question": "¿Qué diferencia hay entre YSL Y EDT y Y EDP?",
+      "answer": "Y EDP es más denso, afrutado en la manzana y dura cerca del doble que el EDT clásico, ofreciendo mejor costo por aplicación aunque sea ligeramente más caro."
+    },
+    {
+      "question": "¿Se puede usar Black Opium en verano?",
+      "answer": "Durante el día con calor alto puede resultar empalagoso por el café y la vainilla. En verano conviene limitarlo a noches templadas con solo 2 pulverizaciones."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-perfumes-mujer-elegantes-duraderos",
+    "carolina-herrera-good-girl-perfume-analisis-duracion",
+    "yves-saint-laurent-libre-eau-de-parfum-analisis",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

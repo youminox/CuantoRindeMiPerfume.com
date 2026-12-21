@@ -1,0 +1,206 @@
+{
+  "id": 238,
+  "slug": "por-que-perfumes-citricos-duran-menos-horas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fijacion-piel-estaciones-y-ocasiones",
+  "title": "Por Qué los Perfumes Cítricos Duran Menos que los Amaderados",
+  "metaDescription": "Peso molecular y presión de vapor de limoneno y bergamota frente a resinas, vainillina y maderas de fondo. Guía práctica con datos reales y consejos.",
+  "primaryKeyword": "por que perfumes citricos duran menos",
+  "secondaryKeywords": [
+    "por que perfumes citricos duran menos precio",
+    "por que perfumes citricos duran menos duracion",
+    "por que perfumes citricos duran menos amazon"
+  ],
+  "searchIntentSummary": "Intención informativa práctica resolviendo por que perfumes citricos duran menos con datos técnicos y cálculo de rendimiento.",
+  "amazonBrandsModels": [
+    "Versace Pour Homme",
+    "Afnan Turathi Blue"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "EDC, EDT y EDP cítricos",
+    "olfactoryFamily": "Química de la Perfumería",
+    "longevityHours": "2 a 4 h (puros) / 6 a 8 h (con fijadores)",
+    "spraysRecommended": "5 a 6 pulverizaciones",
+    "bestSeason": "Primavera y Verano"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1154,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los perfumes cítricos duran menos horas porque sus moléculas principales —como el limoneno, el linalol o el citral presentes en el limón y la bergamota— tienen un peso molecular bajo (~136 a 154 g/mol) y una presión de vapor muy alta, lo que hace que se evaporen en 15 a 45 minutos al contacto con el calor corporal. En cambio, las notas amaderadas, resinosas y la vainilla pesan el doble y permanecen en la piel entre 8 y 16 horas.",
+  "products": [
+    {
+      "name": "Versace Pour Homme",
+      "badge": "Cítrico Clásico Equilibrado",
+      "bestFor": "Uso diario de oficina y verano donde un cítrico limpio se apoya en neroli, cedro y almizcle",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "100 ml / 200 ml",
+      "longevity": "5 a 6 horas",
+      "priceRange": "55 € – 85 €",
+      "keySpecs": [
+        "Notas de limón, bergamota, neroli, esclarea, haba tonka y almizcle",
+        "El fondo almizclado y amaderado compensa la rápida evaporación del limón",
+        "Formato de 200 ml (~2.000 sprays) ideal para reaplicar sin costo alto"
+      ],
+      "pros": [
+        "Frescura inmediata con excelente aceptación en climas calurosos",
+        "Costo por mililitro muy competitivo en el envase de 200 ml"
+      ],
+      "cons": [
+        "La chispa cítrica inicial dura unos 45 minutos antes de pasar al corazón floral limpio"
+      ],
+      "analysis": "Versace Pour Homme ilustra cómo la perfumería resuelve el límite físico de los cítricos: utiliza limón y bergamota para una salida vibrante, pero los ancla inmediatamente con neroli, cedro y almizcle blanco para sostener el aroma entre 5 y 6 horas totales.",
+      "queryES": "Versace Pour Homme 100 ml",
+      "queryUS": "Versace Pour Homme 3.4 oz"
+    },
+    {
+      "name": "Afnan Turathi Blue",
+      "badge": "Cítrico de Alta Fijación",
+      "bestFor": "Quienes buscan un perfume de pomelo cítrico que aguante 7–9 horas gracias a fijadores ambarados",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "90 ml (~900 sprays)",
+      "longevity": "7 a 9 horas",
+      "priceRange": "32 € – 44 €",
+      "keySpecs": [
+        "Salida intensa de pomelo jugoso y bergamota",
+        "Base potente de ámbar, maderas, pachulí y almizcle que prolonga la frescura",
+        "Frasco de 90 ml con gran relación duración-precio en Amazon"
+      ],
+      "pros": [
+        "Supera ampliamente en duración a la mayoría de colonias cítricas tradicionales",
+        "Mantiene la sensación de pomelo dulce-amargo durante horas"
+      ],
+      "cons": [
+        "Su fondo ambarado-almizclado es más denso que una colonia ligera clásica"
+      ],
+      "analysis": "Afnan Turathi Blue demuestra que un perfume centrado en el pomelo puede superar las 8 horas en piel cuando el perfumista combina el aceite cítrico con maderas ambaradas y almizcles de alto peso molecular que ralentizan su evaporación.",
+      "queryES": "Afnan Turathi Blue 90 ml",
+      "queryUS": "Afnan Turathi Blue 3 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-peso-molecular-y-volatilidad",
+      "heading": "Peso molecular y presión de vapor: la física detrás de la evaporación",
+      "level": 2,
+      "paragraphs": [
+        "Cuando aplicas un perfume sobre la piel, las moléculas empiezan a pasar del estado líquido al gaseoso impulsadas por los 36,5 °C de tu cuerpo. La velocidad a la que ocurre ese proceso depende directamente del tamaño y peso de cada molécula aromática.",
+        "Los monoterpenos que dan olor al limón, la naranja, la mandarina o la bergamota —principalmente el limoneno— son moléculas pequeñas y ligeras. Tienen una presión de vapor elevada, por lo que saltan al aire al instante: por eso los cítricos huelen con tanta fuerza en los primeros diez minutos y desaparecen tan rápido."
+      ],
+      "table": {
+        "caption": "Comparativa física entre moléculas cítricas de salida y fijadores de fondo",
+        "headers": [
+          "Familia / Nota",
+          "Molécula representativa",
+          "Peso molecular aprox.",
+          "Volatilidad",
+          "Permanencia en piel"
+        ],
+        "rows": [
+          [
+            "Cítricos (Limón / Naranja)",
+            "Limoneno",
+            "136 g/mol",
+            "Muy alta (evapora rápido)",
+            "15 a 45 minutos"
+          ],
+          [
+            "Bergamota / Lavanda",
+            "Linalol / Acetato de linalilo",
+            "154 – 196 g/mol",
+            "Alta-Media",
+            "1 a 3 horas"
+          ],
+          [
+            "Vainilla / Dulces",
+            "Vainillina / Etil vainillina",
+            "152 – 166 g/mol (alta polaridad)",
+            "Baja (puentes de hidrógeno)",
+            "8 a 14 horas"
+          ],
+          [
+            "Amaderados (Cedro / Sándalo)",
+            "Cedrol / Santalol / Iso E Super",
+            "220 – 234 g/mol",
+            "Muy baja",
+            "8 a 16 horas"
+          ],
+          [
+            "Almizcles y Resinas",
+            "Galaxolide / Ambroxan",
+            "236 – 258 g/mol",
+            "Mínima",
+            "12 a 24+ horas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-no-basta-subir-a-eau-de-parfum",
+      "heading": "Por qué subir la concentración a EDP no vuelve eterno un cítrico puro",
+      "level": 2,
+      "paragraphs": [
+        "Existe la creencia popular de que comprar un Eau de Parfum cítrico garantiza 10 horas de duración. Sin embargo, si una fórmula al 18 % de concentración está compuesta en su mayoría por aceites de limón y bergamota, seguirá evaporándose en dos o tres horas porque la volatilidad depende de la química de la molécula, no solo del porcentaje de alcohol.",
+        "Lo que realmente alarga la vida de un perfume cítrico es el uso de fijadores en el corazón y en el fondo: almizcles blancos, vetiver, cedro, ambroxan o resinas que atrapan parcialmente los terpenos cítricos y sostienen la fragancia cuando el frescor inicial ya ha volado."
+      ],
+      "bullets": [
+        "Colonia clásica (EDC): casi 100 % cítricos y hierbas; duración de 1 a 3 horas.",
+        "Cítrico moderno con base de ambroxan o almizcle: mantiene presencia 6 a 8 horas.",
+        "Piel grasa o hidratada: retiene los aceites cítricos hasta el doble de tiempo que una piel seca."
+      ]
+    },
+    {
+      "id": "como-hacer-que-perfumes-citricos-duren-mas",
+      "heading": "Estrategias prácticas para alargar un perfume cítrico en verano",
+      "level": 2,
+      "paragraphs": [
+        "Aunque no puedes cambiar el peso molecular del limoneno, sí puedes frenar su fuga térmica. Aplicar crema hidratante sin perfume antes de pulverizar crea una película lipídica que retiene mejor los aceites esenciales volátiles.",
+        "Además, pulverizar 2 de tus 5 sprays sobre la camiseta de algodón reduce la temperatura a la que está expuesto el perfume respecto a la piel caliente del cuello, haciendo que el acorde cítrico dure entre 1 y 2 horas más."
+      ],
+      "callout": {
+        "label": "Regla para comprar cítricos que rindan",
+        "text": "Si buscas un perfume de limón, pomelo o bergamota que aguante toda la jornada laboral, revisa sus notas de fondo: busca siempre vetiver, cedro, ambroxan, musgo o almizcle en la base, o lleva un atomizador de viaje de 5 ml para reaplicar a mediodía."
+      }
+    },
+    {
+      "id": "consumo-real-en-sprays-y-formato-200ml",
+      "heading": "Por qué los formatos de 150 ml y 200 ml tienen tanto sentido en cítricos",
+      "level": 2,
+      "paragraphs": [
+        "Mientras que un perfume invernal de vainilla o especias se gasta a ritmo de 2 sprays diarios, un cítrico de verano suele requerir 5 o 6 sprays por la mañana y una reaplicación a media tarde. Por eso marcas como Versace, Dior o Acqua di Parma ofrecen formatos de 150 ml y 200 ml en sus líneas frescas: el costo por mililitro cae en picado y compensa la necesidad de reaplicar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué el olor a limón desaparece en menos de una hora?",
+      "answer": "Porque el limoneno y el citral responsables del aroma a limón son moléculas muy ligeras (~136 g/mol) con altísima presión de vapor que se gasifican rápidamente con el calor de la piel."
+    },
+    {
+      "question": "¿Hay algún perfume cítrico que dure más de 8 horas?",
+      "answer": "Sí, aquellos que combinan notas cítricas (especialmente pomelo o yuzu, algo más persistentes) con bases potentes de ambroxan, almizcle o maderas ambaradas, como Afnan Turathi Blue o Dior Homme Cologne en ropa."
+    },
+    {
+      "question": "¿Guardar el perfume cítrico en la nevera hace que dure más en la piel?",
+      "answer": "No aumenta la duración sobre la piel, aunque sí ayuda a conservar los aceites cítricos en el frasco durante años sin que se oxiden si vives en una zona muy calurosa."
+    },
+    {
+      "question": "¿Es mejor aplicar un perfume cítrico en la piel o en la ropa?",
+      "answer": "Lo ideal es combinar ambos: 2 sprays en piel hidratada para que proyecte al salir de casa y 2 o 3 sprays en los hombros de la prenda para frenar la evaporación rápida."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-perfumes-frescos-verano-alta-fijacion",
+    "mejores-perfumes-invierno-dulces-hombre",
+    "mejores-perfumes-dulces-gourmand-mujer",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

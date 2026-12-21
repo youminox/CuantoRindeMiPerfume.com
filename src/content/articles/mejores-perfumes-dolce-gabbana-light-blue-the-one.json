@@ -1,0 +1,290 @@
+{
+  "id": 135,
+  "slug": "mejores-perfumes-dolce-gabbana-light-blue-the-one",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "perfumes-disenador-mujer",
+  "title": "Mejores Perfumes Dolce & Gabbana: Light Blue y The One",
+  "metaDescription": "Evaluamos los clásicos mediterráneos y nocturnos de Dolce & Gabbana en Amazon analizando su fijación real en piel. Precios en Amazon.",
+  "primaryKeyword": "mejores perfumes dolce gabbana",
+  "secondaryKeywords": [
+    "mejores perfumes dolce gabbana precio",
+    "mejores perfumes dolce gabbana duracion",
+    "mejores perfumes dolce gabbana amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) centrada en mejores perfumes dolce gabbana con modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Dolce & Gabbana Light Blue Eau Intense",
+    "Dolce & Gabbana The One EDP",
+    "Dolce & Gabbana Light Blue Mujer",
+    "Dolce & Gabbana Devotion"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "EDT / Eau de Parfum",
+    "olfactoryFamily": "Cítrica Mediterránea y Ambarada Gourmand",
+    "longevityHours": "5 a 10 horas en piel",
+    "spraysRecommended": "3 a 5 pulverizaciones",
+    "bestSeason": "Verano (Light Blue) y Otoño/Invierno (The One y Devotion)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1483,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores perfumes de Dolce & Gabbana cubren dos necesidades opuestas con enorme eficacia: Light Blue Eau Intense y Light Blue Mujer dominan el calor con cítricos mediterráneos limpios, mientras The One EDP y Devotion brillan de noche y en clima frío con ámbar, tabaco o vainilla confitada. Su rendimiento varía de 5 a 10 horas según la concentración elegida.",
+  "comparisonTable": {
+    "caption": "Comparativa de fijación, sprays por frasco y perfil de Dolce & Gabbana",
+    "headers": [
+      "Modelo Dolce & Gabbana",
+      "Concentración",
+      "Duración en piel",
+      "Sprays / frasco aprox.",
+      "Mejor ocasión"
+    ],
+    "rows": [
+      [
+        "Light Blue Eau Intense",
+        "Eau de Parfum",
+        "7 a 9 horas",
+        "1.000 sprays (100 ml)",
+        "Verano intenso y calor diurno"
+      ],
+      [
+        "The One EDP (Hombre / Mujer)",
+        "Eau de Parfum",
+        "6 a 8 horas",
+        "1.000 sprays (100 ml)",
+        "Citas íntimas y noches frescas"
+      ],
+      [
+        "Light Blue Mujer EDT",
+        "Eau de Toilette",
+        "4 a 6 horas",
+        "1.000 sprays (100 ml)",
+        "Uso diario limpio y oficina"
+      ],
+      [
+        "Devotion EDP",
+        "Eau de Parfum",
+        "8 a 10 horas",
+        "1.000 sprays (100 ml)",
+        "Otoño, invierno y tardes dulces"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Dolce & Gabbana Light Blue Eau Intense",
+      "badge": "Mejor Para Verano",
+      "bestFor": "Climas calurosos donde otros cítricos se evaporan antes del mediodía",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 100 ml / 200 ml",
+      "longevity": "7 a 9 horas",
+      "priceRange": "65 € – 105 €",
+      "keySpecs": [
+        "Notas: limón siciliano, manzana Granny Smith, jazmín, caléndula y almizcle",
+        "Versión femenina floral-frutal y versión masculina acuática salina",
+        "~1.000 sprays en 100 ml (~250 puestas con 4 pulverizaciones)"
+      ],
+      "pros": [
+        "Duplica casi la duración frente al Light Blue EDT clásico",
+        "Mantiene sensación refrescante incluso por encima de 30 °C",
+        "Disponible en frasco de 200 ml para uso diario intensivo"
+      ],
+      "cons": [
+        "La nota salina-acuática de la versión masculina puede variar según el pH"
+      ],
+      "analysis": "Dolce & Gabbana Light Blue Eau Intense resuelve la principal debilidad de los perfumes veraniegos: la falta de persistencia. Al reforzar la concentración a Eau de Parfum y añadir una base sólida de maderas ambaradas y almizcle blanco, consigue aguantar entre 7 y 9 horas en piel bajo el sol. Tanto la edición femenina (manzana crujiente y jazmín) como la masculina (pomelo y acorde marino) ofrecen un rendimiento excelente con 4 sprays.",
+      "queryES": "Dolce Gabbana Light Blue Eau Intense 100 ml",
+      "queryUS": "Dolce Gabbana Light Blue Eau Intense 3.3 oz"
+    },
+    {
+      "name": "Dolce & Gabbana The One EDP",
+      "badge": "Rey de las Citas",
+      "bestFor": "Cenas románticas y ambientes cercanos donde buscas elegancia cálida sin invadir la sala",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 100 ml / 150 ml",
+      "longevity": "6 a 8 horas",
+      "priceRange": "75 € – 115 €",
+      "keySpecs": [
+        "Notas (Hombre): pomelo, cilantro, jengibre, cardamomo, tabaco y ámbar",
+        "Notas (Mujer): melocotón, lichi, azucena, ciruela y vainilla ambarada",
+        "~1.000 pulverizaciones en 100 ml (~200 puestas con 5 sprays)"
+      ],
+      "pros": [
+        "Uno de los aromas más atractivos y elegantes para distancias cortas",
+        "El EDP corrige la baja duración del EDT antiguo"
+      ],
+      "cons": [
+        "Proyección moderada: pensada para burbuja personal, no para fiestas ruidosas"
+      ],
+      "analysis": "The One Eau de Parfum es un clásico indiscutible para citas y noches templadas o frías. En su versión masculina combina cardamomo, jengibre y un tabaco dulce muy pulido sobre ámbar; en la femenina destaca el melocotón aterciopelado con flores blancas y vainilla. Su intención no es llenar una habitación entera, sino crear un halo seductor durante 6 a 8 horas. Aplicando 4 o 5 sprays en cuello y pecho, el frasco de 100 ml rinde unas 200 noches.",
+      "queryES": "Dolce Gabbana The One Eau de Parfum 100 ml",
+      "queryUS": "Dolce Gabbana The One Eau de Parfum 3.3 oz"
+    },
+    {
+      "name": "Dolce & Gabbana Light Blue Mujer",
+      "badge": "Clásico Atemporal",
+      "bestFor": "Quienes prefieren una salida cítrica ligera y limpia para oficina o uso cotidiano",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "50 ml / 100 ml / 200 ml",
+      "longevity": "4 a 6 horas",
+      "priceRange": "55 € – 90 €",
+      "keySpecs": [
+        "Notas: limón de Sicilia, manzana verde, campanilla, bambú y cedro",
+        "Perfil aireado de muy baja saturación en interiores",
+        "~1.000 sprays en 100 ml (~200 usos con 5 sprays)"
+      ],
+      "pros": [
+        "Aroma limpio reconocido al instante y muy fácil de llevar",
+        "Precio habitualmente más bajo que la versión Eau Intense",
+        "Ideal para reaplicar con un atomizador de bolsillo"
+      ],
+      "cons": [
+        "Pide reaplicación tras 4 o 5 horas si buscas presencia todo el día"
+      ],
+      "analysis": "Lanzado en 2001 y firmado por Olivier Cresp, Light Blue Mujer EDT sigue siendo uno de los perfumes cítricos amaderados más vendidos del mundo. Su combinación de limón siciliano, bambú fresco y cedro suave resulta impecable en oficinas, viajes o días de primavera. Al ser Eau de Toilette ligero, su duración ronda las 4 a 6 horas, por lo que conviene atomizar sobre ropa o llevar un decant de 5 ml para refrescar a media tarde.",
+      "queryES": "Dolce Gabbana Light Blue Mujer EDT 100 ml",
+      "queryUS": "Dolce Gabbana Light Blue Women EDT 3.3 oz"
+    },
+    {
+      "name": "Dolce & Gabbana Devotion",
+      "badge": "Mayor Fijación Femenina",
+      "bestFor": "Amantes del limón confitado, flor de azahar y vainilla cremosa de larga duración",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 100 ml",
+      "longevity": "8 a 10 horas",
+      "priceRange": "80 € – 120 €",
+      "keySpecs": [
+        "Notas: limón confitado, flor de azahar del naranjo, ron y vainilla de Madagascar",
+        "Gourmand luminoso con salida cítrica chispeante",
+        "~1.000 sprays en 100 ml (~333 usos con 3 sprays)"
+      ],
+      "pros": [
+        "Supera en duración al resto de la gama femenina actual de D&G",
+        "Frasco recargable con detalle metálico del Sagrado Corazón",
+        "Solo requiere 3 sprays para proyectar bien"
+      ],
+      "cons": [
+        "Su dulzor de bizcocho de limón puede empalagar en pleno agosto"
+      ],
+      "analysis": "Dolce & Gabbana Devotion aporta una propuesta gourmand moderna muy bien ejecutada. Abre con un acorde realista de limón confitado que evita el olor a producto de limpieza gracias a la calidez del azahar y una vainilla cremosa con matiz licoroso. En piel aguanta entre 8 y 10 horas continuas, posicionándose como la opción más duradera de la casa para otoño, invierno y tardes frescas.",
+      "queryES": "Dolce Gabbana Devotion Eau de Parfum 100 ml",
+      "queryUS": "Dolce Gabbana Devotion Eau de Parfum 3.3 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "dos-caras-dolce-gabbana",
+      "heading": "Frescura siciliana frente a calidez nocturna: cómo se divide la marca",
+      "level": 2,
+      "paragraphs": [
+        "Pocas firmas de diseñador tienen dos identidades tan claras como Dolce & Gabbana. Su catálogo se reparte entre la luminosidad cítrica inspirada en el Mediterráneo (familia Light Blue) y las composiciones envolventes de ámbar, maderas y vainilla (familias The One y Devotion).",
+        "Por eso, comparar directamente la duración de Light Blue EDT con Devotion EDP sin tener en cuenta su estructura olfativa lleva a error. Los cítricos volátiles priorizan la sensación de frescor inmediato, mientras las resinas y la vainilla anclan el aroma durante toda la noche."
+      ],
+      "bullets": [
+        "Familia Light Blue: diseñada para proyectar frescura con el calor y el movimiento del aire.",
+        "Familia The One: pensada para estela cercana, elegante y seductora en interiores.",
+        "Familia Devotion: orientada a rendimiento gourmand prolongado en climas templados y fríos."
+      ]
+    },
+    {
+      "id": "tabla-rendimiento-dolce-gabbana",
+      "heading": "Costo por aplicación y duración real de cada frasco",
+      "level": 2,
+      "paragraphs": [
+        "Calculamos cuántas puestas reales ofrece el formato de 100 ml (alrededor de 1.000 pulverizaciones a 0,10 ml por clic) aplicando la dosis óptima para cada concentración."
+      ],
+      "table": {
+        "caption": "Estimación de sprays, puestas totales y costo por aplicación en Amazon",
+        "headers": [
+          "Perfume",
+          "Frasco / Sprays",
+          "Dosis recomendada",
+          "Puestas totales",
+          "Costo aprox. por puesta"
+        ],
+        "rows": [
+          [
+            "Light Blue Eau Intense",
+            "100 ml (~1.000)",
+            "4 sprays",
+            "250 puestas",
+            "0,28 € – 0,40 €"
+          ],
+          [
+            "The One EDP",
+            "100 ml (~1.000)",
+            "5 sprays",
+            "200 puestas",
+            "0,38 € – 0,52 €"
+          ],
+          [
+            "Light Blue Mujer EDT",
+            "100 ml (~1.000)",
+            "5 sprays",
+            "200 puestas",
+            "0,28 € – 0,42 €"
+          ],
+          [
+            "Devotion EDP",
+            "100 ml (~1.000)",
+            "3 sprays",
+            "333 puestas",
+            "0,26 € – 0,36 €"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-maximizar-fijacion-the-one-light-blue",
+      "heading": "Cómo sacar dos horas extra a The One y Light Blue",
+      "level": 2,
+      "paragraphs": [
+        "En fragancias de proyección moderada como The One EDP o frescas como Light Blue EDT, la técnica de aplicación marca una diferencia notable. Pulverizar sobre piel seca acorta la vida útil de las notas medias.",
+        "Hidrata el cuello con crema sin aroma antes de vestirte y aplica un spray ligero sobre el cuello de la camisa o chaqueta (manteniendo 20 cm de distancia para no manchar tejidos claros)."
+      ],
+      "callout": {
+        "label": "Atención al comprar The One",
+        "text": "Comprueba que la caja y el frasco especifiquen Eau de Parfum (EDP, líquido ámbar más oscuro). La versión Eau de Toilette es más ligera y dura alrededor de 2 horas menos."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué perfume Dolce & Gabbana elegir según tu necesidad",
+    "paragraphs": [
+      "Si buscas un perfume fresco que aguante una jornada entera de verano o calor húmedo sin desaparecer, elige Light Blue Eau Intense tanto en su versión femenina como masculina. Ofrece la mejor relación entre frescor limpio y horas reales en piel.",
+      "Para citas nocturnas, cenas o eventos de entretiempo donde quieres un aroma elegante y cercano, The One EDP sigue siendo difícil de superar. Si prefieres un perfume femenino dulce con larga duración y gran presencia en otoño e invierno, Devotion EDP te dará más horas por cada pulverización."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál dura más: Light Blue clásico o Light Blue Eau Intense?",
+      "answer": "Light Blue Eau Intense dura claramente más: alcanza entre 7 y 9 horas en piel frente a las 4 o 6 horas del Light Blue Eau de Toilette original."
+    },
+    {
+      "question": "¿Dolce & Gabbana The One EDP tiene poca duración?",
+      "answer": "Su fijación real en piel es de 6 a 8 horas, aunque su proyección es íntima a partir de la segunda hora. Está diseñado para citas cercanas, no para proyectar a metros de distancia."
+    },
+    {
+      "question": "¿Devotion se parece a otros perfumes de vainilla como Libre o Black Opium?",
+      "answer": "No directamente. Devotion gira en torno al limón confitado y bizcocho de azahar con vainilla suave, resultando más cítrico-repostero que floral nocturno."
+    },
+    {
+      "question": "¿Conviene comprar el formato de 200 ml de Light Blue?",
+      "answer": "Sí, si es tu perfume diario de primavera y verano. El envase de 200 ml (~2.000 sprays) suele costar apenas un 25 % más que el de 100 ml."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-perfumes-mujer-elegantes-duraderos",
+    "carolina-herrera-good-girl-perfume-analisis-duracion",
+    "yves-saint-laurent-libre-eau-de-parfum-analisis",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

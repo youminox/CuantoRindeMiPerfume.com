@@ -1,0 +1,342 @@
+{
+  "id": 79,
+  "slug": "perfumes-florales-blancos-jazmin-nardo-azahar",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "perfumes-disenador-mujer",
+  "title": "Perfumes Florales Blancos Elegantes: Jazmín y Azahar",
+  "metaDescription": "Guía de compra de los perfumes femeninos de flores blancas con mejor estela, fijación diurna y presencia sofisticada. Precios en Amazon.",
+  "primaryKeyword": "perfumes florales blancos jazmin nardo azahar",
+  "secondaryKeywords": [
+    "perfumes florales blancos jazmin nardo azahar precio",
+    "perfumes florales blancos jazmin nardo azahar duracion",
+    "perfumes florales blancos jazmin nardo azahar amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en perfumes florales blancos jazmin nardo azahar con modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Dior J'adore EDP",
+    "Giorgio Armani My Way",
+    "Yves Saint Laurent Libre",
+    "Mugler Alien EDP",
+    "Prada Paradoxe"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "Eau de Parfum",
+    "olfactoryFamily": "Floral Blanca (Jazmín, Nardo, Azahar)",
+    "longevityHours": "7 a 12 horas en piel",
+    "spraysRecommended": "2 a 4 pulverizaciones",
+    "bestSeason": "Primavera, Otoño y Todo el año"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "9 min de lectura",
+  "wordCount": 1692,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores perfumes florales blancos combinan jazmín, flor de azahar y nardo con bases cremosas de vainilla, ámbar o almizcle para lograr elegancia diurna y gran fijación. Dior J'adore EDP lidera en refinamiento clásico, Armani My Way brilla por su nardo luminoso, YSL Libre aporta un giro aromático moderno, Mugler Alien ofrece máxima duración y Prada Paradoxe destaca por su versatilidad actual.",
+  "comparisonTable": {
+    "caption": "Comparativa de perfumes florales blancos femeninos por nota protagonista y rendimiento",
+    "headers": [
+      "Marca / Modelo",
+      "Flor protagonista",
+      "Duración en piel",
+      "Sprays / frasco aprox.",
+      "Mejor ocasión"
+    ],
+    "rows": [
+      [
+        "Dior J'adore EDP",
+        "Jazmín sambac e ylang-ylang",
+        "7 a 9 horas",
+        "1.000 sprays (100 ml)",
+        "Oficina, bodas y uso diario elegante"
+      ],
+      [
+        "Giorgio Armani My Way",
+        "Nardo y flor de azahar",
+        "8 a 10 horas",
+        "900 sprays (90 ml)",
+        "Primavera, día y salidas luminosas"
+      ],
+      [
+        "Yves Saint Laurent Libre",
+        "Flor de azahar y lavanda",
+        "8 a 10 horas",
+        "900 sprays (90 ml)",
+        "Trabajo, eventos y todo el año"
+      ],
+      [
+        "Mugler Alien EDP",
+        "Jazmín sambac solar",
+        "10 a 13 horas",
+        "900 sprays (90 ml)",
+        "Noches, otoño y máxima estela"
+      ],
+      [
+        "Prada Paradoxe",
+        "Neroli, azahar y jazmín",
+        "8 a 10 horas",
+        "900 sprays (90 ml)",
+        "Diario moderno y citas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Dior J'adore EDP",
+      "badge": "Elegancia Clásica",
+      "bestFor": "Eventos diurnos, bodas y uso profesional buscando un ramo floral blanco luminoso y pulido",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 100 ml",
+      "longevity": "7 a 9 horas",
+      "priceRange": "110 € – 150 €",
+      "keySpecs": [
+        "Notas: pera, melón, magnolia, jazmín sambac, nardo y rosa",
+        "Frasco de 100 ml (~1.000 pulverizaciones)",
+        "Estela limpia y femenina sin exceso de vainilla",
+        "250 aplicaciones con 4 sprays diarios"
+      ],
+      "pros": [
+        "Equilibrio floral atemporal que no pasa de moda",
+        "Fácil de llevar en oficina o celebraciones de día",
+        "Atomizador fino y uniforme de Dior"
+      ],
+      "cons": [
+        "Menos dulce que los lanzamientos recientes",
+        "Puede pedir 4 sprays en piel muy seca"
+      ],
+      "analysis": "Dior J'adore Eau de Parfum representa el estándar del floral blanco sofisticado. En lugar de apoyarse en azúcar o caramelo, construye un ramo luminoso donde el jazmín sambac y la magnolia se funden con pera fresca y un fondo limpio de almizcle y cedro. En piel dura entre 7 y 9 horas con una presencia refinada y aérea. Su frasco de 100 ml rinde cerca de 1.000 sprays (250 puestas usando 4 pulverizaciones).",
+      "queryES": "Dior J'adore Eau de Parfum 100 ml",
+      "queryUS": "Dior J'adore Eau de Parfum 3.4 oz"
+    },
+    {
+      "name": "Giorgio Armani My Way",
+      "badge": "Mejor Nardo Luminoso",
+      "bestFor": "Primavera, días soleados y amantes de los florales blancos cremosos con toque afrutado",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 90 ml",
+      "longevity": "8 a 10 horas",
+      "priceRange": "85 € – 125 €",
+      "keySpecs": [
+        "Notas: flor de azahar egipcia, bergamota, nardo indio, jazmín y vainilla",
+        "Frasco recargable de 90 ml (~900 sprays)",
+        "Proyección alegre y limpia las primeras 3 horas",
+        "300 aplicaciones con 3 sprays"
+      ],
+      "pros": [
+        "Nardo moderno y nada anticuado gracias a la flor de azahar",
+        "Sistema de frasco recargable que ahorra dinero en reposiciones",
+        "Muy buena fijación para ser un perfume luminoso"
+      ],
+      "cons": [
+        "El dulzor de fresa silvestre percibido en el nardo no gusta a quien busca flores secas",
+        "Bastante popular en transporte y oficinas"
+      ],
+      "analysis": "Giorgio Armani My Way logra modernizar el nardo —una flor tradicionalmente densa— combinándolo con flor de azahar chispeante y vainilla suave de Madagascar. El resultado es un perfume radiante que dura de 8 a 10 horas en piel sin resultar pesado. Además, el frasco de 90 ml admite recargas oficiales de 100 o 150 ml disponibles en Amazon, reduciendo de forma notable el costo por spray a largo plazo.",
+      "queryES": "Armani My Way Eau de Parfum 90 ml",
+      "queryUS": "Armani My Way Eau de Parfum 3 oz"
+    },
+    {
+      "name": "Yves Saint Laurent Libre",
+      "badge": "Más Sofisticado",
+      "bestFor": "Entorno ejecutivo, reuniones y salidas donde buscas proyectar seguridad y carácter",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 90 ml",
+      "longevity": "8 a 10 horas",
+      "priceRange": "90 € – 130 €",
+      "keySpecs": [
+        "Notas: lavanda francesa, mandarina, flor de azahar, jazmín y vainilla",
+        "900 pulverizaciones en el frasco de 90 ml",
+        "Contraste limpio entre lavanda aromática y azahar cálido",
+        "Excelente rendimiento en las cuatro estaciones"
+      ],
+      "pros": [
+        "Personalidad propia que se sale del floral dulce genérico",
+        "Estela impecable con solo 3 sprays",
+        "Funciona tanto de día con blazer como de noche"
+      ],
+      "cons": [
+        "La nota inicial de lavanda puede sorprender si esperas flores dulces",
+        "En calor extremo conviene bajar a 2 pulsaciones"
+      ],
+      "analysis": "Yves Saint Laurent Libre reinventa la flor de azahar enfrentándola a una lavanda aromática limpia y un fondo cálido de vainilla y ámbar gris. Esa tensión le otorga un porte elegante y versátil que aguanta entre 8 y 10 horas en piel. El envase de 90 ml ofrece unas 900 pulverizaciones; con 3 sprays diarios cubre aproximadamente 300 jornadas de uso.",
+      "queryES": "YSL Libre Eau de Parfum 90 ml",
+      "queryUS": "YSL Libre Eau de Parfum 3 oz"
+    },
+    {
+      "name": "Mugler Alien EDP",
+      "badge": "Máxima Duración",
+      "bestFor": "Noches, otoño e invierno buscando una estela de jazmín hipnótica e inolvidable",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "60 ml / 90 ml",
+      "longevity": "10 a 13 horas",
+      "priceRange": "80 € – 120 €",
+      "keySpecs": [
+        "Notas: jazmín sambac, madera de cachemira y ámbar blanco",
+        "Solo requiere 2 sprays por aplicación",
+        "Frasco recargable de 90 ml (~900 sprays)",
+        "Hasta 450 puestas por frasco"
+      ],
+      "pros": [
+        "Longevidad extraordinaria superior a 10 horas en piel",
+        "Fórmula minimalista de tres acordes pero con enorme presencia",
+        "Costo por aplicación bajísimo al necesitar solo 2 sprays"
+      ],
+      "cons": [
+        "Demasiado potente para oficinas pequeñas o verano caluroso",
+        "Aroma polarizante: intenso desde el primer segundo"
+      ],
+      "analysis": "Mugler Alien Eau de Parfum es el rey indiscutible de la potencia dentro de los florales blancos. Con apenas tres pilares —jazmín sambac solar, madera de cachemira y ámbar blanco— consigue proyectar durante horas y fijarse entre 10 y 13 horas en piel. Como basta con 2 pulverizaciones por salida, el frasco recargable de 90 ml supera las 450 aplicaciones reales.",
+      "queryES": "Mugler Alien Eau de Parfum 90 ml",
+      "queryUS": "Mugler Alien Eau de Parfum 3 oz"
+    },
+    {
+      "name": "Prada Paradoxe",
+      "badge": "Favorito Actual",
+      "bestFor": "Uso diario versátil, citas y regalos seguros con equilibrio entre frescor cítrico y ámbar",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 90 ml",
+      "longevity": "8 a 10 horas",
+      "priceRange": "95 € – 135 €",
+      "keySpecs": [
+        "Notas: pera, mandarina, neroli, flor de azahar, jazmín, ámbar y almizcle blanco",
+        "Frasco triangular recargable de 90 ml (~900 sprays)",
+        "Secado limpio ambarado muy bien balanceado",
+        "300 puestas con 3 sprays diarios"
+      ],
+      "pros": [
+        "Combina la frescura del neroli con la calidez del ámbar moderno",
+        "Muy fácil de llevar en cualquier época del año",
+        "Fijación sólida de jornada completa"
+      ],
+      "cons": [
+        "El frasco triangular requiere apoyarse tumbado o con cuidado",
+        "Precio ligeramente superior al promedio de diseñador"
+      ],
+      "analysis": "Prada Paradoxe captura la tendencia actual del floral blanco luminoso: abre con pera y neroli chispeante, despliega un corazón rico de flor de azahar y jazmín sambac y descansa sobre almizcle blanco y ámbar cálido. Rinde entre 8 y 10 horas en piel con 3 sprays y su envase recargable de 90 ml garantiza unas 300 aplicaciones.",
+      "queryES": "Prada Paradoxe Eau de Parfum 90 ml",
+      "queryUS": "Prada Paradoxe Eau de Parfum 3 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-jazmin-nardo-azahar",
+      "heading": "Jazmín, nardo o flor de azahar: qué aporta cada flor blanca",
+      "level": 2,
+      "paragraphs": [
+        "Aunque suelen agruparse bajo la etiqueta de «florales blancos», el jazmín, el nardo y la flor de azahar tienen matices muy distintos en la piel. Reconocer cuál domina en cada perfume te ayudará a acertar a la primera.",
+        "El jazmín sambac aporta luminosidad sensual y un punto casi afrutado; la flor de azahar (y su versión destilada al vapor, el neroli) entrega limpieza jabonosa y frescor mediterráneo; mientras que el nardo es cremoso, opulento y responsable de la mayor densidad y proyección."
+      ],
+      "bullets": [
+        "Jazmín sambac: protagonista en Dior J'adore y Mugler Alien; sensual y versátil.",
+        "Flor de azahar y neroli: clave en YSL Libre y Prada Paradoxe; aporta frescor limpio.",
+        "Nardo (tuberosa): corazón de Armani My Way; cremoso, dulce y envolvente."
+      ]
+    },
+    {
+      "id": "por-que-fijan-tan-bien",
+      "heading": "Por qué los florales blancos duran más que los florales rosas",
+      "level": 2,
+      "paragraphs": [
+        "Quienes buscan un perfume floral con buena duración suelen notar que las composiciones centradas en rosa ligera o peonía se desvanecen a las cuatro o cinco horas. En cambio, las flores blancas contienen moléculas naturales como el indol y el antranilato de metilo, que poseen mayor peso molecular y se evaporan mucho más despacio.",
+        "Cuando además se combinan con bases modernas de almizcle blanco, vainilla o cachemira, superan con facilidad las ocho horas en piel sin necesidad de reaplicar a mediodía."
+      ],
+      "callout": {
+        "label": "Dosificación según la intensidad",
+        "text": "En florales blancos luminosos (J'adore, My Way) puedes aplicar 3 o 4 sprays. En florales blancos densos con ámbar pesado (Alien EDP), mantente en 2 sprays para evitar fatiga olfativa."
+      }
+    },
+    {
+      "id": "tabla-rendimiento-florales-blancos",
+      "heading": "Rendimiento real y costo por aplicación en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "Analizamos cuántas puestas ofrece cada frasco grande tomando la dosis recomendada para un uso equilibrado."
+      ],
+      "table": {
+        "caption": "Duración del frasco y costo estimado por aplicación en florales blancos",
+        "headers": [
+          "Perfume",
+          "Frasco / Sprays",
+          "Dosis recomendada",
+          "Puestas totales",
+          "Costo aprox. / puesta"
+        ],
+        "rows": [
+          [
+            "Dior J'adore EDP",
+            "100 ml (~1.000 sprays)",
+            "4 sprays",
+            "250 puestas",
+            "0,44 € – 0,60 €"
+          ],
+          [
+            "Armani My Way EDP",
+            "90 ml (~900 sprays)",
+            "3 sprays",
+            "300 puestas",
+            "0,28 € – 0,41 €"
+          ],
+          [
+            "YSL Libre EDP",
+            "90 ml (~900 sprays)",
+            "3 sprays",
+            "300 puestas",
+            "0,30 € – 0,43 €"
+          ],
+          [
+            "Mugler Alien EDP",
+            "90 ml (~900 sprays)",
+            "2 sprays",
+            "450 puestas",
+            "0,18 € – 0,27 €"
+          ],
+          [
+            "Prada Paradoxe EDP",
+            "90 ml (~900 sprays)",
+            "3 sprays",
+            "300 puestas",
+            "0,32 € – 0,45 €"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu floral blanco perfecto sin equivocarte",
+    "paragraphs": [
+      "Si buscas elegancia clásica para el trabajo o celebraciones de día sin dulzor excesivo, Dior J'adore EDP sigue siendo una apuesta impecable. Si prefieres un aroma floral moderno con un toque más jugoso y dulce, Armani My Way o Prada Paradoxe encajan a la perfección.",
+      "Para mujeres con estilo propio que quieren destacar en reuniones o salidas todo el año, YSL Libre ofrece ese contraste único entre lavanda limpia y flor de azahar. Y si tu prioridad absoluta es la potencia nocturna y la duración récord, Mugler Alien EDP no tiene rival.",
+      "Fíjate también en que My Way, Alien y Paradoxe disponen de frascos recargables: guardar el envase original y comprar la recarga en Amazon reduce el precio por mililitro en las siguientes compras."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el perfume floral blanco que más dura de esta selección?",
+      "answer": "Mugler Alien EDP lidera con 10 a 13 horas reales en piel con apenas 2 pulverizaciones, seguido de cerca por YSL Libre y Armani My Way (8 a 10 horas)."
+    },
+    {
+      "question": "¿Los perfumes de nardo y jazmín dan dolor de cabeza?",
+      "answer": "Solo si se sobreaplican en espacios cerrados y calurosos. Respetando 2 o 3 sprays en cuello y pecho, fragancias como J'adore o Prada Paradoxe resultan muy cómodas."
+    },
+    {
+      "question": "¿Qué diferencia hay entre flor de azahar y neroli?",
+      "answer": "Ambas proceden de la flor del naranjo amargo, pero el neroli se obtiene por destilación al vapor (más fresco y verde) y el absoluto de azahar por extracción con solventes (más dulce y meloso)."
+    },
+    {
+      "question": "¿Cuál conviene más para regalar sin conocer los gustos exactos?",
+      "answer": "Prada Paradoxe y Dior J'adore EDP son los más fáciles de gustar por su equilibrio entre frescor luminoso, flores blancas limpias y fondo suave."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-perfumes-mujer-elegantes-duraderos",
+    "carolina-herrera-good-girl-perfume-analisis-duracion",
+    "yves-saint-laurent-libre-eau-de-parfum-analisis",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

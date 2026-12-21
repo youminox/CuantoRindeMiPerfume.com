@@ -1,0 +1,200 @@
+{
+  "id": 214,
+  "slug": "que-es-layering-perfumes-combinar-fragancias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fijacion-piel-estaciones-y-ocasiones",
+  "title": "Qué Es el Layering de Perfumes: Reglas para Combinar 2 Fragancias",
+  "metaDescription": "Cómo superponer bases de vainilla, almizcle o piña bajo otros perfumes para crear un aroma único y aumentar la duración. Guía práctica en español.",
+  "primaryKeyword": "que es layering de perfumes como combinar",
+  "secondaryKeywords": [
+    "que es layering de perfumes como combinar precio",
+    "que es layering de perfumes como combinar duracion",
+    "que es layering de perfumes como combinar amazon"
+  ],
+  "searchIntentSummary": "Intención informativa práctica resolviendo que es layering de perfumes como combinar con datos técnicos y cálculo de rendimiento.",
+  "amazonBrandsModels": [
+    "Lattafa Qaed Al Fursan",
+    "Sol de Janeiro Cheirosa 62"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "Combinación de 2 capas (Base + Tope)",
+    "olfactoryFamily": "Técnica de Superposición Olfativa",
+    "longevityHours": "Aumenta la fijación entre 25 % y 50 %",
+    "spraysRecommended": "2 sprays base + 2 sprays tope",
+    "bestSeason": "Todo el año (ajustando densidad)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "readTime": "6 min de lectura",
+  "wordCount": 1162,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El layering de perfumes consiste en aplicar dos o más fragancias en capas sucesivas —siempre de la más densa y duradera a la más ligera y volátil— para personalizar el aroma y prolongar la fijación en piel entre un 25 % y un 50 %. Para evitar mezclas caóticas, basta con elegir una base lineal de vainilla, almizcle o maderas y coronarla con un perfume cítrico, floral o especiado.",
+  "products": [
+    {
+      "name": "Lattafa Qaed Al Fursan Eau de Parfum 90 ml",
+      "badge": "Base Frutal Amaderada",
+      "bestFor": "Aportar piña ahumada y maderas cálidas bajo perfumes amaderados, cuero o cítricos secos",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "90 ml (~900 sprays)",
+      "longevity": "7 a 8 horas",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "Acorde protagonista de piña jugosa, azafrán, bálsamo de abeto y ámbar",
+        "Estructura lineal muy predecible ideal como capa inferior o superior",
+        "Costo muy bajo por spray (~0,025 € por pulsación)"
+      ],
+      "pros": [
+        "Combina de forma espectacular con Club de Nuit Intense, Montblanc Explorer o Sauvage",
+        "No domina por completo si se dosifica a 2 pulverizaciones"
+      ],
+      "cons": [
+        "Si se aplican más de 3 sprays como base puede opacar fragancias ligeras"
+      ],
+      "analysis": "Lattafa Qaed Al Fursan es uno de los comodines favoritos de la comunidad perfumista para hacer layering masculino y unisex. Su nota de piña caramelizada sobre maderas y ámbar suaviza los perfumes secos o ahumados, añadiendo dulzor frutal y alargando la estela durante horas por menos de veinte euros.",
+      "queryES": "Lattafa Qaed Al Fursan 90 ml",
+      "queryUS": "Lattafa Qaed Al Fursan 3 oz"
+    },
+    {
+      "name": "Sol de Janeiro Cheirosa 62 Perfume Mist 90 ml",
+      "badge": "Base Gourmand Ligera",
+      "bestFor": "Suavizar perfumes florales, ambarados o de café con un toque cremoso de pistacho y vainilla",
+      "concentration": "Body Mist (Bruma Perfumada)",
+      "bottleSize": "90 ml (~900 sprays)",
+      "longevity": "4 a 5 horas",
+      "priceRange": "22 € – 26 €",
+      "keySpecs": [
+        "Notas de pistacho, almendra, jazmín, caramelo salado y sándalo",
+        "Formato bruma fácil de dosificar sobre piel y cabello sin saturar",
+        "Funciona muy bien como puente dulce bajo florales blancos o vainillas especiadas"
+      ],
+      "pros": [
+        "Añade calidez gourmand inmediata sin resultar denso ni alcohólico",
+        "Apto para llevar en el bolso y refrescar la capa superior"
+      ],
+      "cons": [
+        "Por sí solo requiere reaplicación si no se sella con un Eau de Parfum encima"
+      ],
+      "analysis": "Sol de Janeiro Cheirosa 62 demuestra que no hace falta gastar cien euros en un perfume nicho para hacer layering efectivo. Al combinarlo con fragancias de flor de naranjo, coco o café, su base de caramelo salado y sándalo redondea las aristas verdes y crea un aura cremosa muy adictiva.",
+      "queryES": "Sol de Janeiro Cheirosa 62 90 ml",
+      "queryUS": "Sol de Janeiro Cheirosa 62 3 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "reglas-oro-layering-perfumes",
+      "heading": "Las 3 reglas de oro para combinar dos perfumes sin saturar",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al empezar con el layering es aplicar dos perfumes complejos al mismo tiempo y esperar un resultado armonioso. Cuando cada frasco contiene treinta notas distintas, superponerlos sin criterio suele producir un ruido olfativo confuso.",
+        "Para acertar desde el primer intento, aplica siempre el principio de densidad: primero pulveriza la fragancia más pesada (ámbar, vainilla, oud, cuero o almizcle) y espera 30 segundos a que se evapore el alcohol antes de aplicar encima la más ligera (cítricos, frutas frescas o flores blancas). Así las moléculas pesadas actúan como ancla física que ralentiza la evaporación de las notas de salida."
+      ],
+      "bullets": [
+        "Regla 1 (Orden): primero el perfume denso o amaderado, después el fresco o floral.",
+        "Regla 2 (Dosis): reduce los sprays de cada frasco a la mitad (2 + 2 en lugar de 4 + 4).",
+        "Regla 3 (Puente olfativo): busca al menos una nota en común o familias complementarias (cítrico + madera, rosa + vainilla)."
+      ]
+    },
+    {
+      "id": "impacto-en-rendimiento-y-sprays",
+      "heading": "Cómo afecta el layering al rendimiento de tus frascos",
+      "level": 2,
+      "paragraphs": [
+        "Desde el punto de vista del gasto de líquido, el layering inteligente no duplica el consumo si ajustas el gatillo. Si normalmente aplicas 4 pulverizaciones de un perfume fresco que dura 3 horas y reaplicas otras 4 por la tarde, gastas 8 sprays diarios.",
+        "Al sustituir esa rutina por 2 sprays de una base económica fijadora (como almizcle o vainilla) y 2 sprays de tu perfume fresco encima, consumes exactamente los mismos 4 sprays totales por puesta, pero consigues entre 6 y 7 horas de presencia continua en piel."
+      ],
+      "callout": {
+        "label": "Evita frotar las muñecas",
+        "text": "Al superponer dos fragancias, deja que cada capa se asiente al aire libre. Frotar la piel rompe la película oleosa de la base y acelera la pérdida de las notas cítricas superiores."
+      }
+    },
+    {
+      "id": "tabla-combinaciones-seguras-layering",
+      "heading": "Tabla de combinaciones seguras según el efecto que buscas",
+      "level": 2,
+      "paragraphs": [
+        "Esta matriz resume los emparejamientos que funcionan de manera fiable tanto en perfumería masculina como femenina y unisex, junto con la dosis recomendada para no invadir el espacio ajeno."
+      ],
+      "table": {
+        "caption": "Guía práctica de combinaciones probadas para layering en 2 capas",
+        "headers": [
+          "Capa 1 (Base fijadora)",
+          "Capa 2 (Tope protagonista)",
+          "Resultado olfativo",
+          "Dosis total recomendada"
+        ],
+        "rows": [
+          [
+            "Vainilla o haba tonka (2 sprays)",
+            "Cítrico amargo o bergamota (2 sprays)",
+            "Crema cítrica cálida tipo limón dulce",
+            "4 sprays totales"
+          ],
+          [
+            "Piña / ámbar (Qaed Al Fursan)",
+            "Abedul ahumado o chipre masculino",
+            "Fresco ahumado con salida frutal jugosa",
+            "4 sprays totales"
+          ],
+          [
+            "Almizcle blanco limpio",
+            "Rosa o peonía fresca",
+            "Floral jabonoso de larga duración",
+            "4 a 5 sprays totales"
+          ],
+          [
+            "Sándalo o cedro seco",
+            "Café o especias cálidas",
+            "Amaderado acogedor ideal para otoño",
+            "3 a 4 sprays totales"
+          ],
+          [
+            "Crema corporal sin perfume + aceite de coco",
+            "Cualquier EDT veraniego ligero",
+            "Mantiene el aroma original +40 % más tiempo",
+            "4 sprays de EDT"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tecnica-distancia-y-zonas-separadas",
+      "heading": "Alternativa limpia: layering por zonas separadas",
+      "level": 2,
+      "paragraphs": [
+        "Si te da respeto pulverizar un perfume directamente encima de otro por temor a que las notas choquen en piel, utiliza la técnica de zonas adyacentes. Consiste en aplicar la fragancia base en la parte baja del cuello, el pecho o la nuca, y la fragancia más fresca en las muñecas o los hombros.",
+        "De este modo ambos perfumes no se mezclan químicamente sobre el mismo centímetro cuadrado de dermis, sino que se fusionan en el aire alrededor de ti a medida que el calor corporal los proyecta. Es el método más seguro para combinar dos Eau de Parfum complejos sin alterar su evolución natural."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El layering realmente hace que un perfume fresco dure más horas?",
+      "answer": "Sí. Al colocar una base rica en fijadores pesados (vainilla, almizcle, sándalo o ámbar) debajo de un cítrico volátil, las moléculas ligeras se adhieren parcialmente a la capa oleosa inferior y tardan entre un 25 % y un 50 % más en evaporarse."
+    },
+    {
+      "question": "¿Puedo mezclar un body mist con un Eau de Parfum?",
+      "answer": "Es una de las mejores formas de empezar. Aplica el body mist de vainilla, coco o caramelo justo tras la ducha sobre la piel ligeramente húmeda y pulveriza encima tu Eau de Parfum floral o especiado."
+    },
+    {
+      "question": "¿Qué familias olfativas nunca conviene combinar juntas?",
+      "answer": "Evita superponer dos perfumes muy complejos con notas opuestas y dominantes, como un marino salado muy acuático con un gourmand denso de chocolate o pachulí terroso, ya que suelen generar un contraste disonante."
+    },
+    {
+      "question": "¿Es mejor hacer layering sobre la piel o sobre la ropa?",
+      "answer": "Sobre la piel limpia e hidratada funciona mejor porque el calor corporal ayuda a fundir las dos capas, aunque aplicar la capa base en el pecho y la capa superior en el cuello de la camisa también da un resultado muy limpio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-perfumes-frescos-verano-alta-fijacion",
+    "mejores-perfumes-invierno-dulces-hombre",
+    "mejores-perfumes-dulces-gourmand-mujer",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

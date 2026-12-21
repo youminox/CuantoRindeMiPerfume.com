@@ -1,0 +1,300 @@
+{
+  "id": 27,
+  "slug": "perfumes-recargables-refill-oficiales-ahorro",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "rendimiento-pulverizaciones-y-calculadora",
+  "title": "Perfumes Recargables (Refill) que Ahorran Hasta un 35%",
+  "metaDescription": "Guía de perfumes con sistema de recarga oficial (Dior, YSL, Prada, Armani) y cálculo real del ahorro por aplicación. Precios en Amazon.",
+  "primaryKeyword": "perfumes recargables refill oficiales",
+  "secondaryKeywords": [
+    "perfumes recargables refill oficiales precio",
+    "perfumes recargables refill oficiales duracion",
+    "perfumes recargables refill oficiales amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en perfumes recargables refill oficiales con modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Dior Sauvage Refill 300 ml",
+    "Prada Paradoxe Refill 100 ml",
+    "Yves Saint Laurent MYSLF Refill",
+    "Giorgio Armani My Way Refill"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "EDP / EDT",
+    "olfactoryFamily": "Fougère, Floral Blanca y Amaderada",
+    "longevityHours": "7 a 10 horas según modelo",
+    "spraysRecommended": "3 a 4 pulverizaciones",
+    "bestSeason": "Todo el año"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "8 min de lectura",
+  "wordCount": 1680,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los perfumes recargables (refill) oficiales permiten rellenar tu frasco original en casa mediante válvulas antiderrame, ahorrando entre un 25 % y un 35 % por mililitro respecto a comprar frascos nuevos. Botellas como Dior Sauvage Refill 300 ml, Prada Paradoxe Refill 100 ml, YSL MYSLF Refill y Armani My Way Refill reducen drásticamente el costo por spray.",
+  "comparisonTable": {
+    "caption": "Comparativa de volumen, sprays totales y ahorro estimado de los refill oficiales en Amazon",
+    "headers": [
+      "Refill Oficial",
+      "Formato recarga",
+      "Sprays totales aprox.",
+      "Ahorro frente a frasco nuevo",
+      "Compatibilidad"
+    ],
+    "rows": [
+      [
+        "Dior Sauvage Refill",
+        "300 ml",
+        "~3.000 sprays",
+        "~30 % – 35 %",
+        "Frascos Sauvage EDT/EDP/Parfum recargables"
+      ],
+      [
+        "Prada Paradoxe Refill",
+        "100 ml",
+        "~1.000 sprays",
+        "~28 % – 32 %",
+        "Cualquier formato Prada Paradoxe EDP"
+      ],
+      [
+        "YSL MYSLF Refill",
+        "150 ml",
+        "~1.500 sprays",
+        "~25 % – 30 %",
+        "Frascos YSL MYSLF EDP recargables"
+      ],
+      [
+        "Armani My Way Refill",
+        "150 ml",
+        "~1.500 sprays",
+        "~28 % – 33 %",
+        "Frascos Giorgio Armani My Way EDP"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Dior Sauvage Refill 300 ml",
+      "badge": "Mayor Ahorro Total",
+      "bestFor": "Usuarios fieles de Dior Sauvage que quieren tres frascos de 100 ml al mejor precio por spray",
+      "concentration": "EDT / EDP / Parfum (según versión)",
+      "bottleSize": "300 ml",
+      "longevity": "8 a 10 horas",
+      "priceRange": "195 € – 245 €",
+      "keySpecs": [
+        "Equivale a 3 frascos completos de 100 ml (~3.000 sprays)",
+        "Sistema de parada automática al llenar el frasco sin derramar una gota",
+        "Envase de aluminio reciclable ligero y opaco a la luz",
+        "Reduce el costo por puesta hasta un 35 % frente a comprar 100 ml sueltos"
+      ],
+      "pros": [
+        "El mejor costo por mililitro dentro de la perfumería de diseñador Dior",
+        "Protege el perfume de la luz gracias a su botella de aluminio",
+        "Válvula limpia sin necesidad de embudos ni jeringuillas"
+      ],
+      "cons": [
+        "Desembolso inicial cercano a los 200 €",
+        "Solo funciona en frascos Sauvage marcados como 'Refillable' en la base"
+      ],
+      "analysis": "Dior Sauvage Refill de 300 ml es la referencia absoluta si usas Sauvage como fragancia principal durante todo el año. Al comprar tres frascos de 100 ml por separado pagarías fácilmente más de 320 €; con la recarga de 300 ml obtienes exactamente las mismas 3.000 pulverizaciones por alrededor de 210 €, bajando el costo de cada aplicación de 4 sprays por debajo de los 0,30 €. Su boquilla encaja a rosca en el frasco recargable y corta el flujo automáticamente cuando alcanza el nivel máximo, evitando oxidación y desperdicio.",
+      "queryES": "Dior Sauvage Refill 300 ml",
+      "queryUS": "Dior Sauvage Refill 10 oz"
+    },
+    {
+      "name": "Prada Paradoxe Refill 100 ml",
+      "badge": "Mejor Floral Femenino",
+      "bestFor": "Compradoras habituales de Prada Paradoxe que quieren reponer sus frascos de 50 o 90 ml",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml",
+      "longevity": "8 a 10 horas",
+      "priceRange": "85 € – 110 €",
+      "keySpecs": [
+        "100 ml de recarga (~1.000 sprays reales)",
+        "Notas: pera, neroli, jazmín sambac, ámbar y almizcle blanco",
+        "Toda la línea Paradoxe es recargable desde su lanzamiento",
+        "Ahorro cercano al 30 % frente al frasco triangular de 90 ml"
+      ],
+      "pros": [
+        "Todos los frascos Prada Paradoxe (30, 50 y 90 ml) admiten recarga",
+        "Llenado rápido en menos de 30 segundos sin goteo",
+        "Excelente fijación diaria de 8 a 10 horas"
+      ],
+      "cons": [
+        "No incluye atomizador propio (requiere tener el frasco original)",
+        "Disponible en 100 ml, algo menos masivo que los formatos de 150 ml"
+      ],
+      "analysis": "Prada diseñó toda la gama Paradoxe pensando en la recarga desde el primer día, por lo que incluso si empezaste con un frasco pequeño de 30 ml o 50 ml puedes rellenarlo con el Refill de 100 ml. La fragancia combina neroli luminoso, pera jugosa y un fondo cálido de ámbar bio-convertido y vainilla que rinde entre 8 y 10 horas con 3 sprays. Con una recarga de 100 ml obtienes unas 330 puestas completas ahorrando alrededor de 35 € frente a adquirir frascos nuevos.",
+      "queryES": "Prada Paradoxe Refill 100 ml",
+      "queryUS": "Prada Paradoxe Refill 3.4 oz"
+    },
+    {
+      "name": "Yves Saint Laurent MYSLF Refill",
+      "badge": "Mejor Diario Masculino",
+      "bestFor": "Uso diario en oficina y todo el año con aroma limpio de flor de azahar y maderas",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "150 ml",
+      "longevity": "7 a 9 horas",
+      "priceRange": "110 € – 145 €",
+      "keySpecs": [
+        "Envase recarga de 150 ml (~1.500 pulverizaciones)",
+        "Notas: bergamota de Calabria, flor de azahar y pachulí amaderado",
+        "Equivale a un frasco y medio de 100 ml (~375 puestas de 4 sprays)",
+        "Boquilla antidesbordamiento compatible con toda la línea MYSLF"
+      ],
+      "pros": [
+        "Ahorra cerca de un 28 % por mililitro respecto al frasco de 100 ml",
+        "Fragancia muy versátil para cualquier estación y entorno laboral",
+        "Recarga limpia y sencilla en casa"
+      ],
+      "cons": [
+        "Proyección moderada en climas muy fríos",
+        "Requiere conservar el frasco negro original de YSL"
+      ],
+      "analysis": "Yves Saint Laurent MYSLF EDP se ha consolidado como uno de los perfumes masculinos diarios más fáciles de llevar gracias a su mezcla limpia de bergamota, flor de azahar de Túnez y fondo amaderado suave. Al ser un aroma pensado para usar casi todos los días del año, el gasto se nota rápido; ahí es donde brilla el Refill de 150 ml. Proporciona unas 1.500 pulverizaciones reales, reduciendo el costo por puesta de 4 sprays por debajo de los 0,35 € mientras aprovechas el frasco lacado original.",
+      "queryES": "Yves Saint Laurent MYSLF Refill 150 ml",
+      "queryUS": "YSL MYSLF Eau de Parfum Refill 5 oz"
+    },
+    {
+      "name": "Giorgio Armani My Way Refill",
+      "badge": "Más Práctico",
+      "bestFor": "Amantes de las flores blancas (nardos y jazmín) que usan My Way de forma continua",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "150 ml",
+      "longevity": "8 a 9 horas",
+      "priceRange": "105 € – 135 €",
+      "keySpecs": [
+        "Botella de recarga de 150 ml (~1.500 sprays)",
+        "Notas: bergamota, flor de azahar, nardos de la India, jazmín y vainilla",
+        "Rellena un frasco de 50 ml hasta tres veces completas",
+        "Ahorro medio superior al 30 % por mililitro"
+      ],
+      "pros": [
+        "Pionero en sistema refill con válvula automática sin fugas",
+        "Rinde más de 400 aplicaciones con 3 o 4 sprays",
+        "Suele tener buenas ofertas en Amazon frente a perfumerías físicas"
+      ],
+      "cons": [
+        "Aroma floral dulce muy intenso si se sobreaplica en verano",
+        "El frasco original debe ser de la gama recargable"
+      ],
+      "analysis": "Giorgio Armani My Way fue uno de los primeros grandes éxitos femeninos en apostar de lleno por el formato refill de 150 ml. Con una sola recarga puedes rellenar tres veces el frasco de 50 ml o una vez y media el de 90 ml, obteniendo cerca de 1.500 pulverizaciones de su acorde luminoso de nardos, flor de azahar y vainilla de Madagascar. En piel dura entre 8 y 9 horas, y al comprar la recarga en Amazon el costo por aplicación cae drásticamente frente a reponer botellas nuevas.",
+      "queryES": "Giorgio Armani My Way Refill 150 ml",
+      "queryUS": "Giorgio Armani My Way Refill 5 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-sistema-refill",
+      "heading": "Cómo funciona el rellenado oficial y por qué no estropea el perfume",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente teme que abrir un perfume para rellenarlo oxide el líquido o derrame producto por la mesa. Los sistemas refill modernos de Dior, Prada, YSL y Armani evitan ese problema mediante una válvula de cierre hermético.",
+        "Al desenroscar el atomizador del frasco vacío y enroscar la botella de recarga boca abajo, el aire y el líquido se intercambian en circuito cerrado. Cuando el frasco alcanza su capacidad máxima, la válvula detiene el flujo al instante."
+      ],
+      "bullets": [
+        "Paso 1: desenrosca suavemente el cabezal atomizador de tu frasco recargable.",
+        "Paso 2: coloca la boquilla del refill verticalmente y gira hasta hacer tope.",
+        "Paso 3: espera unos 20 segundos a que pare automáticamente y vuelve a enroscar el spray."
+      ]
+    },
+    {
+      "id": "calculo-ahorro-real-refill",
+      "heading": "Cálculo real: cuánto dinero ahorras por cada 100 ml con un refill",
+      "level": 2,
+      "paragraphs": [
+        "El ahorro real de los perfumes recargables se aprecia al dividir el precio entre los mililitros totales y traducirlo a puestas diarias."
+      ],
+      "table": {
+        "caption": "Comparación de costo por 100 ml entre frasco estándar y recarga oficial",
+        "headers": [
+          "Modelo",
+          "Precio frasco 100 ml nuevo",
+          "Precio Refill por 100 ml equiv.",
+          "Ahorro porcentual aprox.",
+          "Ahorro en euros"
+        ],
+        "rows": [
+          [
+            "Dior Sauvage",
+            "~110 € (100 ml)",
+            "~72 € (1/3 de 300 ml)",
+            "34 %",
+            "~38 € cada 100 ml"
+          ],
+          [
+            "Prada Paradoxe",
+            "~125 € (90 ml)",
+            "~92 € (100 ml)",
+            "31 %",
+            "~33 € cada 100 ml"
+          ],
+          [
+            "YSL MYSLF",
+            "~105 € (100 ml)",
+            "~78 € (2/3 de 150 ml)",
+            "26 %",
+            "~27 € cada 100 ml"
+          ],
+          [
+            "Armani My Way",
+            "~115 € (90 ml)",
+            "~76 € (2/3 de 150 ml)",
+            "33 %",
+            "~39 € cada 100 ml"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-comunes-comprar-refill",
+      "heading": "Qué comprobar antes de comprar un refill en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente es comprar una botella de recarga pensando que trae atomizador propio o que sirve para cualquier frasco antiguo. Los refills vienen sin cabezal pulverizador y exigen un frasco original desenroscable.",
+        "Antes de pedir, gira con suavidad el cuello metálico de tu botella actual o busca la palabra 'Refillable' grabada en la caja o en la base del cristal."
+      ],
+      "callout": {
+        "label": "Ojo con la concentración exacta",
+        "text": "En gamas como Dior Sauvage existen recargas separadas para EDT, EDP y Parfum. Asegúrate de que la concentración del refill coincida con la de tu frasco para no mezclar fórmulas distintas."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo merece la pena dar el salto al formato refill",
+    "paragraphs": [
+      "El formato recargable compensa siempre que ya hayas terminado al menos un frasco de tu perfume favorito y sepas que seguirás usándolo durante el próximo año. No tiene sentido comprar 150 ml o 300 ml de recarga para una fragancia que apenas conoces o que solo usas dos veces al mes.",
+      "Si tu perfume de cabecera es Dior Sauvage, el salto al refill de 300 ml supone el mayor descuento de toda la perfumería comercial actual, amortizando la compra desde la segunda recarga. En perfiles femeninos o diarios como Prada Paradoxe, Armani My Way o YSL MYSLF, los envases de 100 y 150 ml permiten ahorrar entre 25 € y 40 € por ciclo.",
+      "Además de proteger tu bolsillo, guardas el frasco principal siempre lleno en casa y puedes rellenar pequeños atomizadores de bolsillo para viajar sin volver a pagar sobrecostes por envases de cristal nuevos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los perfumes refill vienen con atomizador para usarlos directamente?",
+      "answer": "No. Las botellas de recarga incluyen una válvula especial de traspaso diseñada para acoplarse al cuello desenroscable de tu frasco original, pero no pulverizan por sí solas."
+    },
+    {
+      "question": "¿Se pierde intensidad o fijación al recargar un frasco usado?",
+      "answer": "No, siempre que el frasco original esté limpio y sea de la misma concentración. El sistema de válvula cerrada minimiza el contacto con el aire durante el llenado."
+    },
+    {
+      "question": "¿Puedo rellenar un frasco de 50 ml con un refill de 150 ml en varias veces?",
+      "answer": "Sí. La válvula del refill se cierra herméticamente al retirarla. Puedes llenar tu frasco de 50 ml tres veces a lo largo de uno o dos años guardando el refill en un lugar fresco y oscuro."
+    },
+    {
+      "question": "¿Todos los frascos antiguos de Dior Sauvage o Armani son recargables?",
+      "answer": "No todos los lotes antiguos lo eran. Comprueba si el atomizador de tu frasco se puede desenroscar o si la base indica 'Refillable' antes de comprar la recarga."
+    }
+  ],
+  "relatedSlugs": [
+    "perfumes-formato-200-ml-mejor-rendimiento-ahorro",
+    "mejores-sets-estuches-regalo-perfumes-amazon",
+    "perfumes-formato-viaje-10-ml-15-ml-originales-tsa",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

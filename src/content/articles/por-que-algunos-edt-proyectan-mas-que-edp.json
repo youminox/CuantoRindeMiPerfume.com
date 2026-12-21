@@ -1,0 +1,204 @@
+{
+  "id": 46,
+  "slug": "por-que-algunos-edt-proyectan-mas-que-edp",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "concentraciones-familias-olfativas-y-lujo",
+  "title": "Por Qué Algunos Eau de Toilette Proyectan Más que un Eau de Parfum",
+  "metaDescription": "El papel del mayor porcentaje de alcohol en la difusión inicial frente a la mayor densidad oleosa y duración cercana de los Parfums. Guía práctica en español.",
+  "primaryKeyword": "por que un edt proyecta mas que un edp",
+  "secondaryKeywords": [
+    "por que un edt proyecta mas que un edp precio",
+    "por que un edt proyecta mas que un edp duracion",
+    "por que un edt proyecta mas que un edp amazon"
+  ],
+  "searchIntentSummary": "Intención informativa práctica resolviendo por que un edt proyecta mas que un edp con datos técnicos y cálculo de rendimiento.",
+  "amazonBrandsModels": [
+    "Versace Eros EDP",
+    "Dior Sauvage EDP"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "EDT (8–14 %) vs EDP (15–20 %)",
+    "olfactoryFamily": "Comparativa Técnica de Difusión",
+    "longevityHours": "Proyección alta vs Longevidad cercana",
+    "spraysRecommended": "3 a 4 sprays en EDT potentes",
+    "bestSeason": "Todo el año"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1147,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un Eau de Toilette (EDT) suele proyectar más que un Eau de Parfum (EDP) durante las primeras horas porque contiene mayor proporción de alcohol volátil y moléculas ligeras que impulsan el aroma hacia el aire. El EDP, con más aceites densos, se adhiere mejor a la piel y dura más horas, pero con una estela más cercana.",
+  "products": [
+    {
+      "name": "Dior Sauvage Eau de Parfum 100 ml",
+      "badge": "Equilibrio EDP",
+      "bestFor": "Comparar en piel cómo un EDP redondea la estela frente a la explosión agresiva de su versión EDT",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml (~1.000 sprays)",
+      "longevity": "8 a 10 horas",
+      "priceRange": "105 € – 135 €",
+      "keySpecs": [
+        "Mayor carga de vainilla de Papúa, anís estrellado y Ambroxan suavizado",
+        "Proyección controlada en las dos primeras horas frente al EDT más punzante",
+        "Secado más cremoso y duradero sobre piel y cuello de camisa"
+      ],
+      "pros": [
+        "Ofrece más horas totales en piel sin resultar tan estridente en espacios cerrados",
+        "Mantiene la firma reconocible de la línea con mayor profundidad"
+      ],
+      "cons": [
+        "Quienes buscan llenar una habitación al instante suelen percibir el EDT más ruidoso"
+      ],
+      "analysis": "Dior Sauvage es uno de los mejores ejemplos del mercado para entender esta diferencia. Mientras el EDT dispara pimienta y bergamota con un alcance enorme gracias a su base más alcohólica, Dior Sauvage EDP concentra resinas y vainilla que moderan el radio de acción inicial pero estiran la longevidad real más allá de las 9 horas.",
+      "queryES": "Dior Sauvage Eau de Parfum 100 ml",
+      "queryUS": "Dior Sauvage Eau de Parfum 3.4 oz"
+    },
+    {
+      "name": "Versace Eros Eau de Parfum 100 ml",
+      "badge": "Potencia Controlada",
+      "bestFor": "Ver cómo una concentración EDP domestica una bomba nocturna manteniendo más de 9 horas de duración",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml (~1.000 sprays)",
+      "longevity": "9 a 11 horas",
+      "priceRange": "75 € – 100 €",
+      "keySpecs": [
+        "Menta confitada, manzana verde y haba tonka con mayor densidad oleosa",
+        "Burbuja aromática más pulida que el EDT original de salida explosiva",
+        "Excelente rendimiento en climas frescos con solo 3 pulverizaciones"
+      ],
+      "pros": [
+        "Equilibra proyección festiva con elegancia suficiente para cenas y citas",
+        "No decae abruptamente tras la cuarta hora"
+      ],
+      "cons": [
+        "En ambientes muy calurosos puede resultar pesado si se superan los 3 sprays"
+      ],
+      "analysis": "Con Versace Eros ocurre exactamente lo mismo: muchos usuarios prueban el EDT y el EDP lado a lado y notan que el EDT proyecta más lejos los primeros 60 minutos, mientras que Versace Eros EDP se siente más rico, denso y constante desde la tercera hasta la décima hora.",
+      "queryES": "Versace Eros Eau de Parfum 100 ml",
+      "queryUS": "Versace Eros Eau de Parfum 3.4 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mito-concentracion-igual-proyeccion",
+      "heading": "El error de confundir concentración con potencia de estela",
+      "level": 2,
+      "paragraphs": [
+        "Existe la creencia extendida de que a mayor porcentaje de aceite aromático, más metros alcanzará el perfume. Sin embargo, en perfumería física ocurre justo lo contrario en cuanto a difusión aérea: proyectar significa evaporarse y viajar por el aire, mientras que durar significa permanecer anclado a la epidermis.",
+        "Un Eau de Toilette suele llevar entre un 80 % y un 88 % de alcohol etílico. Ese vehículo volátil actúa como un propulsor térmico en contacto con los 36,5 °C de la piel, levantando las moléculas aromáticas en una nube amplia desde el primer minuto."
+      ]
+    },
+    {
+      "id": "fisica-evaporacion-alcohol-vs-aceite",
+      "heading": "Física de la evaporación: por qué el aceite frena la difusión",
+      "level": 2,
+      "paragraphs": [
+        "En un Eau de Parfum (15 %–20 % de concentrado) y aún más en un Parfum o Extrait (20 %–35 %), la mayor viscosidad de los aceites esenciales, resinas y fijadores reduce la velocidad de evaporación. Al quedar una película más densa sobre la piel, las moléculas se liberan de forma gradual.",
+        "Por eso un Extrait de Parfum rara vez grita a dos metros de distancia, pero sigue oliendo nítido a ras de piel doce horas después. El EDT, en cambio, quema gran parte de su combustible en las primeras dos o tres horas generando un efecto halo mucho más llamativo."
+      ],
+      "bullets": [
+        "EDT: menor viscosidad, evaporación rápida, estela amplia inicial y secado más corto.",
+        "EDP: equilibrio entre alcohol impulsor y resinas fijadoras.",
+        "Parfum / Extrait: película oleosa densa, burbuja íntima y longevidad máxima."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-edt-edp-parfum",
+      "heading": "Tabla técnica: EDT vs EDP vs Parfum en proyección y horas",
+      "level": 2,
+      "paragraphs": [
+        "Esta comparativa resume el comportamiento habitual de las tres concentraciones principales cuando comparten una estructura olfativa similar."
+      ],
+      "table": {
+        "caption": "Comportamiento físico promedio según concentración de aceites aromáticos",
+        "headers": [
+          "Concentración",
+          "% Aceite aromático",
+          "Proyección (0–2 h)",
+          "Longevidad media",
+          "Perfil de uso ideal"
+        ],
+        "rows": [
+          [
+            "Eau de Toilette (EDT)",
+            "8 % – 14 %",
+            "Alta a muy alta",
+            "4 a 7 horas",
+            "Día, calor, aire libre y entrada llamativa"
+          ],
+          [
+            "Eau de Parfum (EDP)",
+            "15 % – 20 %",
+            "Media a alta",
+            "7 a 10 horas",
+            "Jornada completa, oficina y tarde-noche"
+          ],
+          [
+            "Parfum / Extrait",
+            "20 % – 35 %",
+            "Moderada a íntima",
+            "10 a 14+ horas",
+            "Eventos largos, invierno y distancia corta"
+          ],
+          [
+            "Elixir (modernos)",
+            "22 % – 30 %+",
+            "Alta (por sintéticos)",
+            "12 a 16 horas",
+            "Noche y clima frío con 1–2 sprays"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cambios-de-formula-entre-versiones",
+      "heading": "No es solo alcohol: las marcas cambian las notas entre EDT y EDP",
+      "level": 2,
+      "paragraphs": [
+        "Otro motivo clave por el que un EDT proyecta más que su hermano EDP es que rara vez son la misma fórmula diluida. Las casas de perfumería suelen rediseñar la pirámide para justificar el lanzamiento: al EDT le refuerzan cítricos, pimientas, aldehídos o menta de alto impacto, mientras que al EDP le añaden vainilla, maderas cremosas, haba tonka o iris.",
+        "Esas notas añadidas en el EDP pesan molecularmente mucho más y suavizan los bordes picantes del EDT. El resultado percibido por quien está enfrente es un aroma más elegante y profundo, pero con menos alcance explosivo."
+      ],
+      "callout": {
+        "label": "Excepciones con sintéticos de alto impacto",
+        "text": "Moléculas modernas como Ambroxan, Ambrocenide o Norlimbanol permiten crear EDPs y Elixirs que proyectan muchísimo pese a su alta densidad oleosa. Aun así, en clásicos de diseñador la regla general se cumple."
+      }
+    },
+    {
+      "id": "como-elegir-segun-tu-objetivo",
+      "heading": "Cuándo te conviene elegir EDT y cuándo apostar por EDP",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas que te noten al entrar en una sala, te gustan las salidas frescas y no te importa reaplicar a mitad de jornada, un buen EDT suele ofrecer mayor satisfacción y mejor precio por mililitro.",
+        "En cambio, si trabajas ocho o diez horas fuera de casa, prefieres una burbuja personal refinada que no invada al compañero de al lado y valoras la evolución pausada de las notas de fondo, el EDP será casi siempre la compra más rentable."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un Eau de Parfum siempre dura más horas que un Eau de Toilette?",
+      "answer": "En la mayoría de los casos sí, aunque existen EDT cargados de maderas sintéticas y especias que superan las 9 horas y EDPs cítricos muy ligeros que apenas llegan a 5 horas."
+    },
+    {
+      "question": "¿Por qué al probar un EDT y un EDP en papel secante el EDT huele más fuerte?",
+      "answer": "Porque el papel no tiene calor corporal. El mayor contenido de alcohol del EDT se evapora al instante y libera de golpe las notas altas, mientras que el EDP tarda más en abrirse."
+    },
+    {
+      "question": "¿Puedo usar menos sprays de un EDP que de un EDT?",
+      "answer": "Sí. Aunque proyecte menos lejos al principio, el EDP concentra más aceite por pulverización. Con 3 o 4 sprays de EDP sueles cubrir toda la jornada sin saturar."
+    }
+  ],
+  "relatedSlugs": [
+    "perfumes-elixir-extrait-mayor-concentracion-amazon",
+    "mejores-perfumes-unisex-calidad-precio",
+    "mejores-perfumes-lujo-alta-gama-amazon",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

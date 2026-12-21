@@ -1,0 +1,211 @@
+{
+  "id": 222,
+  "slug": "por-que-mismo-perfume-huele-distinto-cada-persona",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fijacion-piel-estaciones-y-ocasiones",
+  "title": "Por Qué un Mismo Perfume Huele Distinto en Dos Personas",
+  "metaDescription": "Microbioma cutáneo, alimentación, temperatura corporal y lípidos naturales explicados sin mitos comerciales. Guía práctica con datos reales y consejos.",
+  "primaryKeyword": "por que un perfume huele diferente en cada persona",
+  "secondaryKeywords": [
+    "por que un perfume huele diferente en cada persona precio",
+    "por que un perfume huele diferente en cada persona duracion",
+    "por que un perfume huele diferente en cada persona amazon"
+  ],
+  "searchIntentSummary": "Intención informativa práctica resolviendo por que un perfume huele diferente en cada persona con datos técnicos y cálculo de rendimiento.",
+  "amazonBrandsModels": [
+    "Calvin Klein CK One",
+    "Chanel Coco Mademoiselle"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "Todas (EDC, EDT, EDP, Parfum)",
+    "olfactoryFamily": "Química Cutánea y Fijación",
+    "longevityHours": "Varía hasta un 50 % según tipo de piel",
+    "spraysRecommended": "3 a 5 pulverizaciones según hidratación",
+    "bestSeason": "Todo el año"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1253,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un mismo perfume huele diferente en cada persona por cuatro variables biológicas medibles: la cantidad de sebo y lípidos en la epidermis, la temperatura superficial de la piel, la composición del microbioma cutáneo y el nivel de hidratación. Aunque suele culparse únicamente al pH, este apenas varía entre 4,7 y 5,5 y tiene un impacto menor frente a la grasa natural y el calor corporal.",
+  "products": [
+    {
+      "name": "Calvin Klein CK One Eau de Toilette 200 ml",
+      "badge": "Prueba en Piel Limpia",
+      "bestFor": "Comprobar cómo reacciona tu piel ante cítricos, té verde y almizcles limpios",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "200 ml (~2.000 sprays)",
+      "longevity": "4 a 6 horas",
+      "priceRange": "32 € – 45 €",
+      "keySpecs": [
+        "Acorde transparente de bergamota, cardamomo, té verde y almizcle blanco",
+        "Muy sensible al nivel de hidratación y temperatura de quien lo lleva",
+        "Frasco de 200 ml ideal para reaplicar en pieles secas sin preocuparse por el gasto"
+      ],
+      "pros": [
+        "Excelente relación volumen-precio para uso diario y climas templados",
+        "Permite observar con claridad cómo tu piel fija o evapora las notas de salida"
+      ],
+      "cons": [
+        "En pieles muy secas puede desvanecerse por debajo de las 4 horas"
+      ],
+      "analysis": "Calvin Klein CK One es un ejemplo clásico de fragancia camaleónica. Al apoyarse en cítricos volátiles, té verde y almizcles ligeros, muestra rápido las diferencias entre pieles: en una epidermis hidratada supera las 6 horas; en una piel seca y fría se percibe más ácido y se evapora antes.",
+      "queryES": "Calvin Klein CK One 200 ml",
+      "queryUS": "Calvin Klein CK One 6.7 oz"
+    },
+    {
+      "name": "Chanel Coco Mademoiselle Eau de Parfum 100 ml",
+      "badge": "Referencia Chipre Moderna",
+      "bestFor": "Analizar cómo cambian el pachulí, la rosa y la naranja según la química corporal",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml (~1.000 sprays)",
+      "longevity": "8 a 11 horas",
+      "priceRange": "125 € – 155 €",
+      "keySpecs": [
+        "Estructura equilibrada de naranja sanguina, jazmín, rosa turca y pachulí limpio",
+        "Atomizador preciso de ~0,10 ml por pulsación",
+        "Gran contraste entre pieles cálidas (más dulce) y frías (más floral-terrosa)"
+      ],
+      "pros": [
+        "Mantiene una fijación sólida incluso en pieles secas gracias al pachulí y la vainilla",
+        "Evolución muy definida entre salida cítrica y fondo resinoso"
+      ],
+      "cons": [
+        "En pieles con alta temperatura basal el pachulí puede volverse protagonista antes de tiempo"
+      ],
+      "analysis": "Chanel Coco Mademoiselle ilustra por qué un perfume cambia de matiz entre personas. Quienes tienen piel cálida y más lípidos aceleran la transición hacia la vainilla, el haba tonka y el pachulí dulce, mientras que en pieles frescas la rosa y el jazmín permanecen brillantes durante horas.",
+      "queryES": "Chanel Coco Mademoiselle Eau de Parfum 100 ml",
+      "queryUS": "Chanel Coco Mademoiselle Eau de Parfum 3.4 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mito-del-ph-vs-quimica-real",
+      "heading": "El mito del pH cutáneo frente a la verdadera química de la piel",
+      "level": 2,
+      "paragraphs": [
+        "En perfumería comercial se repite a menudo que un perfume cambia de olor porque cada persona tiene un pH distinto. Sin embargo, el manto ácido de la piel humana sana se mueve en un rango estrecho entre 4,7 y 5,5. Esa pequeña diferencia no basta por sí sola para transformar una rosa en un olor metálico o hacer desaparecer la vainilla en una hora.",
+        "Lo que realmente altera la curva de evaporación de las moléculas aromáticas es la combinación de lípidos epidérmicos, temperatura superficial, sudoración y microbiota. Cada familia olfativa —cítrica, floral, amaderada o ambarada— reacciona de forma distinta ante ese entorno bioquímico."
+      ],
+      "bullets": [
+        "Moléculas ligeras (limoneno, linalol): se evaporan en 15–45 minutos si no encuentran lípidos donde anclarse.",
+        "Moléculas pesadas (ambroxan, vainillina, pachulol): dependen del calor corporal para difundirse y pueden dominar en pieles cálidas."
+      ]
+    },
+    {
+      "id": "factores-biologicos-que-cambian-el-aroma",
+      "heading": "Cuatro factores biológicos que modifican cualquier fragancia",
+      "level": 2,
+      "paragraphs": [
+        "Cuando pruebas el mismo frasco que un amigo y percibes un resultado distinto, están interviniendo mecanismos físicos y biológicos concretos que afectan tanto al matiz del olor como a su duración total en horas."
+      ],
+      "table": {
+        "caption": "Impacto real de los factores cutáneos en la evolución y duración del perfume",
+        "headers": [
+          "Factor biológico",
+          "Efecto en el aroma",
+          "Efecto en la duración",
+          "Cómo compensarlo"
+        ],
+        "rows": [
+          [
+            "Piel grasa o bien hidratada",
+            "Suaviza salidas ácidas y potencia notas dulces o amaderadas",
+            "Aumenta la fijación entre un 30 % y un 50 %",
+            "Reducir 1 spray para evitar saturar"
+          ],
+          [
+            "Piel seca o deshidratada",
+            "Resalta notas agudas y reduce la cremosidad del fondo",
+            "Acorta la vida útil del perfume en 2 a 4 horas",
+            "Aplicar crema sin aroma 10 min antes"
+          ],
+          [
+            "Temperatura corporal alta",
+            "Acelera la salida y hace emerger antes el fondo resinoso",
+            "Proyecta más al inicio pero se agota antes",
+            "Atomizar en ropa o zonas menos cálidas"
+          ],
+          [
+            "Microbioma y alimentación",
+            "Aporta matices únicos al mezclarse con ácidos grasos",
+            "No altera las horas, sí la percepción olfativa",
+            "Probar en piel 4 horas antes de comprar"
+          ],
+          [
+            "Tratamientos y jabones",
+            "Duchas con geles muy perfumados distorsionan la salida",
+            "Los tensioactivos agresivos resecan y restan fijación",
+            "Usar limpiador neutro antes de perfumar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "piel-seca-vs-piel-grasa-en-perfumeria",
+      "heading": "Piel seca frente a piel grasa: por qué cambia la duración",
+      "level": 2,
+      "paragraphs": [
+        "Los aceites esenciales y compuestos aromáticos de un perfume son mayoritariamente liposolubles: tienen afinidad por las grasas y se disuelven mejor en ellas que en el agua. Una piel con buena película hidrolipídica atrapa las moléculas aromáticas y ralentiza su paso al estado gaseoso.",
+        "Por el contrario, cuando atomizas sobre una epidermis seca y escamosa, el alcohol se evapora rápido y deja los aceites expuestos al aire sin una base lipídica que los retenga. El resultado es una salida fugaz y un secado pobre que obliga a reaplicar más sprays a lo largo del día."
+      ],
+      "callout": {
+        "label": "Truco técnico de fijación",
+        "text": "Aplicar una capa fina de crema hidratante neutra sin perfume —o vaselina pura en muñecas y cuello— crea una barrera lipídica artificial que puede alargar la duración de un Eau de Toilette fresco entre 1,5 y 3 horas adicionales."
+      }
+    },
+    {
+      "id": "microbioma-dieta-y-medicacion",
+      "heading": "Microbioma, dieta, hormonas y medicamentos",
+      "level": 2,
+      "paragraphs": [
+        "La flora bacteriana residente en la piel metaboliza el sebo y el sudor generando compuestos volátiles propios que actúan como telón de fondo. Es lo que explica que un almizcle blanco huela limpio y jabonoso en una persona, pero ligeramente animálico en otra.",
+        "Además, las dietas ricas en especias intensas, ajo, alcohol o café, así como cambios hormonales y ciertos fármacos (como retinoides orales que resecan la piel o tratamientos que modifican la sudoración), alteran temporalmente la percepción de tu perfume habitual."
+      ],
+      "bullets": [
+        "Evita frotar las muñecas tras atomizar: la fricción calienta la piel y rompe antes las notas de salida.",
+        "Si un perfume cambia demasiado en tu piel pero te encanta en papel secante, aplícalo sobre la tela de la camisa o chaqueta."
+      ]
+    },
+    {
+      "id": "como-probar-perfume-antes-de-comprar",
+      "heading": "Cómo probar un perfume correctamente antes de comprar el frasco",
+      "level": 2,
+      "paragraphs": [
+        "El papel secante (mouillette) solo muestra la arquitectura del perfume sin interferencia biológica. Para evitar compras fallidas, aplica dos pulverizaciones en el antebrazo limpio y espera al menos cuatro horas para evaluar el secado real en tu piel antes de decidirte por el frasco de 100 ml."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es verdad que el pH de la piel cambia el olor de un perfume?",
+      "answer": "Su influencia es muy limitada porque el pH cutáneo apenas oscila entre 4,7 y 5,5. Lo que realmente modifica el aroma y la duración son los lípidos naturales, la hidratación, la temperatura corporal y el microbioma."
+    },
+    {
+      "question": "¿Por qué en mi piel todos los perfumes duran poco?",
+      "answer": "Casi siempre se debe a piel seca o deshidratada, que carece de lípidos suficientes para retener las moléculas aromáticas. Hidratar la zona con crema neutra antes de atomizar suele resolver gran parte del problema."
+    },
+    {
+      "question": "¿Puede cambiar cómo me huele un mismo perfume con el paso de los años?",
+      "answer": "Sí. Con la edad disminuye la producción de sebo y cambian tanto la hidratación como el equilibrio hormonal, haciendo que fragancias que antes proyectaban mucho ahora se sientan más suaves o secas."
+    },
+    {
+      "question": "¿Qué hago si un perfume huele increíble en papel pero raro en mi piel?",
+      "answer": "Aplícalo a unos 15 cm sobre la ropa (evitando sedas o prendas blancas delicadas con perfumes oscuros). En fibra textil no hay sebo ni bacterias que alteren la fórmula original."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-perfumes-frescos-verano-alta-fijacion",
+    "mejores-perfumes-invierno-dulces-hombre",
+    "mejores-perfumes-dulces-gourmand-mujer",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

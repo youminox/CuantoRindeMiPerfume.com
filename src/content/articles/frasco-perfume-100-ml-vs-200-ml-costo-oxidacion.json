@@ -1,0 +1,263 @@
+{
+  "id": 61,
+  "slug": "frasco-perfume-100-ml-vs-200-ml-costo-oxidacion",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "rendimiento-pulverizaciones-y-calculadora",
+  "title": "Frasco de 100 ml vs 200 ml: Costo por Spray y Oxidación",
+  "metaDescription": "Análisis matemático y práctico de cuándo compensa comprar 200 ml en Amazon y cuándo conviene quedarse en 100 ml. Incluye tabla comparativa y precios en Amazon.",
+  "primaryKeyword": "frasco perfume 100 ml vs 200 ml",
+  "secondaryKeywords": [
+    "frasco perfume 100 ml vs 200 ml precio",
+    "frasco perfume 100 ml vs 200 ml duracion",
+    "frasco perfume 100 ml vs 200 ml amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en frasco perfume 100 ml vs 200 ml con modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Versace Eros 100 ml vs 200 ml",
+    "Dior Sauvage 100 ml vs 200 ml",
+    "CK One 100 ml vs 200 ml"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "EDT / EDP (Formatos Estándar y Maxi)",
+    "olfactoryFamily": "Comparativa de Rendimiento y Conservación",
+    "longevityHours": "3 a 5 años de vida útil bien guardado",
+    "spraysRecommended": "1.000 sprays (100 ml) vs 2.000 sprays (200 ml)",
+    "bestSeason": "Todo el año (según rotación)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "9 min de lectura",
+  "wordCount": 1776,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Comprar un frasco de 200 ml reduce el costo por spray entre un 25 % y un 40 % frente al de 100 ml, entregando unas 2.000 pulverizaciones frente a 1.000. Sin embargo, solo compensa si usas ese perfume al menos 3 o 4 veces por semana; si rotas más de cinco botellas, el de 100 ml evita oxidación cítrica y desperdicio.",
+  "comparisonTable": {
+    "caption": "Comparativa directa entre formato de 100 ml y formato de 200 ml en marcas comerciales",
+    "headers": [
+      "Parámetro técnico",
+      "Frasco de 100 ml",
+      "Frasco de 200 ml",
+      "Diferencia práctica"
+    ],
+    "rows": [
+      [
+        "Sprays totales (0,10 ml/spray)",
+        "~1.000 pulverizaciones",
+        "~2.000 pulverizaciones",
+        "Doble de aplicaciones reales"
+      ],
+      [
+        "Duración a 4 sprays diarios",
+        "250 días (~8,3 meses)",
+        "500 días (~16,6 meses)",
+        "Supera el año y medio de uso"
+      ],
+      [
+        "Costo medio por ml (diseñador)",
+        "0,85 € – 1,25 € / ml",
+        "0,55 € – 0,85 € / ml",
+        "Ahorro del 25 % al 40 %"
+      ],
+      [
+        "Riesgo de oxidación (3+ años)",
+        "Bajo si se termina en <2 años",
+        "Moderado en cítricos al bajar del 50 %",
+        "Mayor cámara de aire en 200 ml"
+      ],
+      [
+        "Portabilidad y viaje",
+        "Apto para equipaje de mano (límite 100 ml)",
+        "Prohibido en cabina de avión",
+        "Requiere decantador de 5–10 ml"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Versace Eros Eau de Toilette (100 ml vs 200 ml)",
+      "badge": "Mejor Ahorro 200 ml",
+      "bestFor": "Usuarios frecuentes de perfumes dulces-aromáticos que buscan bajar el costo por aplicación al mínimo",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "100 ml / 200 ml",
+      "longevity": "7 a 9 horas",
+      "priceRange": "65 € – 110 €",
+      "keySpecs": [
+        "Diferencia habitual en Amazon: el de 200 ml cuesta apenas 20 €–25 € más que el de 100 ml",
+        "Notas de menta, manzana verde, haba tonka y vainilla muy estables frente al paso del tiempo",
+        "Atomizador estándar de ~0,10 ml por pulsación (~2.000 sprays en 200 ml)"
+      ],
+      "pros": [
+        "El precio por mililitro cae por debajo de 0,55 € en ofertas de 200 ml",
+        "Su base de vainilla y ambroxan resiste muy bien 4 o 5 años sin degradarse"
+      ],
+      "cons": [
+        "El frasco de 200 ml es ancho, pesado y poco ergonómico para manos pequeñas"
+      ],
+      "analysis": "Versace Eros es el ejemplo más claro de por qué el formato de 200 ml arrasa en relación cantidad-precio. Mientras el frasco de 100 ml suele rondar los 65 €–80 €, la versión de 200 ml aparece con frecuencia entre 85 € y 110 €. Pagando alrededor de un 30 % más, duplicas el número de pulverizaciones hasta las 2.000. Además, al tener una base densa de vainilla, tonka y cedro, su fórmula soporta mejor el almacenamiento prolongado que una colonia cítrica ligera. Si te aplicas 4 sprays cuatro veces por semana, tendrás perfume para más de dos años con un costo cercano a 0,20 € por puesta.",
+      "queryES": "Versace Eros 200 ml",
+      "queryUS": "Versace Eros 6.7 oz"
+    },
+    {
+      "name": "Dior Sauvage Eau de Toilette / EDP (100 ml vs 200 ml)",
+      "badge": "Uso Diario Todo Terreno",
+      "bestFor": "Quienes tienen un perfume firma único para oficina, salidas y viajes durante todo el año",
+      "concentration": "Eau de Toilette / Eau de Parfum",
+      "bottleSize": "100 ml / 200 ml",
+      "longevity": "8 a 10 horas",
+      "priceRange": "105 € – 175 €",
+      "keySpecs": [
+        "Atomizador presurizado Dior (~0,11 ml/spray): ~900 sprays en 100 ml y ~1.800 en 200 ml",
+        "Fórmula dominada por bergamota de Calabria, pimienta y ambroxan",
+        "Opción de recarga oficial disponible para reducir residuo de vidrio"
+      ],
+      "pros": [
+        "Versatilidad absoluta de enero a diciembre que garantiza gastar el frasco grande",
+        "El 200 ml rebaja el costo por puesta de ~0,42 € a ~0,29 €"
+      ],
+      "cons": [
+        "Desembolso inicial elevado si aún no sabes si te cansarás del aroma",
+        "La bergamota de salida puede suavizarse tras 36 meses si queda poco líquido"
+      ],
+      "analysis": "En gamas de precio alto como Dior Sauvage, saltar de 100 ml a 200 ml representa un ahorro absoluto de entre 45 € y 65 € frente a comprar dos botellas de 100 ml por separado. Como el atomizador presurizado de Dior libera alrededor de 0,11 ml por clic, el envase de 200 ml rinde unas 1.800 pulverizaciones reales. Si Sauvage es tu fragancia principal de lunes a viernes con 3 sprays diarios, lo agotarás en unos 20 meses, mucho antes de que el oxígeno en la cámara del frasco afecte la frescura de la bergamota.",
+      "queryES": "Dior Sauvage 200 ml",
+      "queryUS": "Dior Sauvage 6.7 oz"
+    },
+    {
+      "name": "Calvin Klein CK One (100 ml vs 200 ml)",
+      "badge": "Cítrico de Gran Consumo",
+      "bestFor": "Uso abundante tras la ducha, gimnasio y verano, donde se aplican de 6 a 8 sprays",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "100 ml / 200 ml",
+      "longevity": "4 a 5 horas",
+      "priceRange": "24 € – 42 €",
+      "keySpecs": [
+        "Fragancia cítrica aromática unisex con limón, té verde, bergamota y almizcle",
+        "Exige reaplicación a media tarde (6 a 10 sprays diarios en uso activo)",
+        "Incluye tapón roscado y atomizador acoplable en muchos lotes"
+      ],
+      "pros": [
+        "El formato de 200 ml suele costar apenas 6 €–10 € más que el de 100 ml",
+        "Al aplicarse en dosis altas se consume rápido antes de oxidarse"
+      ],
+      "cons": [
+        "Las notas de salida cítricas son más sensibles al calor y la luz solar"
+      ],
+      "analysis": "Con fragancias frescas y económicas como CK One, el cálculo juega completamente a favor del envase de 200 ml cuando se usa a diario. Debido a que su fijación ronda las 4 a 5 horas y muchos usuarios aplican 6 u 8 pulverizaciones entre mañana y tarde, un frasco de 100 ml puede vaciarse en menos de cuatro meses. Por apenas unos euros adicionales, los 200 ml duplican la duración sin riesgo de caducidad olfativa, siempre que lo guardes en un armario oscuro lejos de la humedad del baño.",
+      "queryES": "CK One 200 ml",
+      "queryUS": "CK One 6.7 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "economia-de-escala-costo-por-spray",
+      "heading": "Matemática del frasco: cuánto ahorras realmente por spray en 200 ml",
+      "level": 2,
+      "paragraphs": [
+        "En perfumería comercial, el costo del vidrio, la válvula crimpada, la caja y la logística es prácticamente idéntico para un envase de 100 ml que para uno de 200 ml. Por esa razón, las marcas aplican un sobreprecio relativamente pequeño al duplicar el volumen de líquido.",
+        "Tomando una media estándar de 10 pulverizaciones por mililitro (0,10 ml por clic), un frasco de 100 ml de 90 € equivale a 0,09 € por spray. Si su versión de 200 ml se vende a 125 €, el costo cae a 0,0625 € por spray: un ahorro neto del 30,5 %. Con una pauta de 4 sprays diarios, la diferencia supone unos 55 € ahorrados cada 500 aplicaciones."
+      ],
+      "bullets": [
+        "100 ml a 90 € = 0,90 €/ml = 0,36 € por puesta de 4 sprays.",
+        "200 ml a 125 € = 0,625 €/ml = 0,25 € por puesta de 4 sprays.",
+        "En perfumes económicos (30 €–45 €), el 200 ml puede bajar de 0,10 € por aplicación."
+      ]
+    },
+    {
+      "id": "oxidacion-maceracion-y-espacio-de-cabeza",
+      "heading": "Oxidación y pérdida de notas de salida: el lado oculto del 200 ml",
+      "level": 2,
+      "paragraphs": [
+        "Cada vez que presionas el atomizador, el volumen de perfume que sale es reemplazado dentro de la botella por aire ambiente. Cuando un frasco de 200 ml llega a la mitad, contiene 100 ml de oxígeno interactuando constantemente con la superficie del líquido.",
+        "Este fenómeno no estropea el perfume de un día para otro, pero sí acelera la oxidación de los terpenos volátiles presentes en la bergamota, el limón, la mandarina y las notas verdes. Pasados 36 a 48 meses en un envase medio vacío, un perfume cítrico puede perder chispa inicial y volverse ligeramente más ácido o plano, mientras que las bases de vainilla, ámbar, oud y maderas suelen incluso redondearse."
+      ],
+      "callout": {
+        "label": "Regla de rotación para evitar desperdicio",
+        "text": "Si tienes más de 6 perfumes activos en tu estantería y rotas a diario, tardarás más de 4 años en vaciar un frasco de 200 ml. En ese escenario, comprar 100 ml (o 50 ml) te asegura disfrutar la fragancia siempre fresca y gastar menos capital inmovilizado."
+      }
+    },
+    {
+      "id": "ergonomia-y-viajes-100-ml-vs-200-ml",
+      "heading": "Ergonomía, atomizador y normativa de equipaje",
+      "level": 2,
+      "paragraphs": [
+        "Más allá del precio, el formato de 200 ml presenta dos limitaciones físicas claras. La primera es el manejo: botellas anchas como las de Versace Eros o Le Male de 200 ml superan los 550 gramos de peso y resultan incómodas para apuntar con precisión al cuello con una sola mano.",
+        "La segunda es el transporte. La normativa aeronáutica internacional fija el límite de líquidos en cabina en 100 ml por envase. Un frasco de 100 ml puede viajar contigo sin facturar; uno de 200 ml te obligará siempre a trasvasar parte del contenido a un decantador recargable de 5 o 10 ml."
+      ]
+    },
+    {
+      "id": "matriz-decision-100-vs-200",
+      "heading": "Cuándo elegir 100 ml y cuándo dar el salto a 200 ml",
+      "level": 2,
+      "paragraphs": [
+        "La decisión correcta cruza tu frecuencia de uso semanal con la familia olfativa del perfume. Esta tabla resume el punto de equilibrio práctico:"
+      ],
+      "table": {
+        "caption": "Guía de decisión según frecuencia de uso y perfil aromático",
+        "headers": [
+          "Tu perfil de uso",
+          "Formato recomendado",
+          "Motivo técnico"
+        ],
+        "rows": [
+          [
+            "Perfume único diario (5–7 días/semana)",
+            "200 ml",
+            "Lo agotarás en 12–18 meses ahorrando hasta un 40 %"
+          ],
+          [
+            "Colección de 5 a 12 frascos en rotación",
+            "100 ml",
+            "Evitas que el líquido supere los 4 años con cámara de aire"
+          ],
+          [
+            "Perfumes cítricos ligeros de verano (6+ sprays)",
+            "200 ml (si lo usas a diario)",
+            "El alto consumo por puesta amortiza rápido el envase"
+          ],
+          [
+            "Extractos o aromas nocturnos potentes (2 sprays)",
+            "50 ml o 100 ml",
+            "Con 2 sprays diarios, 100 ml ya duran 500 puestas"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al comprar formatos de 100 ml o 200 ml en Amazon",
+    "paragraphs": [
+      "Antes de dejarte llevar por el atractivo precio por mililitro de un envase de 200 ml, calcula cuántos sprays usas al año de ese aroma concreto. Si es tu primer frasco de esa fragancia y no la has probado al menos cinco días seguidos, empieza siempre por 100 ml o incluso 50 ml: nada sale más caro que un frasco de 200 ml que te aburre al tercer mes.",
+      "Cuando ya conoces el perfume y sabes que lo repites cada semana —como ocurre con Dior Sauvage, Versace Eros o CK One—, busca el formato de 200 ml y guárdalo en su caja original dentro de un cajón fresco y oscuro. Así reduces el costo por aplicación al mínimo manteniendo las notas de salida intactas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Un perfume de 200 ml huele igual de intenso que uno de 100 ml?",
+      "answer": "Sí. La concentración de aceites aromáticos y la fórmula son exactamente iguales en ambos tamaños; únicamente cambia el volumen total del frasco y, en ocasiones, el peso del envase."
+    },
+    {
+      "question": "¿Cuánto tiempo dura un frasco de 200 ml antes de oxidarse?",
+      "answer": "Guardado lejos de la luz solar, el calor y la humedad del baño, un perfume de 200 ml se mantiene en óptimas condiciones entre 3 y 5 años. Los perfumes amaderados y avainillados aguantan incluso más que los cítricos puros."
+    },
+    {
+      "question": "¿Puedo llevar un perfume de 100 ml en el avión?",
+      "answer": "Sí, los frascos de hasta 100 ml (3.4 oz) están permitidos en el equipaje de mano dentro de la bolsa transparente reglamentaria. Los de 200 ml deben ir facturados en bodega."
+    },
+    {
+      "question": "¿Cuántos sprays tiene un perfume de 200 ml?",
+      "answer": "Con un atomizador estándar de 0,10 ml por pulsación, un frasco de 200 ml contiene aproximadamente 2.000 sprays reales, frente a los 1.000 sprays de un envase de 100 ml."
+    }
+  ],
+  "relatedSlugs": [
+    "perfumes-formato-200-ml-mejor-rendimiento-ahorro",
+    "mejores-sets-estuches-regalo-perfumes-amazon",
+    "perfumes-recargables-refill-oficiales-ahorro",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

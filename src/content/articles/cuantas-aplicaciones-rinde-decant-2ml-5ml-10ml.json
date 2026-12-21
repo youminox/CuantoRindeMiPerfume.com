@@ -1,0 +1,200 @@
+{
+  "id": 78,
+  "slug": "cuantas-aplicaciones-rinde-decant-2ml-5ml-10ml",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rendimiento-pulverizaciones-y-calculadora",
+  "title": "Cuántas Aplicaciones Rinde un Decant de 2 ml, 5 ml y 10 ml",
+  "metaDescription": "Equivalencia exacta en sprays y días de uso de cada vial de muestra para planificar viajes o probar perfumes antes de comprar el frasco.",
+  "primaryKeyword": "cuantas aplicaciones rinde un decant de 5 ml",
+  "secondaryKeywords": [
+    "cuantas aplicaciones rinde un decant de 5 ml precio",
+    "cuantas aplicaciones rinde un decant de 5 ml duracion",
+    "cuantas aplicaciones rinde un decant de 5 ml amazon"
+  ],
+  "searchIntentSummary": "Intención informativa práctica resolviendo cuantas aplicaciones rinde un decant de 5 ml con datos técnicos y cálculo de rendimiento.",
+  "amazonBrandsModels": [
+    "Kit Viales Vidrio 5 ml con Jeringa",
+    "Travalo Classic HD 5 ml"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "Viales de 2 ml, 5 ml y 10 ml",
+    "olfactoryFamily": "Cálculo de Rendimiento en Decants",
+    "longevityHours": "20 a 140 sprays según tamaño",
+    "spraysRecommended": "3 a 4 sprays por puesta",
+    "bestSeason": "Todo el año y viajes en cabina"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1081,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un decant de 5 ml rinde entre 55 y 70 pulverizaciones reales, lo que equivale a unas 14 a 23 aplicaciones completas usando 3 o 4 sprays por puesta. Con el mismo atomizador fino de vial (~0,075 ml/spray), un decant de 2 ml ofrece de 24 a 28 sprays (6 a 9 puestas) y uno de 10 ml alcanza entre 110 y 140 sprays (hasta 35 días de uso diario).",
+  "products": [
+    {
+      "name": "Kit Viales Vidrio 5 ml con Jeringa",
+      "badge": "Más Práctico",
+      "bestFor": "Preparar muestras de 5 ml desde tus frascos grandes sin derrames ni evaporación",
+      "concentration": "Viales de vidrio con atomizador",
+      "bottleSize": "5 ml (~65 sprays)",
+      "longevity": "Reutilizable",
+      "priceRange": "10 € – 16 €",
+      "keySpecs": [
+        "Vidrio grueso que no altera el aroma del perfume como el plástico",
+        "Atomizador fino de ~0,075 ml por pulsación (~65 sprays)",
+        "Incluye jeringas graduadas y adaptadores de trasvase"
+      ],
+      "pros": [
+        "Permite medir con exactitud cada mililitro al rellenar",
+        "Ideal para llevar 3 o 4 perfumes distintos en un viaje corto"
+      ],
+      "cons": [
+        "Conviene añadir cinta PTFE en la rosca si se va a guardar meses"
+      ],
+      "analysis": "Un kit de viales de vidrio de 5 ml con jeringa te permite controlar al milímetro cuánto perfume llevas en el neceser. Cada vial lleno ofrece alrededor de 65 pulverizaciones finas, suficientes para un viaje de dos semanas aplicando 4 sprays diarios sin cargar botellas pesadas.",
+      "queryES": "kit viales vidrio 5 ml con jeringa perfume",
+      "queryUS": "5ml glass perfume atomizer kit with syringe"
+    },
+    {
+      "name": "Travalo Classic HD 5 ml",
+      "badge": "Recarga Rápida",
+      "bestFor": "Reaplicar en oficina o viajes sin usar embudos ni jeringas",
+      "concentration": "Atomizador portátil recargable",
+      "bottleSize": "5 ml (~65 sprays)",
+      "longevity": "Reutilizable",
+      "priceRange": "14 € – 20 €",
+      "keySpecs": [
+        "Sistema de llenado directo por válvula inferior en segundos",
+        "Boquilla de alta definición que entrega ~65 sprays por carga",
+        "Ventana lateral para controlar el nivel restante"
+      ],
+      "pros": [
+        "Cero pérdidas al trasvasar desde frascos con cabezal extraíble",
+        "Cuerpo metálico resistente a golpes en mochila o maleta"
+      ],
+      "cons": [
+        "No sirve en frascos con atomizador fijo sellado"
+      ],
+      "analysis": "Travalo Classic HD de 5 ml destaca por su boquilla presurizada de niebla fina. Al entregar aproximadamente 0,075 ml por clic, aprovecha los 5 ml hasta superar las 60 pulverizaciones reales, rindiendo entre 15 y 20 puestas completas con una sola carga.",
+      "queryES": "Travalo Classic HD 5 ml",
+      "queryUS": "Travalo Classic HD 5 ml"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-rendimiento-decants-2-5-10",
+      "heading": "Tabla exacta de sprays y aplicaciones según el tamaño del decant",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los frascos originales de 100 ml, que suelen montar válvulas de 0,10 a 0,12 ml por pulsación, los viales y decants de muestra utilizan boquillas más estrechas. Un atomizador de decant estándar libera entre 0,07 y 0,085 ml por spray.",
+        "Esa descarga más fina explica por qué un vial de 5 ml da más sprays por mililitro que una botella grande. La tabla siguiente resume el rendimiento real contemplando un uso típico de 3 o 4 pulverizaciones por aplicación."
+      ],
+      "table": {
+        "caption": "Sprays totales y días de uso real para decants de 2 ml, 5 ml y 10 ml",
+        "headers": [
+          "Capacidad del decant",
+          "Sprays totales reales",
+          "Puestas (3 sprays)",
+          "Puestas (4 sprays)",
+          "Uso recomendado"
+        ],
+        "rows": [
+          [
+            "1 ml (vial muestra)",
+            "12 a 15 sprays",
+            "4 puestas",
+            "3 puestas",
+            "Primera prueba en piel y ropa"
+          ],
+          [
+            "2 ml (vial atomizador)",
+            "24 a 28 sprays",
+            "8 a 9 puestas",
+            "6 a 7 puestas",
+            "Evaluar un perfume una semana"
+          ],
+          [
+            "5 ml (decant viaje)",
+            "55 a 70 sprays",
+            "18 a 23 puestas",
+            "14 a 17 puestas",
+            "Viajes de 15 días o rotación mensual"
+          ],
+          [
+            "10 ml (decant grande)",
+            "110 a 140 sprays",
+            "36 a 46 puestas",
+            "27 a 35 puestas",
+            "Perfumes caros o de uso ocasional"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-cambia-segun-boquilla",
+      "heading": "Por qué un decant de 5 ml puede rendir 55 o 75 sprays",
+      "level": 2,
+      "paragraphs": [
+        "No todos los atomizadores de 5 ml entregan la misma dosis. Los viales económicos de plástico o vidrio con boquilla ancha expulsan un chorro más húmedo (cerca de 0,09 ml por clic), agotando el contenido en unas 55 pulsaciones.",
+        "Por el contrario, los viales de vidrio de buena calidad con boquilla de niebla fina pulverizan alrededor de 0,07 ml por pulsación. Aunque la nube parezca más ligera, cubre mejor la piel y estira el mismo decant de 5 ml hasta los 70 sprays sin desperdiciar líquido."
+      ],
+      "callout": {
+        "label": "Ten en cuenta el cebado inicial",
+        "text": "La primera vez que llenas un vial nuevo, las primeras 2 o 3 pulsaciones sirven para llenar el tubo interno y no salen completas. Además, siempre queda un pequeño residuo de ~0,2 ml en el fondo que el tubo no alcanza."
+      }
+    },
+    {
+      "id": "elegir-tamano-decant-segun-objetivo",
+      "heading": "Qué tamaño elegir: 2 ml, 5 ml o 10 ml según tu objetivo",
+      "level": 2,
+      "paragraphs": [
+        "Comprar decants antes de invertir 120 € o 200 € en una botella entera evita compras a ciegas fallidas. Sin embargo, cada formato cumple un papel distinto según lo que necesites probar.",
+        "Si solo quieres comprobar si un perfume te gusta en tu piel y ver cómo evoluciona en frío y en calor, 2 ml son más que suficientes. Si ya sabes que te agrada pero es una fragancia potente de invierno que solo usas los fines de semana, un decant de 10 ml puede durarte toda la temporada."
+      ],
+      "bullets": [
+        "Elige 2 ml para descartar o aprobar fragancias nuevas durante una semana de pruebas.",
+        "Elige 5 ml para escapadas, vacaciones en avión o para llevar en el bolso o mochila.",
+        "Elige 10 ml para perfumes nicho costosos que solo aplicarás 15 o 20 veces al año."
+      ]
+    },
+    {
+      "id": "evitar-evaporacion-en-decants",
+      "heading": "Cómo evitar que un decant se evapore antes de terminarlo",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los frascos sellados de fábrica, muchos viales de rosca pierden parte del alcohol por las estrías del tapón si pasan varios meses guardados en un cajón.",
+        "Para impedirlo, rodea la rosca del cuello de vidrio con dos vueltas finas de cinta de teflón (PTFE) antes de cerrar el atomizador y guarda los decants en vertical dentro de una caja opaca. Así conservarás hasta la última gota intacta durante más de un año."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos días dura un decant de 5 ml usándolo todos los días?",
+      "answer": "Aplicando 4 pulverizaciones diarias, un decant de 5 ml dura entre 14 y 17 días seguidos. Si aplicas 3 sprays, puede llegar a tres semanas completas."
+    },
+    {
+      "question": "¿Un decant de 2 ml sirve para probar bien un perfume?",
+      "answer": "Sí. Con 24 a 28 sprays totales permite entre 6 y 8 puestas completas, suficientes para comprobar proyección, secado y cumplidos en distintos días."
+    },
+    {
+      "question": "¿Es mejor un decant de vidrio o de plástico?",
+      "answer": "Siempre de vidrio. El alcohol y los aceites esenciales de perfumes intensos pueden reaccionar con ciertos plásticos tras semanas de contacto y alterar el olor original."
+    },
+    {
+      "question": "¿Puedo pasar un decant de 10 ml en el equipaje de mano del avión?",
+      "answer": "Sí. Todos los formatos de 2 ml, 5 ml y 10 ml están muy por debajo del límite aeroportuario de 100 ml por envase para líquidos en cabina."
+    }
+  ],
+  "relatedSlugs": [
+    "perfumes-formato-200-ml-mejor-rendimiento-ahorro",
+    "mejores-sets-estuches-regalo-perfumes-amazon",
+    "perfumes-recargables-refill-oficiales-ahorro",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "id": 94,
+  "slug": "cuantos-sprays-perfume-ponerse-segun-concentracion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rendimiento-pulverizaciones-y-calculadora",
+  "title": "Cuántos Sprays de Perfume Ponerse Según Concentración y Clima",
+  "metaDescription": "Guía de dosificación exacta para EDC, EDT, EDP y Elixir sin desperdiciar producto ni saturar a quienes te rodean. Guía práctica con datos reales y consejos.",
+  "primaryKeyword": "cuantos sprays de perfume ponerse",
+  "secondaryKeywords": [
+    "cuantos sprays de perfume ponerse precio",
+    "cuantos sprays de perfume ponerse duracion",
+    "cuantos sprays de perfume ponerse amazon"
+  ],
+  "searchIntentSummary": "Intención informativa práctica resolviendo cuantos sprays de perfume ponerse con datos técnicos y cálculo de rendimiento.",
+  "amazonBrandsModels": [
+    "Dior Sauvage Elixir",
+    "Yves Saint Laurent Libre EDP"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "EDC, EDT, EDP, Parfum y Elixir",
+    "olfactoryFamily": "Guía de Dosificación y Estela",
+    "longevityHours": "Optimiza fijación sin fatiga olfativa",
+    "spraysRecommended": "2 a 8 sprays según potencia",
+    "bestSeason": "Todo el año (ajustado a temperatura)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1149,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La dosis correcta de perfume oscila entre 2 y 8 sprays según su concentración y el entorno. Un Elixir o Extrait requiere solo 2 o 3 pulsaciones; un Eau de Parfum equilibrado rinde con 3 o 4 sprays; un Eau de Toilette fresco admite 4 a 6 sprays; y una Eau de Cologne ligera pide 6 a 8 aplicaciones, reduciendo siempre un tercio en oficinas o calor intenso.",
+  "products": [
+    {
+      "name": "Dior Sauvage Elixir",
+      "badge": "Dosis Mínima (2 Sprays)",
+      "bestFor": "Comprobar cómo un extracto concentrado rinde más de 300 días con solo 2 pulsaciones",
+      "concentration": "Elixir (Extrait de Parfum)",
+      "bottleSize": "60 ml (~600 sprays)",
+      "longevity": "12 a 16 horas",
+      "priceRange": "135 € – 175 €",
+      "keySpecs": [
+        "Notas: canela, nuez moscada, lavanda, regaliz y sándalo",
+        "Atomizador presurizado de alta precisión (~0,095 ml/spray)",
+        "Solo 2 sprays equivalen a ~0,19 ml por puesta"
+      ],
+      "pros": [
+        "Dos pulsaciones bastan para proyectar durante horas",
+        "Evita tener que reaplicar a mitad de jornada"
+      ],
+      "cons": [
+        "Pasar de 3 sprays resulta invasivo en espacios cerrados"
+      ],
+      "analysis": "Dior Sauvage Elixir es el mejor ejemplo de por qué la concentración manda sobre el número de pulverizaciones. Aplicar 5 o 6 sprays de este extracto satura cualquier sala y genera anosmia en quien lo lleva en diez minutos. Con apenas 2 sprays en cuello o nuca, su frasco de 60 ml entrega unas 300 aplicaciones reales.",
+      "queryES": "Dior Sauvage Elixir 60 ml",
+      "queryUS": "Dior Sauvage Elixir 2 oz"
+    },
+    {
+      "name": "Yves Saint Laurent Libre Eau de Parfum",
+      "badge": "Equilibrio EDP (3–4 Sprays)",
+      "bestFor": "Uso diario femenino versátil dosificando 3 sprays en oficina o 4 en salidas",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "90 ml (~900 sprays)",
+      "longevity": "8 a 10 horas",
+      "priceRange": "85 € – 120 €",
+      "keySpecs": [
+        "Notas: lavanda, flor de azahar, mandarina, vainilla y ámbar gris",
+        "Frasco de 90 ml (~900 pulverizaciones totales)",
+        "Estela limpia y modulable según número de clics"
+      ],
+      "pros": [
+        "Responde de forma muy predecible entre 2 y 4 sprays",
+        "Permite pasar de entorno laboral a cena sin agobiar"
+      ],
+      "cons": [
+        "Con calor superior a 30 °C conviene bajar a 2 sprays"
+      ],
+      "analysis": "Yves Saint Laurent Libre EDP representa el estándar moderno de Eau de Parfum equilibrado. Con 3 sprays (dos laterales en el cuello y uno en el pecho o muñecas) mantiene una burbuja olfativa elegante durante 8 horas en oficina, mientras que subir a 4 sprays lo adapta sin esfuerzo a eventos nocturnos.",
+      "queryES": "Yves Saint Laurent Libre 90 ml",
+      "queryUS": "Yves Saint Laurent Libre 3 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "guia-sprays-por-concentracion",
+      "heading": "Por qué la concentración determina el número de pulverizaciones",
+      "level": 2,
+      "paragraphs": [
+        "Cada categoría olfativa contiene un porcentaje distinto de aceites aromáticos disueltos en alcohol y agua. Cuanto mayor es la densidad de resinas, maderas y fijadores en la fórmula, más lento se evapora el perfume y menos mililitros necesitas sobre la piel para mantener una estela constante.",
+        "Sin embargo, la etiqueta no es el único criterio: un Eau de Toilette con ambroxan o maderas ahumadas proyecta más que un Eau de Parfum cítrico acuático. Por eso conviene partir de la concentración como base y ajustar una o dos pulsaciones según el peso real de las notas."
+      ],
+      "bullets": [
+        "Eau de Cologne (2–5 % aceite): evaporación rápida en 2 a 3 horas; tolera aplicaciones generosas.",
+        "Eau de Toilette (5–15 % aceite): salida expansiva y ligera; ideal entre 4 y 6 sprays.",
+        "Eau de Parfum (15–20 % aceite): mayor fijación en piel; punto dulce en 3 o 4 sprays.",
+        "Parfum / Elixir (20–35 % aceite): proyección densa y pegada al cuerpo; máximo 2 o 3 sprays."
+      ]
+    },
+    {
+      "id": "tabla-dosificacion-concentracion-entorno",
+      "heading": "Tabla exacta de sprays recomendados según concentración y clima",
+      "level": 2,
+      "paragraphs": [
+        "La temperatura ambiental y la ventilación del lugar cambian por completo la velocidad de difusión del aroma. Esta tabla resume la pauta óptima para acertar sin malgastar frasco."
+      ],
+      "table": {
+        "caption": "Dosificación recomendada de pulverizaciones según concentración, temperatura y espacio",
+        "headers": [
+          "Concentración",
+          "Oficina / Espacio cerrado",
+          "Uso diario templado",
+          "Noche / Exterior frío",
+          "Duración aprox. del frasco 100 ml"
+        ],
+        "rows": [
+          [
+            "Eau de Cologne (EDC)",
+            "4 a 5 sprays",
+            "6 a 7 sprays",
+            "7 a 8 sprays",
+            "125 a 200 puestas"
+          ],
+          [
+            "Eau de Toilette (EDT)",
+            "3 a 4 sprays",
+            "4 a 5 sprays",
+            "5 a 6 sprays",
+            "166 a 250 puestas"
+          ],
+          [
+            "Eau de Parfum (EDP)",
+            "2 a 3 sprays",
+            "3 a 4 sprays",
+            "4 a 5 sprays",
+            "200 a 333 puestas"
+          ],
+          [
+            "Parfum / Extrait / Elixir",
+            "1 a 2 sprays",
+            "2 sprays",
+            "2 a 3 sprays",
+            "333 a 500 puestas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "donde-aplicar-cada-spray",
+      "heading": "Puntos estratégicos donde cada spray rinde el doble",
+      "level": 2,
+      "paragraphs": [
+        "Ponerse cinco sprays en el mismo punto del cuello no multiplica la duración; solo crea una mancha húmeda que se evapora peor y satura tu nariz en minutos. Repartir tres o cuatro pulsaciones en zonas de distinta temperatura corporal mejora la proyección progresiva.",
+        "La nuca y detrás de las orejas proyectan hacia atrás al caminar sin golpear directamente tu olfato; el pecho bajo la camisa libera el aroma de forma gradual con el calor del torso; y los antebrazos permiten percibir la fragancia al mover las manos sin rozar relojes o mesas."
+      ],
+      "callout": {
+        "label": "Evita la fatiga olfativa",
+        "text": "Si aplicas perfume justo debajo de la barbilla, tu nariz recibe vapores constantes desde el primer minuto y deja de percibirlo en media hora. Desplaza esos sprays a los laterales del cuello y la nuca."
+      }
+    },
+    {
+      "id": "ajustes-segun-clima-y-piel",
+      "heading": "Cómo ajustar la dosis en verano, invierno y piel seca",
+      "level": 2,
+      "paragraphs": [
+        "El calor corporal y la temperatura exterior superior a 28 °C aceleran la volatilidad de las moléculas. En verano, un Eau de Parfum dulce aplicado con 4 sprays puede resultar asfixiante en transporte público o restaurantes; bajar a 2 sprays mantiene la elegancia y duplica las aplicaciones del frasco.",
+        "En invierno ocurre lo contrario: el aire frío y seco frena la difusión y las capas de abrigo tapan la piel. Aquí sí tiene sentido sumar un spray extra sobre la bufanda o el cuello de la chaqueta (a 20 cm de distancia para no manchar tejidos delicados) o hidratar la piel con crema neutra antes de perfumarse."
+      ],
+      "bullets": [
+        "Piel grasa: retiene aceites mejor; quédate en el rango bajo de sprays.",
+        "Piel seca: hidrata primero o añade 1 spray en la ropa interior de algodón.",
+        "Atomizadores presurizados: cuentan como 1,3 sprays frente a válvulas estándar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué dejo de oler mi perfume a la hora aunque me haya puesto 6 sprays?",
+      "answer": "Se debe a la fatiga olfativa (anosmia temporal): tu cerebro filtra un estímulo constante y cercano. Ponerte menos sprays y alejarlos de la barbilla —aplicando en nuca y pecho— evita que tu nariz se sature."
+    },
+    {
+      "question": "¿Cuántos sprays equivalen a un mililitro de perfume?",
+      "answer": "En la mayoría de atomizadores de diseñador, 1 ml equivale a unos 10 sprays (0,10 ml por clic). En atomizadores finos de viaje sube a 13 o 14 sprays por ml."
+    },
+    {
+      "question": "¿Es mejor aplicarse más sprays por la mañana o reaplicar a mediodía?",
+      "answer": "Con fragancias frescas (EDC o EDT cítricos) rinde mucho mejor aplicar 3 sprays por la mañana y llevar un decant de 5 ml para reaplicar 2 sprays a mediodía que ponerse 8 sprays de golpe."
+    },
+    {
+      "question": "¿Los perfumes árabes siguen la misma regla de sprays?",
+      "answer": "Muchos perfumes árabes tipo EDP se comportan como extractos por su alta carga de ámbar, especias o maderas sintéticas. Empieza siempre probando con 2 o 3 sprays antes de subir la dosis."
+    }
+  ],
+  "relatedSlugs": [
+    "perfumes-formato-200-ml-mejor-rendimiento-ahorro",
+    "mejores-sets-estuches-regalo-perfumes-amazon",
+    "perfumes-recargables-refill-oficiales-ahorro",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

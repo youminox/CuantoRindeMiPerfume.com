@@ -1,0 +1,200 @@
+{
+  "id": 140,
+  "slug": "que-es-codigo-de-lote-batch-code-perfume",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "decants-atomizadores-y-conservacion",
+  "title": "Qué Es el Código de Lote (Batch Code) de un Perfume y Dónde Está",
+  "metaDescription": "Cómo verificar la fecha exacta de fabricación de Dior, Chanel, Versace, Lattafa o Carolina Herrera y qué confirma realmente. Guía práctica en español.",
+  "primaryKeyword": "que es batch code perfume como leerlo",
+  "secondaryKeywords": [
+    "que es batch code perfume como leerlo precio",
+    "que es batch code perfume como leerlo duracion",
+    "que es batch code perfume como leerlo amazon"
+  ],
+  "searchIntentSummary": "Intención informativa práctica resolviendo que es batch code perfume como leerlo con datos técnicos y cálculo de rendimiento.",
+  "amazonBrandsModels": [
+    "Dior Sauvage EDP",
+    "Chanel Coco Mademoiselle"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "Todas las marcas y frascos",
+    "olfactoryFamily": "Autenticidad y Conservación",
+    "longevityHours": "Vida útil de 3 a 5+ años",
+    "spraysRecommended": "Revisar base de caja y frasco",
+    "bestSeason": "Verificación antes de abrir"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1089,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El código de lote o batch code es una secuencia alfanumérica de 3 a 8 caracteres grabada o impresa en la base de la caja y en el propio frasco de perfume que identifica la tirada y la fecha exacta de fabricación. Permite saber la antigüedad real del producto, aunque no garantiza por sí solo la autenticidad porque los falsificadores también copian códigos reales.",
+  "products": [
+    {
+      "name": "Dior Sauvage EDP",
+      "badge": "Código Grabado",
+      "bestFor": "Ejemplo de frasco de diseñador con código de 4 caracteres grabado en el vidrio inferior",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml (~1.000 sprays)",
+      "longevity": "8 a 10 horas",
+      "priceRange": "105 € – 135 €",
+      "keySpecs": [
+        "Batch code de 4 caracteres (ejemplo: 4A01 indica año y mes de producción)",
+        "Debe coincidir exactamente entre el cartón exterior y el fondo de la botella",
+        "~250 aplicaciones con 4 sprays diarios"
+      ],
+      "pros": [
+        "Grabado láser limpio difícil de borrar en el vidrio original",
+        "Fácil verificación en calculadoras de lote de LVMH/Dior"
+      ],
+      "cons": [
+        "El código grabado en vidrio oscuro requiere buena luz para leerse"
+      ],
+      "analysis": "Dior Sauvage Eau de Parfum utiliza el sistema estándar de 4 caracteres de LVMH, donde el primer dígito señala el año y la letra siguiente el mes de fabricación. Al recibirlo en casa, comprobar que el código impreso en la parte inferior de la caja coincide con el grabado en la base del frasco es el primer filtro básico de control de calidad.",
+      "queryES": "Dior Sauvage Eau de Parfum 100 ml",
+      "queryUS": "Dior Sauvage Eau de Parfum 3.4 oz"
+    },
+    {
+      "name": "Chanel Coco Mademoiselle",
+      "badge": "Ciclo 8 Años",
+      "bestFor": "Ejemplo de frasco de lujo con código de 4 dígitos grabado en la parte trasera o base",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml (~1.000 sprays)",
+      "longevity": "8 a 11 horas",
+      "priceRange": "125 € – 160 €",
+      "keySpecs": [
+        "Batch code numérico de 4 cifras que se repite cada 8 años",
+        "Grabado sutil en el cristal trasero inferior o en la base de la caja",
+        "~333 puestas con 3 sprays diarios"
+      ],
+      "pros": [
+        "Acabado de grabado muy preciso imposible de confundir con pegatinas sueltas",
+        "Alta estabilidad de fórmula si se conserva lejos del calor"
+      ],
+      "cons": [
+        "Requiere distinguir el diseño de caja reciente si el código se repite tras 8 años"
+      ],
+      "analysis": "Chanel emplea un código numérico de cuatro cifras que identifica el mes y año de fabricación en ciclos de ocho años. Si el frasco de Coco Mademoiselle lleva el código grabado con nitidez en el cristal y coincide con el relieve de la caja, puedes confirmar fácilmente cuándo salió de fábrica antes de empezar a usarlo.",
+      "queryES": "Chanel Coco Mademoiselle Eau de Parfum 100 ml",
+      "queryUS": "Chanel Coco Mademoiselle Eau de Parfum 3.4 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "donde-encontrar-batch-code",
+      "heading": "Dónde está el batch code y cómo diferenciarlo del código de barras",
+      "level": 2,
+      "paragraphs": [
+        "Muchos compradores confunden el código de barras (EAN o UPC de 12–13 dígitos) con el código de lote. El código de barras identifica el modelo y tamaño del perfume para el escáner de la tienda, por lo que es idéntico en millones de frascos.",
+        "El batch code, en cambio, suele tener entre 3 y 8 caracteres (por ejemplo `38X401` o `4C02`) y aparece impreso con tinta o grabado en relieve en la base de la caja exterior y repetido exactamente igual en la pegatina o el cristal del fondo del frasco."
+      ],
+      "bullets": [
+        "En la caja: busca en la solapa inferior junto al símbolo de reciclaje o PAO (36M).",
+        "En el frasco: revisa la etiqueta trasera inferior o el grabado láser en el vidrio de la base.",
+        "En Lattafa y marcas árabes: suele venir impreso como fecha de producción (PD) y caducidad (ED) junto al lote."
+      ]
+    },
+    {
+      "id": "formatos-por-marca-perfumes",
+      "heading": "Cómo leer el código de lote según las principales casas",
+      "level": 2,
+      "paragraphs": [
+        "Cada grupo cosmético utiliza su propio sistema de codificación. Conocer la estructura básica te ayuda a detectar rápidamente si un perfume lleva años almacenado en un almacén caluroso o si es un lote reciente."
+      ],
+      "table": {
+        "caption": "Ejemplos de formato de batch code en marcas populares de perfumería",
+        "headers": [
+          "Grupo / Marca",
+          "Formato habitual",
+          "Dónde se ubica",
+          "Qué indica"
+        ],
+        "rows": [
+          [
+            "Dior / Givenchy (LVMH)",
+            "4 caracteres (ej. 4A01)",
+            "Grabado en vidrio y caja",
+            "Año (primer dígito) y mes (letra)"
+          ],
+          [
+            "Chanel",
+            "4 dígitos (ej. 9201)",
+            "Grabado trasero / base caja",
+            "Fecha de producción (ciclo de 8 años)"
+          ],
+          [
+            "Armani / YSL / Prada (L'Oréal)",
+            "6 caracteres (ej. 38Y201)",
+            "Impreso en etiqueta y caja",
+            "Fábrica, año (letra) y mes"
+          ],
+          [
+            "Versace / Carolina Herrera / Puig",
+            "4 a 6 dígitos o alfanumérico",
+            "Base de caja y pegatina inferior",
+            "Año y día juliano de fabricación"
+          ],
+          [
+            "Lattafa / Armaf / Al Haramain",
+            "Lote + fechas PD/ED impresas",
+            "Base de la caja con holograma",
+            "Mes/año exacto de envasado y uso"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-confirma-y-que-no-confirma",
+      "heading": "Qué confirma realmente el batch code (y por qué no prueba autenticidad)",
+      "level": 2,
+      "paragraphs": [
+        "El código de lote confirma cuándo se fabricó esa tirada y sirve para verificar coherencia entre la caja y el frasco. Si ambos números no coinciden, es señal clara de manipulación, caja cambiada o falsificación.",
+        "Sin embargo, que una calculadora en línea reconozca un código como válido no demuestra que el perfume sea original: las copias actuales copian lotes reales de frascos auténticos. Evalúa siempre la calidad del atomizador, el grosor del vidrio, el olor tras 15 minutos y la reputación del vendedor."
+      ],
+      "callout": {
+        "label": "No confundas fecha de fabricación con caducidad",
+        "text": "Un perfume cerrado y bien guardado en oscuridad se conserva intacto durante 5 a 10 años o más. El símbolo 36M (36 meses) es solo una referencia legal tras abrirlo."
+      }
+    },
+    {
+      "id": "cuando-caduca-realmente-perfume",
+      "heading": "Cuándo empieza a degradarse de verdad un frasco",
+      "level": 2,
+      "paragraphs": [
+        "Un batch code de hace dos o tres años no significa que el perfume esté pasado; de hecho, muchos coleccionistas prefieren lotes con un par de años porque las resinas han madurado mejor. El verdadero enemigo de un frasco es el calor del cuarto de baño y la luz solar directa.",
+        "Solo debes preocuparte si un perfume muy cítrico huele a vinagre o disolvente plano desde el primer segundo, señal de oxidación avanzada por mala conservación."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si el código de la caja no coincide con el del frasco es falso?",
+      "answer": "En perfumes nuevos sellados de fábrica deben coincidir exactamente. Una discrepancia indica caja intercambiada, producto reembalado o posible falsificación."
+    },
+    {
+      "question": "¿Por qué algunas marcas repiten el mismo código cada 8 o 10 años?",
+      "answer": "Porque sistemas cortos de 4 caracteres como los de Chanel o LVMH reciclan la secuencia numérica o alfabética cada década. Las calculadoras muestran la fecha más reciente."
+    },
+    {
+      "question": "¿Un perfume fabricado hace 3 años dura menos en piel?",
+      "answer": "No, si ha estado cerrado y lejos del calor y la luz solar. El alcohol actúa como conservante natural y protege las moléculas aromáticas durante años."
+    },
+    {
+      "question": "¿Es normal que el código de lote venga raspado en algunas tiendas?",
+      "answer": "Ocurre en distribuidores de mercado gris que borran el código para ocultar el canal mayorista de origen, aunque por seguridad siempre conviene comprar en vendedores donde el lote venga intacto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-atomizadores-perfume-recargables-viaje",
+    "mejores-organizadores-perfumes-tocador-amazon",
+    "travalo-classic-hd-atomizador-recargable-viaje-analisis",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

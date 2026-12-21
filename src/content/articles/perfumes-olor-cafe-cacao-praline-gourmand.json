@@ -1,0 +1,255 @@
+{
+  "id": 127,
+  "slug": "perfumes-olor-cafe-cacao-praline-gourmand",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "concentraciones-familias-olfativas-y-lujo",
+  "title": "Perfumes con Olor a Café, Cacao y Praliné Más Duraderos",
+  "metaDescription": "Selección gourmand intensa para amantes del café tostado, chocolate y praliné con excelente rendimiento en clima fresco. Precios en Amazon.",
+  "primaryKeyword": "perfumes olor cafe cacao praline",
+  "secondaryKeywords": [
+    "perfumes olor cafe cacao praline precio",
+    "perfumes olor cafe cacao praline duracion",
+    "perfumes olor cafe cacao praline amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en perfumes olor cafe cacao praline con modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Yves Saint Laurent Black Opium",
+    "Lattafa Khamrah Qahwa",
+    "Carolina Herrera Good Girl",
+    "Al-Rehab Choco Musk"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "EDP / Aceite / Extrait",
+    "olfactoryFamily": "Gourmand Oriental Amaderada",
+    "longevityHours": "8 a 14 horas en piel",
+    "spraysRecommended": "2 a 4 pulverizaciones",
+    "bestSeason": "Otoño e Invierno"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1559,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los perfumes con olor a café, cacao y praliné figuran entre los de mayor fijación de la perfumería porque sus notas base (vainillina, haba tonka, benjuí y resinas) tienen baja volatilidad y superan las 8 a 12 horas en piel. Lattafa Khamrah Qahwa lidera en rendimiento y café especiado, YSL Black Opium y CH Good Girl destacan en perfil nocturno femenino y Al-Rehab Choco Musk ofrece cacao puro a precio mínimo.",
+  "comparisonTable": {
+    "caption": "Comparativa de duración, notas protagonistas y sprays por frasco en perfumes gourmand",
+    "headers": [
+      "Perfume",
+      "Nota protagonista",
+      "Duración en piel",
+      "Sprays / frasco aprox.",
+      "Público ideal"
+    ],
+    "rows": [
+      [
+        "Lattafa Khamrah Qahwa",
+        "Café arábica y praliné",
+        "11 a 14 horas",
+        "1.000 sprays (100 ml)",
+        "Unisex; noches frías e invierno"
+      ],
+      [
+        "YSL Black Opium EDP",
+        "Café negro y vainilla",
+        "7 a 9 horas",
+        "900 sprays (90 ml)",
+        "Femenino; citas y salidas nocturnas"
+      ],
+      [
+        "Carolina Herrera Good Girl",
+        "Cacao, haba tonka y café",
+        "8 a 10 horas",
+        "800 sprays (80 ml)",
+        "Femenino; eventos y otoño-invierno"
+      ],
+      [
+        "Al-Rehab Choco Musk EDP",
+        "Cacao con leche y vainilla",
+        "7 a 9 horas",
+        "500 sprays (50 ml)",
+        "Unisex; layering y presupuesto bajo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lattafa Khamrah Qahwa",
+      "badge": "Máxima Duración",
+      "bestFor": "Amantes del café tostado especiado con praliné y rendimiento extremo de más de 11 horas",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml",
+      "longevity": "11 a 14 horas",
+      "priceRange": "30 € – 42 €",
+      "keySpecs": [
+        "Notas: cardamomo, jengibre, canela, café arábica, praliné, dátiles, vainilla y haba tonka",
+        "Frasco de 100 ml (~1.000 pulverizaciones)",
+        "Menos empalagoso que el Khamrah original gracias al amargor del café"
+      ],
+      "pros": [
+        "Fijación sobresaliente de 11 a 14 horas en piel y días en abrigos",
+        "Solo requiere 2 o 3 sprays para proyectar una estela cálida",
+        "Costo por puesta inferior a 0,12 €"
+      ],
+      "cons": [
+        "Demasiado intenso para primavera cálida o verano",
+        "El acorde inicial de cardamomo y café es muy potente en los primeros 15 minutos"
+      ],
+      "analysis": "Lattafa Khamrah Qahwa añade una inyección realista de café arábica tostado y cardamomo sobre la base dulce de praliné, dátiles y vainilla del Khamrah original. Ese matiz amargo y aromático equilibra el dulzor del praliné y lo vuelve perfectamente unisex. Con solo 2 o 3 sprays supera las 11 horas reales en piel, convirtiendo el frasco de 100 ml en una compra de altísimo rendimiento para todo el otoño e invierno.",
+      "queryES": "Lattafa Khamrah Qahwa 100 ml",
+      "queryUS": "Lattafa Khamrah Qahwa 3.4 oz"
+    },
+    {
+      "name": "Yves Saint Laurent Black Opium Eau de Parfum",
+      "badge": "Clásico Nocturno",
+      "bestFor": "Citas y noches de fiesta buscando un equilibrio adictivo entre café dulce, flores blancas y vainilla",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 90 ml",
+      "longevity": "7 a 9 horas",
+      "priceRange": "75 € – 110 €",
+      "keySpecs": [
+        "Notas: pera, pimienta rosa, flor de azahar, café negro, jazmín y vainilla",
+        "Frasco de 90 ml (~900 pulverizaciones reales)",
+        "Equilibrio entre frescor frutal inicial y fondo cremoso de café avainillado"
+      ],
+      "pros": [
+        "Aroma muy reconocible y atractivo con gran aceptación social",
+        "Proyección moderada-alta sin resultar abrumadora en restaurantes o bares",
+        "Buena fijación en cabello y bufandas"
+      ],
+      "cons": [
+        "La nota de café se suaviza hacia la vainilla a partir de la tercera hora",
+        "Precio por mililitro superior al de alternativas árabes"
+      ],
+      "analysis": "YSL Black Opium EDP es el referente moderno de los perfumes femeninos con nota de café. Abre con pera jugosa y pimienta rosa antes de revelar un acorde de café negro dulce suavizado por jazmín y vainilla cremosa. Aunque su café no es tan tostado y seco como el de un perfume nicho, ofrece entre 7 y 9 horas de duración fiable en piel con 3 o 4 sprays. El formato de 90 ml reduce notablemente el costo por aplicación frente al de 30 o 50 ml.",
+      "queryES": "Yves Saint Laurent Black Opium 90 ml",
+      "queryUS": "Yves Saint Laurent Black Opium 3.0 oz"
+    },
+    {
+      "name": "Carolina Herrera Good Girl Eau de Parfum",
+      "badge": "Cacao y Tonka",
+      "bestFor": "Eventos formales y cenas donde buscas cacao empolvado, almendra y nardos elegantes",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 80 ml",
+      "longevity": "8 a 10 horas",
+      "priceRange": "80 € – 115 €",
+      "keySpecs": [
+        "Notas: almendra, café, nardos, jazmín sambac, haba tonka, cacao y praliné",
+        "Frasco de 80 ml (~800 sprays reales)",
+        "Secado cálido y ligeramente oscuro de cacao y haba tonka"
+      ],
+      "pros": [
+        "Excelente duración de 8 a 10 horas con 3 pulverizaciones",
+        "Transición elegante desde flores blancas hasta cacao tostado",
+        "Funciona tanto en citas como en eventos nocturnos formales"
+      ],
+      "cons": [
+        "El frasco en forma de tacón resulta aparatoso para viajar",
+        "Puede sentirse denso en climas húmedos de verano"
+      ],
+      "analysis": "Carolina Herrera Good Girl combina dos caras opuestas con gran eficacia: una salida luminosa de almendra y nardos cremosos que descansa sobre un fondo profundo de cacao, haba tonka, praliné y madera de cachemira. Ese anclaje gourmand le permite mantenerse activo en piel entre 8 y 10 horas sin flaquear. Usando 3 sprays por puesta, el frasco de 80 ml supera las 260 aplicaciones.",
+      "queryES": "Carolina Herrera Good Girl 80 ml",
+      "queryUS": "Carolina Herrera Good Girl 2.7 oz"
+    },
+    {
+      "name": "Al-Rehab Choco Musk Eau de Parfum",
+      "badge": "Mejor Precio",
+      "bestFor": "Amantes del chocolate con leche puro y quienes desean hacer layering con otros perfumes",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml",
+      "longevity": "7 a 9 horas",
+      "priceRange": "12 € – 18 €",
+      "keySpecs": [
+        "Notas: chocolate con leche, vainilla, canela, almizcle blanco y sándalo",
+        "Frasco de 50 ml (~500 pulverizaciones reales)",
+        "Aroma directo a galleta de cacao y crema de avellanas sin notas florales"
+      ],
+      "pros": [
+        "Precio imbatible por debajo de 18 € con duración sorprendente",
+        "Ideal para combinar (layering) bajo perfumes de café o tabaco",
+        "No requiere cuidados especiales para uso diario casual"
+      ],
+      "cons": [
+        "Evolución completamente lineal de principio a fin",
+        "Salida alcohólica en los primeros 30 segundos"
+      ],
+      "analysis": "Al-Rehab Choco Musk en formato Eau de Parfum de 50 ml es el secreto mejor guardado para quienes buscan olor literal a cacao dulce y vainilla sin gastar 100 €. No tiene complejidad floral ni maderas sofisticadas: huele directamente a chocolate caliente y galleta recién horneada durante 7 a 9 horas. Además, funciona de maravilla como base para potenciar el cacao en otros perfumes gourmand.",
+      "queryES": "Al-Rehab Choco Musk 50 ml",
+      "queryUS": "Al-Rehab Choco Musk 1.7 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-duran-mas-notas-gourmand",
+      "heading": "Por qué los perfumes de café, cacao y praliné fijan más horas",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los cítricos volátiles como el limón o la bergamota —cuyas moléculas ligeras se evaporan en menos de 45 minutos—, los acordes gourmand de café tostado, cacao y praliné se construyen con moléculas pesadas de bajo índice de evaporación. Compuestos como la vainillina, la cumarina (haba tonka), las pirazinas del café y el benjuí permanecen adheridos a la capa lipídica de la piel durante toda la jornada.",
+        "Esto se traduce en un ahorro directo: mientras una colonia fresca pide 6 sprays y reaplicación al mediodía, un buen perfume gourmand rinde entre 8 y 14 horas con apenas 2 o 3 pulverizaciones."
+      ],
+      "bullets": [
+        "Notas de café tostado: aportan amargor aromático que evita que el perfume resulte infantil.",
+        "Cacao y haba tonka: añaden textura empolvada, cálida y muy persistente en ropa.",
+        "Praliné y vainilla: actúan como puente dulce que prolonga la estela en climas fríos."
+      ]
+    },
+    {
+      "id": "como-combinar-gourmand-sin-empalagar",
+      "heading": "Cómo aplicar perfumes dulces de café y cacao sin saturar",
+      "level": 2,
+      "paragraphs": [
+        "El error más común con las fragancias gourmand es aplicarlas cerca de la nariz en días templados. La combinación de calor corporal y notas densas de praliné puede provocar fatiga olfativa rápida en quien lo lleva y resultar invasiva en ascensores o restaurantes.",
+        "La técnica óptima consiste en aplicar 1 spray en la nuca (debajo del cabello o el cuello de la camisa), 1 en el pecho bajo la ropa y, si hace frío, 1 en la parte interna del abrigo o muñeca. Así percibirás ráfagas cálidas de café y cacao al moverte sin saturar tu olfato."
+      ],
+      "callout": {
+        "label": "Precaución con prendas claras",
+        "text": "Los perfumes ricos en vainillina y cacao suelen tener tonos dorados o ambarados que pueden amarillear cuellos blancos tras varias horas. Aplica siempre sobre la piel y deja secar 20 segundos antes de vestirte."
+      }
+    },
+    {
+      "id": "layering-cafe-y-cacao-para-personalizar",
+      "heading": "Layering práctico: cómo potenciar la nota de café o chocolate",
+      "level": 2,
+      "paragraphs": [
+        "Si un perfume como Black Opium te parece demasiado avainillado o quieres darle un giro más chocolatero a un perfume amaderado seco, el layering con un aceite o EDP económico como Al-Rehab Choco Musk funciona de maravilla. Aplica primero 1 o 2 sprays de Choco Musk en el pecho y, tras esperar dos minutos, pulveriza encima tu fragancia principal. Obtendrás un acorde personalizado de cacao cremoso con mucha mayor profundidad y duración."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: qué perfume gourmand elegir según tu estilo",
+    "paragraphs": [
+      "Si buscas potencia bruta, carácter unisex y un café arábica especiado que aguante todo el invierno por poco dinero, Lattafa Khamrah Qahwa es el ganador indiscutible de la selección.",
+      "Para un perfil femenino nocturno más floral y sofisticado, elige YSL Black Opium si prefieres café avainillado dulce o Carolina Herrera Good Girl si te atrae más el cacao empolvado con nardos y haba tonka. Y si solo quieres experimentar o hacer layering por menos de 18 €, Al-Rehab Choco Musk cumple sin rival."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el perfume con olor a café que más dura en piel?",
+      "answer": "Lattafa Khamrah Qahwa destaca con 11 a 14 horas reales en piel gracias a su alta concentración de especias, praliné, haba tonka y resinas."
+    },
+    {
+      "question": "¿Se pueden usar perfumes de cacao y praliné en verano?",
+      "answer": "Solo en noches frescas con 1 o 2 sprays muy medidos. Con temperaturas superiores a 26 °C, el dulzor denso del praliné y la vainilla tiende a volverse pesado y agobiante."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Lattafa Khamrah normal y Khamrah Qahwa?",
+      "answer": "Khamrah Qahwa mantiene la base dulce de dátiles, canela y praliné del original, pero añade cardamomo y una nota marcada de café tostado que recorta el dulzor y lo hace más equilibrado."
+    },
+    {
+      "question": "¿Al-Rehab Choco Musk huele más en versión aceite roll-on o en spray EDP?",
+      "answer": "El aceite roll-on de 6 ml queda más pegado a la piel con gran duración, mientras que el spray EDP de 50 ml proyecta mejor a distancia y resulta más cómodo para combinar sobre ropa o con otros perfumes."
+    }
+  ],
+  "relatedSlugs": [
+    "perfumes-elixir-extrait-mayor-concentracion-amazon",
+    "mejores-perfumes-unisex-calidad-precio",
+    "mejores-perfumes-lujo-alta-gama-amazon",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "id": 42,
+  "slug": "cuanto-dura-un-perfume-de-100-ml-uso-diario",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rendimiento-pulverizaciones-y-calculadora",
+  "title": "¿Cuánto Dura un Perfume de 100 ml Usándolo Todos los Días?",
+  "metaDescription": "Cálculo práctico por rutina (2, 4, 6 y 8 sprays diarios) para saber exactamente cuántos meses aguanta un frasco de 100 ml. Guía práctica en español.",
+  "primaryKeyword": "cuanto dura un perfume de 100 ml",
+  "secondaryKeywords": [
+    "cuanto dura un perfume de 100 ml precio",
+    "cuanto dura un perfume de 100 ml duracion",
+    "cuanto dura un perfume de 100 ml amazon"
+  ],
+  "searchIntentSummary": "Intención informativa práctica resolviendo cuanto dura un perfume de 100 ml con datos técnicos y cálculo de rendimiento.",
+  "amazonBrandsModels": [
+    "Dior Sauvage EDP 100 ml",
+    "Lattafa Khamrah 100 ml"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "Estándar 100 ml (3.4 oz)",
+    "olfactoryFamily": "Cálculo de Duración del Frasco",
+    "longevityHours": "4 a 16 meses según sprays/día",
+    "spraysRecommended": "2 a 6 sprays diarios",
+    "bestSeason": "Todo el año"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "5 min de lectura",
+  "wordCount": 1008,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un perfume de 100 ml contiene alrededor de 1.000 pulverizaciones reales (0,10 ml por spray). Si lo usas todos los días sin fallar, dura unos 16,5 meses aplicando 2 sprays diarios, 11 meses con 3 sprays, 8 meses con 4 sprays, 5,5 meses con 6 sprays y apenas 4 meses con 8 sprays diarios.",
+  "products": [
+    {
+      "name": "Dior Sauvage Eau de Parfum 100 ml",
+      "badge": "Alto Rendimiento Diario",
+      "bestFor": "Quienes usan un solo frasco de 100 ml todo el año con 3 sprays diarios (~11 meses)",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml (~950–1.000 sprays)",
+      "longevity": "8 a 10 horas en piel",
+      "priceRange": "105 € – 135 €",
+      "keySpecs": [
+        "Alta fijación que evita tener que reaplicar a mediodía",
+        "Atomizador presurizado consistente",
+        "Cubre ~315 a 330 días con 3 pulverizaciones diarias"
+      ],
+      "pros": [
+        "No requiere dosis altas para rendir toda la jornada",
+        "Disponible en recarga oficial para ahorrar en el segundo frasco"
+      ],
+      "cons": [
+        "El atomizador presurizado dispara un poco más de caudal si se pulsa a fondo"
+      ],
+      "analysis": "Al analizar cuánto dura un frasco de 100 ml, la potencia del perfume es clave. Con Dior Sauvage EDP bastan 3 sprays por la mañana sin reaplicar por la tarde, estirando el frasco cerca de un año completo.",
+      "queryES": "Dior Sauvage Eau de Parfum 100 ml",
+      "queryUS": "Dior Sauvage Eau de Parfum 3.4 oz"
+    },
+    {
+      "name": "Lattafa Khamrah Eau de Parfum 100 ml",
+      "badge": "Máximo Ahorro",
+      "bestFor": "Amantes de perfumes dulces especiados que buscan más de un año de uso por menos de 35 €",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml (~1.000 sprays)",
+      "longevity": "10 a 12 horas en piel",
+      "priceRange": "26 € – 38 €",
+      "keySpecs": [
+        "Notas: canela, nuez moscada, dátiles, praliné, vainilla y haba tonka",
+        "Con 2 o 3 sprays rinde entre 333 y 500 días",
+        "Costo inferior a 0,10 € por día de uso"
+      ],
+      "pros": [
+        "Proyección potente que impide sobreaplicar",
+        "Relación mililitro-precio imbatible"
+      ],
+      "cons": [
+        "Perfil dulce muy orientado a otoño, invierno y noches"
+      ],
+      "analysis": "Lattafa Khamrah de 100 ml demuestra cómo una fórmula densa multiplica la duración física del frasco: al necesitar solo 2 o 3 sprays por puesta, supera con facilidad los 12 meses de uso efectivo por unos 30 €.",
+      "queryES": "Lattafa Khamrah 100 ml",
+      "queryUS": "Lattafa Khamrah 3.4 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-duracion-100ml-por-rutina",
+      "heading": "Tabla exacta: cuántos meses dura un frasco de 100 ml según tus sprays diarios",
+      "level": 2,
+      "paragraphs": [
+        "Partiendo del estándar medio de la industria (1.000 sprays útiles por cada 100 ml, descontando el pequeño resto inaccesible del fondo), esta tabla muestra la duración exacta en días y meses si te perfumas los 7 días de la semana o solo 5 días laborales."
+      ],
+      "table": {
+        "caption": "Duración estimada de un frasco de 100 ml (~1.000 sprays) según rutina diaria",
+        "headers": [
+          "Rutina diaria",
+          "Consumo semanal",
+          "Días totales (uso 7 días)",
+          "Meses (uso diario)",
+          "Meses (solo 5 días/sem)"
+        ],
+        "rows": [
+          [
+            "2 sprays/día (Parfum/Elixir)",
+            "14 sprays",
+            "500 días",
+            "~16,5 meses",
+            "~23 meses"
+          ],
+          [
+            "3 sprays/día (EDP equilibrado)",
+            "21 sprays",
+            "333 días",
+            "~11 meses",
+            "~15 meses"
+          ],
+          [
+            "4 sprays/día (Estándar diario)",
+            "28 sprays",
+            "250 días",
+            "~8,2 meses",
+            "~11,5 meses"
+          ],
+          [
+            "6 sprays/día (EDT fresco + retoque)",
+            "42 sprays",
+            "166 días",
+            "~5,5 meses",
+            "~7,5 meses"
+          ],
+          [
+            "8 sprays/día (Agua fresca / colonia)",
+            "56 sprays",
+            "125 días",
+            "~4,1 meses",
+            "~5,7 meses"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "factores-cambian-el-calculo",
+      "heading": "Por qué dos frascos de 100 ml pueden vaciarse a distinta velocidad",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la etiqueta indique 100 ml en ambos envases, la duración en el tocador varía hasta un 25 % dependiendo de tres factores técnicos del propio frasco y de tu rutina."
+      ],
+      "bullets": [
+        "Caudal del atomizador: las válvulas presurizadas anchas liberan 0,12 ml por clic (~830 sprays/100 ml), mientras que los atomizadores finos entregan 0,08 ml (~1.250 sprays/100 ml).",
+        "Reaplicación a mediodía: si usas un cítrico que pide otros 3 sprays a las cuatro de la tarde, consumes el frasco el doble de rápido.",
+        "Rotación de armario: si alternas tres perfumes distintos durante la semana, un frasco de 100 ml puede acompañarte entre 2 y 3 años."
+      ]
+    },
+    {
+      "id": "como-medir-tu-consumo-real",
+      "heading": "Cómo calcular el costo real por mes de tu perfume de 100 ml",
+      "level": 2,
+      "paragraphs": [
+        "Dividir el precio de la botella entre los meses reales de uso cambia por completo la perspectiva de compra. Un perfume de 110 € que dura 11 meses con 3 sprays diarios cuesta exactamente 10 € al mes (unos 0,33 € por jornada).",
+        "En cambio, una colonia económica de 35 € que exige 8 sprays al día para sentirse presente se termina en 4 meses, costando casi 9 € al mes. Evaluar la fijación antes de comprar ahorra dinero a medio plazo."
+      ],
+      "callout": {
+        "label": "El resto que no sale del tubo",
+        "text": "Cuando el atomizador empieza a fallar, suelen quedar entre 2 y 3 ml en el fondo del frasco que el tubo plástico no alcanza. Inclinar ligeramente la botella hacia la esquina donde apoya la cánula permite aprovechar las últimas 15 a 20 pulverizaciones."
+      }
+    },
+    {
+      "id": "cuando-elegir-100-ml-frente-a-50-o-200",
+      "heading": "Cuándo te conviene comprar 100 ml en lugar de 50 ml o 200 ml",
+      "level": 2,
+      "paragraphs": [
+        "El tamaño de 100 ml es el punto de equilibrio perfecto si tienes entre uno y tres perfumes de uso frecuente, ya que cuesta apenas un 20–30 % más que el de 50 ml pero trae el doble de líquido. Reserva los 50 ml para aromas muy dulces o nocturnos que usas un par de veces al mes, y da el salto a 200 ml solo cuando hayas terminado al menos un frasco entero de 100 ml de tu perfume favorito."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto dura un perfume de 100 ml si lo uso 4 veces al día?",
+      "answer": "Aplicando 4 sprays diarios todos los días de la semana, un frasco de 100 ml (~1.000 sprays) dura exactamente unos 250 días, es decir, algo más de 8 meses."
+    },
+    {
+      "question": "¿Cuántos meses dura un perfume de 100 ml si solo lo uso entre semana para trabajar?",
+      "answer": "Usando 4 sprays de lunes a viernes (~20 sprays semanales), los 1.000 sprays cubren unas 50 semanas completas, prácticamente 11 meses y medio."
+    },
+    {
+      "question": "¿Un frasco de 100 ml pierde olor antes de que se acabe?",
+      "answer": "No, si lo guardas en un armario oscuro a temperatura estable. Su vida útil abierto supera los 3 a 6 años, mucho más que los 8 a 12 meses que tarda en gastarse con uso diario."
+    },
+    {
+      "question": "¿Se puede llevar un perfume de 100 ml en el equipaje de mano del avión?",
+      "answer": "Sí. La normativa internacional permite envases de líquidos de hasta 100 ml (3.4 fl oz) dentro de la bolsa transparente de un litro en cabina."
+    }
+  ],
+  "relatedSlugs": [
+    "perfumes-formato-200-ml-mejor-rendimiento-ahorro",
+    "mejores-sets-estuches-regalo-perfumes-amazon",
+    "perfumes-recargables-refill-oficiales-ahorro",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

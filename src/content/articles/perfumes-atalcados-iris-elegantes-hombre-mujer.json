@@ -1,0 +1,288 @@
+{
+  "id": 141,
+  "slug": "perfumes-atalcados-iris-elegantes-hombre-mujer",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "concentraciones-familias-olfativas-y-lujo",
+  "title": "Mejores Perfumes Atalcados con Nota de Iris (Hombre y Mujer)",
+  "metaDescription": "Por qué la manteca de iris aporta una elegancia cremosa única y qué perfumes destacan por su fijación aterciopelada. Precios en Amazon.",
+  "primaryKeyword": "perfumes atalcados iris elegantes",
+  "secondaryKeywords": [
+    "perfumes atalcados iris elegantes precio",
+    "perfumes atalcados iris elegantes duracion",
+    "perfumes atalcados iris elegantes amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en perfumes atalcados iris elegantes con modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Dior Homme Intense",
+    "Prada L'Homme",
+    "Givenchy Gentleman Reserve Privée",
+    "Narciso Rodriguez Poudrée"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "Eau de Parfum",
+    "olfactoryFamily": "Floral Amaderada Atalcada (Iris)",
+    "longevityHours": "7 a 12 horas en piel",
+    "spraysRecommended": "3 a 4 pulverizaciones",
+    "bestSeason": "Otoño, Invierno y Primavera"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "readTime": "7 min de lectura",
+  "wordCount": 1417,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores perfumes atalcados con nota de iris combinan elegancia cremosa y gran fijación en piel gracias a la manteca de iris (orris) y sus iononas de evaporación lenta. Dior Homme Intense lidera en sofisticación nocturna, Prada L'Homme domina el entorno de oficina limpio, Givenchy Gentleman Reserve Privée añade whisky y castaña, y Narciso Rodriguez Poudrée destaca como atalcado femenino aterciopelado.",
+  "comparisonTable": {
+    "caption": "Comparativa de duración, perfil de iris y ocasiones de uso en Amazon",
+    "headers": [
+      "Perfume",
+      "Tipo de iris",
+      "Duración en piel",
+      "Sprays / frasco aprox.",
+      "Mejor ocasión"
+    ],
+    "rows": [
+      [
+        "Dior Homme Intense",
+        "Iris ceroso amaderado",
+        "9 a 12 horas",
+        "1.000 sprays (100 ml)",
+        "Eventos formales, noches y frío"
+      ],
+      [
+        "Prada L'Homme EDT",
+        "Iris limpio jabonoso",
+        "7 a 8 horas",
+        "1.000 sprays (100 ml)",
+        "Oficina, camisas y uso diario"
+      ],
+      [
+        "Givenchy Gentleman Reserve Privée",
+        "Iris cálido con whisky",
+        "9 a 11 horas",
+        "1.000 sprays (100 ml)",
+        "Otoño, invierno y citas nocturnas"
+      ],
+      [
+        "Narciso Rodriguez Poudrée",
+        "Iris y almizcle empolvado",
+        "7 a 9 horas",
+        "900 sprays (90 ml)",
+        "Elegancia femenina todo el año"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Dior Homme Intense",
+      "badge": "Referente Absoluto",
+      "bestFor": "Eventos formales, traje y noches frescas buscando máxima distinción masculina",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 100 ml / 150 ml",
+      "longevity": "9 a 12 horas",
+      "priceRange": "105 € – 145 €",
+      "keySpecs": [
+        "Notas: lavanda, iris toscano, semilla de ambreta, pera, cedro de Virginia y vetiver",
+        "Textura cremosa tipo labial elegante con secado amaderado seco",
+        "~1.000 sprays en 100 ml (~333 aplicaciones con 3 sprays)"
+      ],
+      "pros": [
+        "Uno de los perfumes de diseñador más elogiados por su calidad de nicho",
+        "Fijación sólida de 9 a 12 horas con apenas 3 pulverizaciones"
+      ],
+      "cons": [
+        "Demasiado formal y denso para días muy calurosos o ropa deportiva"
+      ],
+      "analysis": "Dior Homme Intense es el estándar de oro del iris en perfumería masculina. La manteca de iris toscano se combina con semilla de ambreta ligeramente almizclada, lavanda limpia y un fondo seco de cedro y vetiver. Lejos de oler a talco antiguo, proyecta una elegancia aterciopelada moderna durante 9 a 12 horas en piel. Con 3 sprays por puesta, el frasco de 100 ml supera las 330 aplicaciones.",
+      "queryES": "Dior Homme Intense 100 ml",
+      "queryUS": "Dior Homme Intense 3.4 oz"
+    },
+    {
+      "name": "Prada L'Homme",
+      "badge": "Mejor Para Oficina",
+      "bestFor": "Entornos laborales, camisas blancas recién planchadas y uso diario limpio",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "50 ml / 100 ml / 150 ml",
+      "longevity": "7 a 8 horas",
+      "priceRange": "75 € – 110 €",
+      "keySpecs": [
+        "Notas: neroli, pimienta negra, iris, violeta, geranio, ámbar y cedro",
+        "Sensación pulcra de jabón de lujo sin aristas agresivas",
+        "~1.000 sprays en 100 ml (~250 puestas con 4 sprays)"
+      ],
+      "pros": [
+        "Imposible molestar a nadie en reuniones o espacios cerrados",
+        "Rinde 7 a 8 horas reales pese a ser Eau de Toilette",
+        "Funciona en las cuatro estaciones del año"
+      ],
+      "cons": [
+        "Proyección moderada enfocada en limpieza cercana más que en estela llamativa"
+      ],
+      "analysis": "Si quieres incorporar la nota de iris a tu rutina diaria de trabajo sin la densidad nocturna de Dior Homme Intense, Prada L'Homme es la elección exacta. Mezcla neroli fresco, iris empolvado, violeta y un fondo limpio de cedro y ámbar suave que recuerda a una camisa recién planchada. Aguanta sin problemas toda la jornada laboral con 4 sprays diarios.",
+      "queryES": "Prada L'Homme Eau de Toilette 100 ml",
+      "queryUS": "Prada L'Homme Eau de Toilette 3.4 oz"
+    },
+    {
+      "name": "Givenchy Gentleman Reserve Privée",
+      "badge": "Iris Nocturno Cálido",
+      "bestFor": "Noches de otoño e invierno combinando iris atalcado con notas de whisky y castaña",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "60 ml / 100 ml",
+      "longevity": "9 a 11 horas",
+      "priceRange": "85 € – 120 €",
+      "keySpecs": [
+        "Notas: bergamota, iris, castaña tostada, whisky escocés, maderas y ámbar",
+        "Equilibrio logrado entre elegancia empolvada y calidez licorosa",
+        "~1.000 sprays en 100 ml (~333 puestas con 3 sprays)"
+      ],
+      "pros": [
+        "Más cálido y fácil de gustar en citas que el iris seco tradicional",
+        "Excelente fijación de 9 a 11 horas en piel y abrigos"
+      ],
+      "cons": [
+        "Orientado claramente a climas frescos y nocturnos"
+      ],
+      "analysis": "Givenchy Gentleman Reserve Privée toma el iris elegante característico de la línea Gentleman y lo envuelve en un acorde realista de whisky, castaña tostada y maderas ambaradas. El resultado es menos ceroso que Dior Homme Intense y más acogedor para cenas, bares o salidas invernales. Tres sprays bastan para proyectar con clase durante toda la noche.",
+      "queryES": "Givenchy Gentleman Reserve Privee 100 ml",
+      "queryUS": "Givenchy Gentleman Reserve Privee 3.4 oz"
+    },
+    {
+      "name": "Narciso Rodriguez Poudrée",
+      "badge": "Mejor Femenino",
+      "bestFor": "Mujeres que buscan un perfume empolvado, cremoso y envolvente con almizcle blanco",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 90 ml",
+      "longevity": "7 a 9 horas",
+      "priceRange": "75 € – 110 €",
+      "keySpecs": [
+        "Notas: rosa búlgara, jazmín, flor de azahar, almizcle atalcado, cedro y cumarina",
+        "Frasco de 90 ml (~900 pulverizaciones)",
+        "~300 puestas aplicando 3 sprays en cuello y muñecas"
+      ],
+      "pros": [
+        "Textura aterciopelada segunda piel muy femenina y sofisticada",
+        "Fijación estable de 7 a 9 horas sin resultar estridente"
+      ],
+      "cons": [
+        "El corazón de almizcle intenso puede sentirse denso si se aplica en exceso con calor"
+      ],
+      "analysis": "Narciso Rodriguez Poudrée captura a la perfección la estética empolvada femenina. Aunque su protagonista oficial es el almizcle característico de la casa acompañado de rosa, jazmín y cumarina, su efecto atalcado y cremoso dialoga directamente con los mejores perfumes de iris. Se funde con la piel creando un aura limpia, cálida y muy duradera durante 7 a 9 horas.",
+      "queryES": "Narciso Rodriguez Poudree Eau de Parfum 90 ml",
+      "queryUS": "Narciso Rodriguez Poudree Eau de Parfum 3 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-es-tan-cara-manteca-iris",
+      "heading": "Por qué la manteca de iris aporta esa textura cremosa y elegante",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de la rosa o el jazmín, el aroma de iris en perfumería no se extrae de los pétalos de la flor, sino del rizoma (raíz) subterráneo de especies como Iris pallida. Tras cosecharlo, el rizoma debe secarse durante al menos tres años para desarrollar las ironas, moléculas responsables de ese olor atalcado, ligeramente terroso y mantecoso.",
+        "Ese proceso lento convierte a la manteca de iris (orris) en una de las materias primas más costosas de la paleta del perfumista y explica por qué aporta una sensación de lujo inmediato y una fijación prolongada en piel."
+      ],
+      "bullets": [
+        "Iris ceroso o cosmético: recuerda a polvos de tocador finos y cremas de alta gama (Dior Homme Intense).",
+        "Iris limpio o jabonoso: combinado con neroli y almizcle blanco evoca ropa recién lavada (Prada L'Homme).",
+        "Iris cálido o amaderado: acompañado de vainilla, castaña o cuero gana cuerpo nocturno (Reserve Privée)."
+      ]
+    },
+    {
+      "id": "tabla-costo-iris-amazon",
+      "heading": "Rendimiento en sprays y costo por aplicación",
+      "level": 2,
+      "paragraphs": [
+        "Gracias a la baja volatilidad de las iononas y almizcles que acompañan al iris, estos perfumes exigen pocas pulsaciones para rendir todo el día."
+      ],
+      "table": {
+        "caption": "Cálculo de aplicaciones totales y costo estimado por puesta en Amazon",
+        "headers": [
+          "Perfume",
+          "Formato / Sprays",
+          "Dosis recomendada",
+          "Puestas totales",
+          "Costo aprox. por puesta"
+        ],
+        "rows": [
+          [
+            "Dior Homme Intense",
+            "100 ml (~1.000)",
+            "3 sprays",
+            "333 puestas",
+            "0,32 € – 0,43 €"
+          ],
+          [
+            "Prada L'Homme EDT",
+            "100 ml (~1.000)",
+            "4 sprays",
+            "250 puestas",
+            "0,30 € – 0,44 €"
+          ],
+          [
+            "Givenchy Reserve Privée",
+            "100 ml (~1.000)",
+            "3 sprays",
+            "333 puestas",
+            "0,26 € – 0,36 €"
+          ],
+          [
+            "Narciso Rodriguez Poudrée",
+            "90 ml (~900)",
+            "3 sprays",
+            "300 puestas",
+            "0,25 € – 0,37 €"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-llevar-perfumes-atalcados",
+      "heading": "Cómo dosificar perfumes atalcados según la temperatura",
+      "level": 2,
+      "paragraphs": [
+        "Los acordes empolvados brillan cuando la piel mantiene una temperatura moderada. En invierno, 3 sprays en cuello y pecho permiten que el iris se abra de forma cremosa sin agobiar.",
+        "Si usas un iris limpio como Prada L'Homme o Poudrée en días cálidos, aplica 2 o 3 sprays bien separados —por ejemplo detrás de las orejas y en la nuca— para evitar que el aspecto atalcado se vuelva denso con la humedad."
+      ],
+      "callout": {
+        "label": "Prueba antes si no conoces la nota",
+        "text": "El iris natural tiene un matiz ligeramente cosmético en los primeros 15 minutos. Pruébalo en piel y espera media hora hasta que salga la base de madera y almizcle."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu perfume atalcado de iris ideal",
+    "paragraphs": [
+      "Si quieres un perfume masculino de diario que proyecte limpieza impecable en la oficina, Prada L'Homme es el punto de partida más seguro y fácil de llevar. Si buscas una fragancia nocturna, formal y con carácter único para traje o eventos, Dior Homme Intense sigue siendo la referencia.",
+      "Para noches frías con un giro más cálido y goloso, Givenchy Gentleman Reserve Privée equilibra el iris con castaña y whisky. Y en el terreno femenino, Narciso Rodriguez Poudrée entrega ese efecto aterciopelado y elegante que dura toda la jornada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los perfumes con iris huelen a talco de bebé o a maquillaje?",
+      "answer": "Los perfumes de iris modernos combinan la nota empolvada con maderas secas, vetiver, neroli o whisky, logrando un acabado elegante y adulto muy distinto al talco infantil."
+    },
+    {
+      "question": "¿Cuál dura más entre Dior Homme Intense y Prada L'Homme?",
+      "answer": "Dior Homme Intense dura más: alcanza de 9 a 12 horas en piel con mayor densidad, mientras que Prada L'Homme ronda las 7 u 8 horas con una estela más aireada de oficina."
+    },
+    {
+      "question": "¿Pueden usar mujeres perfumes como Dior Homme Intense o Prada L'Homme?",
+      "answer": "Sí. La nota de iris es naturalmente unisex y muchas mujeres disfrutan especialmente de Dior Homme Intense por su fondo cremoso de ambreta y maderas."
+    },
+    {
+      "question": "¿Cuál es la mejor estación para los perfumes atalcados?",
+      "answer": "Otoño, invierno y primavera son ideales. Solo los perfiles muy limpios como Prada L'Homme se adaptan bien al verano en oficinas con aire acondicionado."
+    }
+  ],
+  "relatedSlugs": [
+    "perfumes-elixir-extrait-mayor-concentracion-amazon",
+    "mejores-perfumes-unisex-calidad-precio",
+    "mejores-perfumes-lujo-alta-gama-amazon",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

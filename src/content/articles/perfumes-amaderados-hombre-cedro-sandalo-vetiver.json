@@ -1,0 +1,340 @@
+{
+  "id": 33,
+  "slug": "perfumes-amaderados-hombre-cedro-sandalo-vetiver",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "concentraciones-familias-olfativas-y-lujo",
+  "title": "Mejores Perfumes Amaderados para Hombre (Cedro y Vetiver)",
+  "metaDescription": "Fragancias masculinas estructuradas sobre maderas secas, sándalo y vetiver con gran elegancia y fijación prolongada. Precios en Amazon.",
+  "primaryKeyword": "perfumes amaderados hombre cedro sandalo vetiver",
+  "secondaryKeywords": [
+    "perfumes amaderados hombre cedro sandalo vetiver precio",
+    "perfumes amaderados hombre cedro sandalo vetiver duracion",
+    "perfumes amaderados hombre cedro sandalo vetiver amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en perfumes amaderados hombre cedro sandalo vetiver con modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Terre d'Hermès EDT",
+    "Lalique Encre Noire",
+    "Bleu de Chanel EDP",
+    "Dior Homme Intense",
+    "Montblanc Explorer"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "EDT / EDP",
+    "olfactoryFamily": "Amaderada, Terrosa y Especiada",
+    "longevityHours": "7 a 12 horas en piel",
+    "spraysRecommended": "3 a 4 pulverizaciones",
+    "bestSeason": "Todo el año (según densidad)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "9 min de lectura",
+  "wordCount": 1846,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores perfumes amaderados para hombre combinan cedro seco, vetiver terroso y sándalo cremoso para lograr entre 7 y 12 horas de fijación elegante sin empalagar. Terre d'Hermès EDT lidera en perfil mineral y cítrico, Bleu de Chanel EDP en versatilidad diaria, Dior Homme Intense en noches formales, Montblanc Explorer en oficina y Lalique Encre Noire en calidad-precio.",
+  "comparisonTable": {
+    "caption": "Comparativa de perfumes amaderados masculinos: madera dominante, fijación y rendimiento por frasco",
+    "headers": [
+      "Marca / Modelo",
+      "Concentración",
+      "Madera protagonista",
+      "Duración en piel",
+      "Sprays / frasco aprox."
+    ],
+    "rows": [
+      [
+        "Terre d'Hermès EDT",
+        "Eau de Toilette",
+        "Cedro del Atlas y vetiver",
+        "7 a 9 horas",
+        "1.000 sprays (100 ml)"
+      ],
+      [
+        "Lalique Encre Noire",
+        "Eau de Toilette",
+        "Vetiver de Haití y ciprés",
+        "7 a 9 horas",
+        "1.000 sprays (100 ml)"
+      ],
+      [
+        "Bleu de Chanel EDP",
+        "Eau de Parfum",
+        "Sándalo de Nueva Caledonia y cedro",
+        "8 a 10 horas",
+        "1.000 sprays (100 ml)"
+      ],
+      [
+        "Dior Homme Intense",
+        "Eau de Parfum",
+        "Cedro de Virginia y vetiver",
+        "10 a 12 horas",
+        "1.000 sprays (100 ml)"
+      ],
+      [
+        "Montblanc Explorer",
+        "Eau de Parfum",
+        "Pachulí, vetiver y akigalawood",
+        "7 a 8 horas",
+        "1.000 sprays (100 ml)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Terre d'Hermès Eau de Toilette",
+      "badge": "Referente Mineral",
+      "bestFor": "Hombres que buscan un amaderado seco, adulto y luminoso para oficina y entretiempo",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "50 ml / 100 ml / 200 ml",
+      "longevity": "7 a 9 horas",
+      "priceRange": "75 € – 105 €",
+      "keySpecs": [
+        "Notas: naranja amarga, pomelo, pimienta, sílex, cedro y vetiver",
+        "Atomizador equilibrado (~0,10 ml/spray, 1.000 sprays en 100 ml)",
+        "Cerca de 250 puestas con 4 pulverizaciones diarias",
+        "Disponible en formato ahorro de 200 ml y recargable"
+      ],
+      "pros": [
+        "Equilibrio magistral entre cítrico terroso y cedro seco",
+        "Proyección elegante que nunca resulta invasiva",
+        "Excelente fijación pese a ser Eau de Toilette"
+      ],
+      "cons": [
+        "Perfil serio poco orientado a público muy joven",
+        "En frío extremo pierde algo de expansión aérea"
+      ],
+      "analysis": "Terre d'Hermès Eau de Toilette es la referencia obligada cuando se habla de cedro y vetiver en perfumería masculina. Su salida de naranja y pomelo amargo dura apenas unos minutos antes de asentarse sobre un acorde mineral de pedernal, pimienta y cedro del Atlas muy seco. A diferencia de otros EDT frescos que desaparecen a las tres horas, la base de benjuí y vetiver mantiene la estela activa entre 7 y 9 horas en piel hidratada. El frasco estándar de 100 ml entrega unas 1.000 pulverizaciones reales; aplicando 3 o 4 sprays por la mañana, cubre entre 250 y 330 jornadas laborales completas.",
+      "queryES": "Terre d'Hermes Eau de Toilette 100 ml",
+      "queryUS": "Terre d'Hermes Eau de Toilette 3.3 oz"
+    },
+    {
+      "name": "Lalique Encre Noire Eau de Toilette",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Amantes del vetiver oscuro, húmedo y minimalista con presupuesto ajustado",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "100 ml",
+      "longevity": "7 a 9 horas",
+      "priceRange": "25 € – 38 €",
+      "keySpecs": [
+        "Notas: ciprés, vetiver de Bourbon, vetiver de Haití y madera de cachemira",
+        "Frasco cubo de cristal negro de 100 ml (~1.000 sprays)",
+        "Costo inferior a 0,15 € por puesta de 4 sprays",
+        "Carácter nicho a precio de diseñador económico"
+      ],
+      "pros": [
+        "Representación más pura y artística del vetiver en su rango de precio",
+        "Cero dulzor sintético o notas frutales comerciales",
+        "Rendimiento muy sólido en ropa y piel fresca"
+      ],
+      "cons": [
+        "Aroma sombrío que no gusta a todo el mundo a ciegas",
+        "Poco recomendable para días de verano muy calurosos"
+      ],
+      "analysis": "Lalique Encre Noire demuestra que una fragancia amaderada de autor no necesita costar más de cien euros. Construido prácticamente como un estudio sobre dos variedades de vetiver —uno terroso y ahumado, otro más verde y seco— arropadas por ciprés y cachemira, evoca bosque húmedo tras la lluvia. Su durabilidad sorprende: entre 7 y 9 horas en piel y más de un día completo en chaquetas de lana. Con un precio habitual por debajo de los 35 € para 100 ml (~1.000 sprays), cada aplicación de 4 pulverizaciones cuesta unos 0,12 €, convirtiéndolo en el amaderado con mejor retorno por euro en Amazon.",
+      "queryES": "Lalique Encre Noire 100 ml",
+      "queryUS": "Lalique Encre Noire 3.3 oz"
+    },
+    {
+      "name": "Bleu de Chanel Eau de Parfum",
+      "badge": "Más Versátil",
+      "bestFor": "Uso diario todo el año cuando se busca sándalo pulido y aceptación universal",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 100 ml / 150 ml",
+      "longevity": "8 a 10 horas",
+      "priceRange": "115 € – 155 €",
+      "keySpecs": [
+        "Notas: pomelo, jengibre, incienso, cedro y sándalo de Nueva Caledonia",
+        "Atomizador presurizado de abanico fino (~0,105 ml/spray)",
+        "Aproximadamente 950 sprays en el frasco de 100 ml",
+        "Proyección controlada durante 3 horas y secado cremoso"
+      ],
+      "pros": [
+        "El sándalo suaviza el cedro y aporta un acabado limpio y lujoso",
+        "Funciona igual de bien con traje que con camiseta",
+        "Atomizador excelente que reparte la bruma sin gotas"
+      ],
+      "cons": [
+        "Precio elevado y pocos descuentos en distribuidores oficiales",
+        "Perfil muy reconocido en entornos urbanos"
+      ],
+      "analysis": "Mientras otras fragancias amaderadas apuestan por la sequedad absoluta, Bleu de Chanel Eau de Parfum introduce sándalo de Nueva Caledonia para redondear el cedro y el incienso. El resultado es un amaderado aromático con salida fresca de pomelo y menta que evoluciona hacia un fondo cremoso, ligeramente ahumado y muy pulido. En piel aguanta de 8 a 10 horas sin volverse pesado en interiores climatizados. Su atomizador presurizado libera cerca de 0,105 ml por pulsación completa, por lo que el envase de 100 ml ofrece unas 950 pulverizaciones, equivalentes a más de 315 días aplicando 3 sprays diarios.",
+      "queryES": "Bleu de Chanel Eau de Parfum 100 ml",
+      "queryUS": "Bleu de Chanel Eau de Parfum 3.4 oz"
+    },
+    {
+      "name": "Dior Homme Intense",
+      "badge": "Máxima Fijación",
+      "bestFor": "Noches de otoño e invierno, cenas formales y climas fríos",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 100 ml / 150 ml",
+      "longevity": "10 a 12 horas",
+      "priceRange": "95 € – 130 €",
+      "keySpecs": [
+        "Notas: lavanda, iris polvoroso, ambreta, cedro de Virginia y vetiver",
+        "Frasco de 100 ml con ~1.000 pulverizaciones útiles",
+        "Con 2 a 3 sprays alcanza hasta 400 aplicaciones",
+        "Estela sofisticada de alta permanencia en tejidos"
+      ],
+      "pros": [
+        "Combinación icónica de iris elegante y cedro seco",
+        "Fijación sobresaliente de 10 a 12 horas reales",
+        "Requiere pocas pulverizaciones para proyectar bien"
+      ],
+      "cons": [
+        "El matiz atalcado del iris puede sorprender si esperas madera pura",
+        "Demasiado denso para verano o gimnasio"
+      ],
+      "analysis": "Dior Homme Intense lleva la base de cedro de Virginia y vetiver a un terreno nocturno de etiqueta. La nota protagonista en la apertura y el corazón es un iris mantecoso y ligeramente atalcado que, al secarse, deja paso a una madera limpia, seca y muy persistente reforzada por semilla de ambreta. Supera con facilidad las 10 horas en piel y permanece días en solapas de abrigo. Al bastar 2 o 3 sprays por salida, un frasco de 100 ml (~1.000 sprays) rinde entre 330 y 500 puestas, amortizando su precio con creces en temporada fría.",
+      "queryES": "Dior Homme Intense 100 ml",
+      "queryUS": "Dior Homme Intense 3.4 oz"
+    },
+    {
+      "name": "Montblanc Explorer",
+      "badge": "Mejor Diario Oficina",
+      "bestFor": "Uso laboral cotidiano con maderas modernas, bergamota y gran relación calidad-precio",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "60 ml / 100 ml / 200 ml",
+      "longevity": "7 a 8 horas",
+      "priceRange": "45 € – 68 €",
+      "keySpecs": [
+        "Notas: bergamota, pimienta rosa, vetiver de Haití, pachulí y akigalawood",
+        "1.000 sprays aproximados en el envase de 100 ml",
+        "Costo por uso de ~0,22 € con 4 pulverizaciones",
+        "Fácil de encontrar en formato 100 ml y 200 ml"
+      ],
+      "pros": [
+        "Aroma limpio, masculino y de aceptación inmediata",
+        "Precio muy competitivo frente a alternativas nicho similares",
+        "No satura en salas de reuniones ni transporte público"
+      ],
+      "cons": [
+        "La proyección cae tras las primeras dos horas",
+        "Base de ambroxan que puede provocar fatiga olfativa si se sobreaplica"
+      ],
+      "analysis": "Montblanc Explorer moderniza la estructura clásica de vetiver y pachulí mediante akigalawood, una fracción amaderada y especiada derivada del pachulí que aporta limpieza y empuje sin peso terroso excesivo. Abre con bergamota brillante y pimienta rosa antes de estabilizarse en un fondo amaderado seco y ligeramente cuero durante 7 a 8 horas. Es una opción muy práctica para quienes trabajan en oficina: el frasco de 100 ml aporta unas 1.000 pulverizaciones, lo que supone 250 días laborables aplicando 4 sprays diarios a un costo aproximado de 0,20 € por jornada.",
+      "queryES": "Montblanc Explorer Eau de Parfum 100 ml",
+      "queryUS": "Montblanc Explorer Eau de Parfum 3.3 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-cedro-sandalo-vetiver",
+      "heading": "Qué aporta cada madera: cedro, sándalo y vetiver en la piel",
+      "level": 2,
+      "paragraphs": [
+        "Aunque suelen agruparse bajo la etiqueta amaderada, estas tres materias primas generan sensaciones muy distintas al contacto con la piel y determinan en qué clima rinde mejor cada perfume."
+      ],
+      "bullets": [
+        "Cedro (Atlas o Virginia): seco, resinoso y afilado, recuerda a lápiz recién sacado punta o madera limpia. Aporta estructura vertical y frescor sobrio.",
+        "Sándalo (Nueva Caledonia o sintético lactónico): cremoso, cálido y envolvente. Suaviza las aristas cítricas y alarga la transición hacia el secado.",
+        "Vetiver (Haití o Bourbon): raíz aromática con matices terrosos, verdes y ligeramente ahumados. Tiene gran peso molecular y actúa como fijador natural."
+      ]
+    },
+    {
+      "id": "tabla-rendimiento-costo-amaderados",
+      "heading": "Rendimiento real y costo por aplicación en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "Tomando como referencia un atomizador estándar de 0,10 ml por spray (1.000 pulsaciones por cada 100 ml) y la dosis adecuada para no saturar, el costo real por día de uso cambia notablemente entre modelos."
+      ],
+      "table": {
+        "caption": "Cálculo de puestas totales y gasto medio por aplicación en frascos de 100 ml",
+        "headers": [
+          "Perfume",
+          "Frasco / Sprays",
+          "Dosis óptima",
+          "Puestas totales",
+          "Costo aprox. por puesta"
+        ],
+        "rows": [
+          [
+            "Terre d'Hermès EDT",
+            "100 ml (~1.000 sprays)",
+            "3–4 sprays",
+            "250–333 puestas",
+            "0,27 € – 0,36 €"
+          ],
+          [
+            "Lalique Encre Noire",
+            "100 ml (~1.000 sprays)",
+            "4 sprays",
+            "250 puestas",
+            "0,10 € – 0,15 €"
+          ],
+          [
+            "Bleu de Chanel EDP",
+            "100 ml (~950 sprays)",
+            "3 sprays",
+            "316 puestas",
+            "0,36 € – 0,49 €"
+          ],
+          [
+            "Dior Homme Intense",
+            "100 ml (~1.000 sprays)",
+            "2–3 sprays",
+            "333–500 puestas",
+            "0,20 € – 0,34 €"
+          ],
+          [
+            "Montblanc Explorer",
+            "100 ml (~1.000 sprays)",
+            "4 sprays",
+            "250 puestas",
+            "0,18 € – 0,27 €"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-maximizar-fijacion-amaderados",
+      "heading": "Cómo evitar que las maderas secas desaparezcan rápido",
+      "level": 2,
+      "paragraphs": [
+        "Las moléculas amaderadas tienen buena permanencia, pero en pieles muy secas o ambientes con aire acondicionado intenso su proyección puede quedar demasiado pegada al cuerpo tras la tercera hora."
+      ],
+      "callout": {
+        "label": "Truco de aplicación en prendas",
+        "text": "En perfumes de vetiver y cedro como Terre d'Hermès o Encre Noire, aplica 2 sprays en el cuello y 1 spray ligero sobre la camisa o chaqueta de algodón a 20 cm de distancia. Las fibras textiles duplican la retención del aroma sin alterar su evolución."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu perfume amaderado ideal según ocasión y presupuesto",
+    "paragraphs": [
+      "Si necesitas un único frasco para todo el año que funcione tanto en oficina como en cenas informales, Bleu de Chanel EDP y Montblanc Explorer son las opciones más equilibradas gracias a la mezcla de cítricos limpios con sándalo y maderas modernas.",
+      "Cuando buscas personalidad marcada y carácter seco sin dulzor añadido, Terre d'Hermès EDT ofrece un perfil mineral inconfundible para el día, mientras que Lalique Encre Noire entrega vetiver puro de corte artístico por menos de cuarenta euros.",
+      "Para noches frías, bodas o eventos formales donde quieras dejar huella sin recurrir a perfumes gourmand azucarados, Dior Homme Intense combina cedro, vetiver e iris con una duración superior a las diez horas usando apenas dos o tres pulverizaciones."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el perfume amaderado de hombre que más dura de esta selección?",
+      "answer": "Dior Homme Intense lidera en longevidad pura con 10 a 12 horas en piel gracias a su base densa de cedro de Virginia, semilla de ambreta e iris."
+    },
+    {
+      "question": "¿Los perfumes de cedro y vetiver sirven para verano?",
+      "answer": "Sí, siempre que estén equilibrados con cítricos en la salida como Terre d'Hermès EDT, Montblanc Explorer o Bleu de Chanel EDP. Los vetiver oscuros como Encre Noire rinden mejor en días frescos o lluviosos."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Terre d'Hermès EDT y un amaderado con sándalo?",
+      "answer": "El cedro y el vetiver de Terre d'Hermès se sienten secos, minerales y terrosos, mientras que el sándalo de Bleu de Chanel EDP aporta una textura más cremosa, suave y ligeramente dulce en el secado."
+    },
+    {
+      "question": "¿Cuántos sprays se recomiendan en perfumes amaderados para oficina?",
+      "answer": "Entre 3 y 4 pulverizaciones repartidas en ambos lados del cuello y el pecho suelen mantener una estela profesional de 7 a 9 horas sin invadir el espacio de los compañeros."
+    }
+  ],
+  "relatedSlugs": [
+    "perfumes-elixir-extrait-mayor-concentracion-amazon",
+    "mejores-perfumes-unisex-calidad-precio",
+    "mejores-perfumes-lujo-alta-gama-amazon",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

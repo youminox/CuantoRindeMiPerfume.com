@@ -1,0 +1,342 @@
+{
+  "id": 85,
+  "slug": "perfumes-vainilla-haba-tonka-alta-fijacion",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "concentraciones-familias-olfativas-y-lujo",
+  "title": "Perfumes con Vainilla y Haba Tonka de Máxima Fijación",
+  "metaDescription": "Comparativa de las fragancias avainilladas más adictivas y duraderas para hombre y mujer disponibles en Amazon. Incluye tabla comparativa y precios en Amazon.",
+  "primaryKeyword": "perfumes vainilla haba tonka alta fijacion",
+  "secondaryKeywords": [
+    "perfumes vainilla haba tonka alta fijacion precio",
+    "perfumes vainilla haba tonka alta fijacion duracion",
+    "perfumes vainilla haba tonka alta fijacion amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en perfumes vainilla haba tonka alta fijacion con modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Burberry Goddess EDP",
+    "Dior Hypnotic Poison",
+    "Jean Paul Gaultier Le Male Elixir",
+    "Lattafa Nebras",
+    "Armani Stronger With You Intensely"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "EDP / Parfum (Alta Fijación)",
+    "olfactoryFamily": "Ambarada, Vainilla y Gourmand",
+    "longevityHours": "8 a 14 horas en piel",
+    "spraysRecommended": "2 a 4 pulverizaciones",
+    "bestSeason": "Otoño, Invierno y Noches Frescas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "9 min de lectura",
+  "wordCount": 1681,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los perfumes con vainilla y haba tonka de máxima fijación superan las 8 a 14 horas en piel gracias a la baja volatilidad de la vainillina y la cumarina. Para mujer destacan Burberry Goddess EDP, Dior Hypnotic Poison y Lattafa Nebras; para hombre o perfil unisex intenso lideran Jean Paul Gaultier Le Male Elixir y Giorgio Armani Stronger With You Intensely.",
+  "comparisonTable": {
+    "caption": "Comparativa de perfumes de vainilla y haba tonka con mayor duración en piel",
+    "headers": [
+      "Marca / Modelo",
+      "Concentración",
+      "Duración en piel",
+      "Sprays / frasco aprox.",
+      "Mejor para"
+    ],
+    "rows": [
+      [
+        "Burberry Goddess EDP",
+        "Eau de Parfum",
+        "8 a 11 horas",
+        "1.000 sprays (100 ml)",
+        "Mujer, diario elegante y oficina"
+      ],
+      [
+        "Dior Hypnotic Poison EDT",
+        "Eau de Toilette",
+        "9 a 12 horas",
+        "1.000 sprays (100 ml)",
+        "Mujer, citas nocturnas e invierno"
+      ],
+      [
+        "JPG Le Male Elixir",
+        "Parfum",
+        "11 a 14 horas",
+        "1.250 sprays (125 ml)",
+        "Hombre, noches frías y fiesta"
+      ],
+      [
+        "Lattafa Nebras",
+        "Eau de Parfum",
+        "9 a 11 horas",
+        "1.000 sprays (100 ml)",
+        "Unisex gourmand cacao y bayas"
+      ],
+      [
+        "Stronger With You Intensely",
+        "Eau de Parfum",
+        "10 a 12 horas",
+        "1.000 sprays (100 ml)",
+        "Hombre, otoño e invierno social"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Burberry Goddess Eau de Parfum",
+      "badge": "Vainilla Elegante",
+      "bestFor": "Mujeres que buscan una vainilla luminosa, limpia y nada empalagosa para todo el año",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 100 ml (~1.000 sprays)",
+      "longevity": "8 a 11 horas",
+      "priceRange": "85 € – 120 €",
+      "keySpecs": [
+        "Tres tipos de vainilla (infusión, caviar y absoluto) con lavanda y jengibre",
+        "Frasco de 100 ml recargable (~1.000 pulverizaciones)",
+        "~250 aplicaciones con 4 sprays diarios",
+        "Secado cremoso y sofisticado con cacao suave"
+      ],
+      "pros": [
+        "Equilibrio magistral entre lavanda aromática y vainilla rica",
+        "Apto incluso para oficina sin resultar pesado",
+        "Formato recargable que reduce el costo futuro"
+      ],
+      "cons": [
+        "Proyección moderada comparada con perfumes árabes dulces",
+        "Precio elevado si se compra fuera de oferta"
+      ],
+      "analysis": "Burberry Goddess EDP renovó el género avainillado femenino huyendo del azúcar quemado infantil. Combina una salida fresca de lavanda y jengibre con tres extracciones distintas de vainilla y un fondo sutil de cacao. En piel hidratada alcanza entre 8 y 11 horas manteniendo un aura pulida y adictiva. Su frasco de 100 ml entrega unas 1.000 pulverizaciones, rindiendo unos 250 días con 4 sprays.",
+      "queryES": "Burberry Goddess Eau de Parfum 100 ml",
+      "queryUS": "Burberry Goddess Eau de Parfum 3.3 oz"
+    },
+    {
+      "name": "Dior Hypnotic Poison Eau de Toilette",
+      "badge": "Icono Hipnótico",
+      "bestFor": "Citas nocturnas e invierno con mezcla seductora de vainilla, almendra amarga y jazmín",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "50 ml / 100 ml (~1.000 sprays)",
+      "longevity": "9 a 12 horas",
+      "priceRange": "95 € – 130 €",
+      "keySpecs": [
+        "Notas: almendra amarga, alcaravea, jazmín sambac, vainilla y almizcle",
+        "Supera en fijación a la mayoría de EDP femeninos",
+        "Atomizador fino de Dior (~0,10 ml/spray)",
+        "Estela inconfundible desde el primer minuto"
+      ],
+      "pros": [
+        "Fijación de 9 a 12 horas con solo 3 sprays",
+        "Contraste adulto entre almendra amarga y vainilla cremosa",
+        "Gran persistencia en abrigos y bufandas"
+      ],
+      "cons": [
+        "Demasiado denso para días calurosos",
+        "Aroma muy reconocible"
+      ],
+      "analysis": "Dior Hypnotic Poison EDT demuestra que la etiqueta Eau de Toilette puede esconder una bestia en fijación. Su acorde de almendra amarga, coco suave, jazmín y vainilla especiada se adhiere a la piel entre 9 y 12 horas con una estela envolvente. Con apenas 3 pulverizaciones por salida, el frasco de 100 ml ofrece más de 330 aplicaciones nocturnas.",
+      "queryES": "Dior Hypnotic Poison 100 ml",
+      "queryUS": "Dior Hypnotic Poison 3.4 oz"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir",
+      "badge": "Máxima Fijación",
+      "bestFor": "Hombres que buscan dulzor potente de miel, vainilla, haba tonka y tabaco",
+      "concentration": "Parfum",
+      "bottleSize": "75 ml / 125 ml (~1.250 sprays)",
+      "longevity": "11 a 14 horas",
+      "priceRange": "95 € – 130 €",
+      "keySpecs": [
+        "Notas: lavanda, menta, vainilla, benjuí, haba tonka, miel y tabaco",
+        "Frasco de 125 ml (~1.250 pulverizaciones)",
+        "~416 aplicaciones con 3 sprays por puesta",
+        "Proyección alta durante las 3 primeras horas"
+      ],
+      "pros": [
+        "Duración extraordinaria de 11 a 14 horas en piel",
+        "Formato de 125 ml con gran rendimiento por mililitro",
+        "Fondo cálido de tabaco y tonka muy atractivo en invierno"
+      ],
+      "cons": [
+        "Invasivo en espacios cerrados si pasas de 3 sprays",
+        "No apto para calor veraniego"
+      ],
+      "analysis": "JPG Le Male Elixir lleva el dúo de vainilla y haba tonka a su expresión más densa en perfumería masculina de diseñador. La miel dorada y el benjuí se funden con un toque seco de tabaco y la lavanda clásica de la línea. Tres sprays bastan para superar las 12 horas en piel, haciendo que el frasco de 125 ml dure varias temporadas de otoño e invierno.",
+      "queryES": "Jean Paul Gaultier Le Male Elixir 125 ml",
+      "queryUS": "Jean Paul Gaultier Le Male Elixir 4.2 oz"
+    },
+    {
+      "name": "Lattafa Nebras",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Amantes de la vainilla gourmand con cacao, bayas rojas y haba tonka a precio accesible",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml (~1.000 sprays)",
+      "longevity": "9 a 11 horas",
+      "priceRange": "28 € – 40 €",
+      "keySpecs": [
+        "Notas: bayas rojas, mandarina, vainilla, cacao, rosa, haba tonka y ámbar",
+        "Frasco de 100 ml (~1.000 sprays)",
+        "Perfil unisex cálido tipo postre de vainilla y chocolate",
+        "Costo por aplicación inferior a 0,13 €"
+      ],
+      "pros": [
+        "Rendimiento de 9 a 11 horas por menos de 40 €",
+        "Secado acogedor de vainilla, cacao y haba tonka",
+        "Ideal para hacer layering con cremas dulces"
+      ],
+      "cons": [
+        "Frasco pesado y algo voluminoso",
+        "Salida ligeramente especiada-frutal los primeros minutos"
+      ],
+      "analysis": "Lattafa Nebras se ha ganado un puesto fijo entre los amantes de la vainilla por su increíble relación duración-precio. Abre con un toque jugoso de bayas rojas y mandarina antes de asentarse en un corazón cremoso de cacao, vainilla y haba tonka sobre fondo ambarado. Aguanta de 9 a 11 horas en piel y rinde unas 250 puestas con 4 sprays diarios.",
+      "queryES": "Lattafa Nebras 100 ml",
+      "queryUS": "Lattafa Nebras 3.4 oz"
+    },
+    {
+      "name": "Giorgio Armani Stronger With You Intensely",
+      "badge": "Favorito Invierno",
+      "bestFor": "Salidas sociales y clima frío con toffee, canela, vainilla y haba tonka",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 100 ml (~1.000 sprays)",
+      "longevity": "10 a 12 horas",
+      "priceRange": "80 € – 115 €",
+      "keySpecs": [
+        "Notas: pimienta rosa, canela, toffee, vainilla, haba tonka y gamuza",
+        "1.000 pulverizaciones en el envase de 100 ml",
+        "~333 aplicaciones usando 3 sprays",
+        "Gran estela en aire frío y exteriores"
+      ],
+      "pros": [
+        "Aroma cálido sumamente elogiado en citas",
+        "Fijación sólida de 10 a 12 horas",
+        "Fácil de dosificar sin perder proyección"
+      ],
+      "cons": [
+        "Limitado principalmente a meses fríos",
+        "Muy dulce si prefieres perfumes secos"
+      ],
+      "analysis": "Armani Stronger With You Intensely combina la cremosidad de la vainilla y el haba tonka con toffee, canela y pimienta rosa. Ese contraste entre especia cálida y caramelo tostado genera una burbuja aromática reconfortante que resiste el frío invernal entre 10 y 12 horas. Con 3 sprays por salida, el frasco de 100 ml ofrece más de 330 usos completos.",
+      "queryES": "Armani Stronger With You Intensely 100 ml",
+      "queryUS": "Armani Stronger With You Intensely 3.4 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-vainilla-tonka-duran-tanto",
+      "heading": "Por qué la vainilla y el haba tonka disparan la fijación en piel",
+      "level": 2,
+      "paragraphs": [
+        "Desde el punto de vista químico, la vainillina y la cumarina (el compuesto principal del haba tonka) son moléculas pesadas y de muy baja volatilidad. Mientras los cítricos y las hierbas aromáticas se evaporan en menos de una hora, estas notas de fondo permanecen adheridas a los lípidos cutáneos durante medio día.",
+        "Además, ambas actúan como puente fijador: suavizan las especias picantes, redondean las maderas y retienen parte de las notas medias florales para que el perfume no se desmorone tras la tercera hora."
+      ],
+      "bullets": [
+        "Vainilla: aporta dulzor cremoso, balsámico y envolvente.",
+        "Haba tonka: suma un matiz almendrado, ligeramente especiado y atalcado a tabaco dulce.",
+        "Combinadas con benjuí o ámbar, superan con facilidad las 10 horas en piel."
+      ]
+    },
+    {
+      "id": "tabla-costo-por-puesta-vainilla",
+      "heading": "Rendimiento real y costo por aplicación en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "Al tratarse de fragancias densas que requieren entre 3 y 4 pulverizaciones, el costo por día de uso resulta sorprendentemente bajo incluso en modelos de diseñador."
+      ],
+      "table": {
+        "caption": "Cálculo de aplicaciones totales y precio medio por puesta (10 sprays/ml)",
+        "headers": [
+          "Perfume",
+          "Frasco / Sprays",
+          "Dosis recomendada",
+          "Puestas totales",
+          "Costo aprox. por puesta"
+        ],
+        "rows": [
+          [
+            "Burberry Goddess EDP",
+            "100 ml (~1.000)",
+            "4 sprays",
+            "250 puestas",
+            "0,34 € – 0,48 €"
+          ],
+          [
+            "Dior Hypnotic Poison EDT",
+            "100 ml (~1.000)",
+            "3 sprays",
+            "333 puestas",
+            "0,29 € – 0,39 €"
+          ],
+          [
+            "JPG Le Male Elixir",
+            "125 ml (~1.250)",
+            "3 sprays",
+            "416 puestas",
+            "0,23 € – 0,31 €"
+          ],
+          [
+            "Lattafa Nebras",
+            "100 ml (~1.000)",
+            "4 sprays",
+            "250 puestas",
+            "0,11 € – 0,16 €"
+          ],
+          [
+            "Stronger With You Intensely",
+            "100 ml (~1.000)",
+            "3 sprays",
+            "333 puestas",
+            "0,24 € – 0,35 €"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-dosificar-perfumes-vainilla",
+      "heading": "Cómo dosificar perfumes de vainilla y tonka sin saturar",
+      "level": 2,
+      "paragraphs": [
+        "El dulzor de la vainilla y la cumarina se amplifica con el calor corporal y en espacios cerrados con calefacción. Aplicar 6 o 7 sprays de un elixir como Le Male Elixir o Hypnotic Poison puede resultar abrumador para quienes te rodean.",
+        "La pauta óptima es de 2 a 3 sprays en invierno dentro de oficinas o restaurantes, subiendo a 4 sprays únicamente al aire libre o en salidas nocturnas."
+      ],
+      "callout": {
+        "label": "Evita manchar prendas claras",
+        "text": "Los perfumes con alta carga de vainillina natural o sintética suelen oscurecerse con el tiempo hacia tonos ámbar. Aplica siempre sobre la piel del cuello y clavículas y espera un minuto antes de vestir camisas blancas."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el mejor perfume de vainilla y haba tonka para ti",
+    "paragraphs": [
+      "Define primero si buscas una vainilla luminosa para el día o una bomba dulce para la noche. Para uso diario femenino elegante e incluso entorno laboral, Burberry Goddess EDP ofrece un equilibrio impecable gracias a su toque de lavanda. Si prefieres un aroma nocturno seductor y profundo, Dior Hypnotic Poison sigue siendo imbatible.",
+      "En el terreno masculino o unisex cálido, JPG Le Male Elixir aporta el máximo rendimiento puro con su combinación de miel, tabaco y tonka, mientras que Stronger With You Intensely destaca por su acorde acaramelado de toffee y canela ideal para citas de invierno.",
+      "Si quieres probar este perfil gourmand gastando menos de 40 €/$40, Lattafa Nebras entrega cerca de 10 horas de duración con un secado delicioso de vainilla, cacao y haba tonka que compite con fragancias mucho más costosas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el perfume de vainilla y haba tonka que más dura?",
+      "answer": "JPG Le Male Elixir lidera con 11 a 14 horas reales en piel, seguido de cerca por Armani Stronger With You Intensely y Dior Hypnotic Poison (entre 9 y 12 horas)."
+    },
+    {
+      "question": "¿Se pueden usar perfumes de vainilla en verano?",
+      "answer": "Los perfiles más densos con miel, toffee o almendra amarga resultan pesados con calor. Para noches templadas de verano funcionan mejor opciones equilibradas con lavanda como Burberry Goddess aplicando solo 2 sprays."
+    },
+    {
+      "question": "¿Por qué algunos perfumes de vainilla cambian de color con los meses?",
+      "answer": "La vainillina se oxida de forma natural al contacto con el oxígeno y la luz, oscureciendo el líquido hacia tonos miel o ámbar sin que el perfume pierda calidad ni fijación."
+    },
+    {
+      "question": "¿Lattafa Nebras es para hombre o para mujer?",
+      "answer": "Es totalmente unisex con inclinación gourmand: abre con bayas y cacao dulce y seca en una vainilla con haba tonka muy fácil de llevar para cualquier persona."
+    }
+  ],
+  "relatedSlugs": [
+    "perfumes-elixir-extrait-mayor-concentracion-amazon",
+    "mejores-perfumes-unisex-calidad-precio",
+    "mejores-perfumes-lujo-alta-gama-amazon",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

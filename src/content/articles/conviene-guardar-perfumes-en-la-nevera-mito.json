@@ -1,0 +1,212 @@
+{
+  "id": 92,
+  "slug": "conviene-guardar-perfumes-en-la-nevera-mito",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "decants-atomizadores-y-conservacion",
+  "title": "¿Conviene Guardar los Perfumes en la Nevera? Cuándo Sí y Cuándo No",
+  "metaDescription": "Riesgos de condensación y precipitación de resinas en frigoríficos domésticos frente a ambientes frescos estables. Guía práctica con datos reales y consejos.",
+  "primaryKeyword": "se pueden guardar los perfumes en la nevera",
+  "secondaryKeywords": [
+    "se pueden guardar los perfumes en la nevera precio",
+    "se pueden guardar los perfumes en la nevera duracion",
+    "se pueden guardar los perfumes en la nevera amazon"
+  ],
+  "searchIntentSummary": "Intención informativa práctica resolviendo se pueden guardar los perfumes en la nevera con datos técnicos y cálculo de rendimiento.",
+  "amazonBrandsModels": [
+    "Caja Organizadora Madera con Tapa",
+    "Dolce & Gabbana Light Blue"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "Todas (EDC, EDT, EDP, Parfum)",
+    "olfactoryFamily": "Guía de Conservación Olfativa",
+    "longevityHours": "Preserva vida útil de 3 a 8 años",
+    "spraysRecommended": "15 °C – 20 °C temperatura ideal",
+    "bestSeason": "Todo el año (crítico en verano)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1210,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No conviene guardar la mayoría de perfumes en una nevera doméstica de uso diario. Aunque el frío frena la oxidación, los cambios térmicos al sacar el frasco generan condensación, alteran el equilibrio entre alcohol y aceites y pueden enturbiar resinas naturales. Solo se justifica en cavas dedicadas a 12–15 °C para colonias cítricas o en climas extremos sin aire acondicionado.",
+  "products": [
+    {
+      "name": "Caja Organizadora de Madera con Tapa para Perfumes",
+      "badge": "Protección Óptima",
+      "bestFor": "Aislar frascos de la luz solar y suavizar cambios térmicos en dormitorios",
+      "concentration": "Accesorio de almacenamiento",
+      "bottleSize": "Capacidad 6 a 12 frascos",
+      "longevity": "Preserva notas de salida hasta 5 años",
+      "priceRange": "22 € – 38 €",
+      "keySpecs": [
+        "Bloqueo total de radiación UV que oxida cítricos y florales",
+        "Madera aislante que amortigua picos de calor diurnos",
+        "Interior compartimentado para evitar golpes entre frascos",
+        "Compatible con botellas de 50 ml, 100 ml y 200 ml"
+      ],
+      "pros": [
+        "Mantiene oscuridad absoluta sin humedad ni olores de alimentos",
+        "Evita el choque térmico que sufren los frascos al entrar y salir de la nevera"
+      ],
+      "cons": [
+        "No enfría activamente si la habitación supera los 30 °C constantes"
+      ],
+      "analysis": "Una caja opaca de madera con tapa resuelve dos de los tres enemigos reales de cualquier fragancia: la luz ultravioleta y las oscilaciones bruscas de temperatura. Colocada dentro de un armario de dormitorio, mantiene los aceites aromáticos estables sin exponer la válvula metálica del atomizador a la humedad constante de un frigorífico.",
+      "queryES": "caja organizadora madera con tapa perfumes",
+      "queryUS": "wooden perfume organizer box with lid"
+    },
+    {
+      "name": "Dolce & Gabbana Light Blue Eau de Toilette",
+      "badge": "Cítrico Sensible",
+      "bestFor": "Ejemplo clásico de fragancia fresca rica en limoneno que requiere sombra fresca",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "100 ml (~1.000 sprays)",
+      "longevity": "5 a 7 horas",
+      "priceRange": "55 € – 75 €",
+      "keySpecs": [
+        "Notas: limón siciliano, manzana Granny Smith, cedro y almizcle",
+        "Alta proporción de terpenos cítricos volátiles",
+        "1.000 pulverizaciones aprox. en formato de 100 ml"
+      ],
+      "pros": [
+        "Mantiene su salida chispeante si se conserva bajo 20 °C y sin luz",
+        "Ideal para usar en verano sin saturar"
+      ],
+      "cons": [
+        "Si se expone a calor y luz directa pierde el frescor cítrico en pocos meses"
+      ],
+      "analysis": "Las composiciones dominadas por limón, bergamota o pomelo como Dolce & Gabbana Light Blue son las primeras en oxidarse cuando pasan meses junto a una ventana. Sin embargo, meter el frasco cada día en la nevera de la cocina tampoco ayuda: basta con guardarlo en su caja original dentro de un cajón alejado de radiadores.",
+      "queryES": "Dolce Gabbana Light Blue 100 ml",
+      "queryUS": "Dolce Gabbana Light Blue 3.3 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-pasa-quimicamente-en-nevera",
+      "heading": "Qué ocurre dentro del frasco cuando lo metes en el frigorífico",
+      "level": 2,
+      "paragraphs": [
+        "Un perfume comercial es una disolución delicada de compuestos aromáticos naturales y sintéticos en alcohol etílico (entre 70 % y 85 %) y agua destilada. Cuando introduces el frasco en una nevera doméstica ajustada entre 3 °C y 5 °C, la solubilidad de ciertos ingredientes pesados cambia de forma brusca.",
+        "Las resinas como el benjuí, el ládano, el bálsamo de Tolú, la mirra y algunas vainillas naturales pueden precipitar o formar una ligera turbidez en el fondo. Por otro lado, si sacas la botella fría a una habitación a 26 °C para atomizarte y vuelves a guardarla, el contraste térmico crea microgotas de condensación en el cuello del vaporizador y acelera la fatiga de las juntas de goma internas."
+      ],
+      "bullets": [
+        "Choque térmico repetido: dilata y contrae el sellado de la válvula, favoreciendo microfugas de alcohol.",
+        "Turbidez en ámbares y maderas: los aceites densos tienden a separarse temporalmente a menos de 6 °C.",
+        "Olores cruzados: si el tapón no cierra hermético, la humedad y aromas de alimentos impregnan la boquilla."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-lugares-conservacion",
+      "heading": "Comparativa de lugares para guardar perfumes según temperatura y riesgo",
+      "level": 2,
+      "paragraphs": [
+        "La vida útil real de una fragancia depende mucho más de la estabilidad del entorno que de alcanzar temperaturas gélidas. En la siguiente tabla comparamos los espacios más habituales en casa."
+      ],
+      "table": {
+        "caption": "Impacto de cada ubicación en la estabilidad química y duración del perfume",
+        "headers": [
+          "Ubicación",
+          "Temperatura media",
+          "Luz / Humedad",
+          "Riesgo de deterioro",
+          "Veredicto"
+        ],
+        "rows": [
+          [
+            "Armario de dormitorio (en caja)",
+            "16 °C – 21 °C",
+            "Oscuridad total / Baja",
+            "Muy bajo",
+            "Óptimo para todo perfume"
+          ],
+          [
+            "Cajón o cómoda cerrada",
+            "18 °C – 23 °C",
+            "Sin luz / Baja",
+            "Bajo",
+            "Excelente uso diario"
+          ],
+          [
+            "Nevera doméstica (4 °C)",
+            "3 °C – 6 °C",
+            "Oscuridad / Alta humedad",
+            "Medio-Alto (condensación)",
+            "Evitar en uso cotidiano"
+          ],
+          [
+            "Vinoteca o mini cava (14 °C)",
+            "12 °C – 15 °C",
+            "Sin UV / Controlada",
+            "Muy bajo",
+            "Ideal para colecciones"
+          ],
+          [
+            "Estante del baño",
+            "20 °C – 32 °C",
+            "Luz y vapor diario",
+            "Muy alto",
+            "Peor lugar posible"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-si-conviene-refrigerar",
+      "heading": "Cuándo sí tiene sentido usar una nevera dedicada o vinoteca",
+      "level": 2,
+      "paragraphs": [
+        "Existen escenarios muy concretos donde la refrigeración controlada aporta beneficios reales. Si vives en una zona tropical o con veranos donde la vivienda supera los 32 °C durante semanas sin climatización, el calor constante acelera la oxidación de los aldehídos y monoterpenos cítricos, volviendo el aroma ácido o metálico en menos de un año.",
+        "En esos casos, o si coleccionas aguas de colonia artesanales sin estabilizantes BHT ni filtros UV, la solución correcta no es el frigorífico de la comida, sino una mini vinoteca regulada entre 12 °C y 15 °C. A esa temperatura no hay riesgo de congelación parcial ni condensación severa al pulverizar, y la tasa de evaporación cae a la mitad."
+      ],
+      "callout": {
+        "label": "Regla de los 15 grados",
+        "text": "Si decides usar una mini nevera cosmética o vinoteca, ajústala siempre entre 12 °C y 16 °C y evita sacar y meter el frasco cada día: trasvasa 5 ml a un atomizador de viaje para tu rutina diaria."
+      }
+    },
+    {
+      "id": "como-maximizar-vida-util-sin-nevera",
+      "heading": "Hábitos prácticos para que tus perfumes duren años intactos",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas gastar electricidad para conservar un Eau de Parfum durante cinco o diez años. Basta con eliminar las tres fuentes reales de degradación: radiación ultravioleta, aire excesivo dentro de la botella y cambios bruscos de temperatura.",
+        "Cuando a un frasco de 100 ml le quedan menos de 20 ml, el volumen de oxígeno en el interior es cuatro veces mayor que al estrenarlo. En esa etapa final conviene terminarlo en los meses siguientes o pasarlo a un decant de cristal oscuro bien cerrado para que los últimos 200 sprays no pierdan potencia."
+      ],
+      "bullets": [
+        "Conserva las cajas de cartón originales para los perfumes de invierno que guardas durante seis meses.",
+        "Coloca el tapón inmediatamente después de cada aplicación para frenar la entrada de aire en la boquilla.",
+        "Nunca dejes un frasco en la guantera del coche o sobre radiadores."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se estropea un perfume si ya lo guardé en la nevera varios meses?",
+      "answer": "No necesariamente. Sácalo y déjalo atemperar de forma gradual en un armario oscuro durante 24 horas antes de usarlo. Si no huele avinagrado ni presenta posos permanentes, seguirá funcionando con normalidad."
+    },
+    {
+      "question": "¿Los perfumes árabes o con oud deben ir a la nevera?",
+      "answer": "No. Las fragancias con oud, ámbar, incienso o vainilla llevan alta carga de resinas y aceites pesados que se conservan mejor entre 16 °C y 22 °C en oscuridad, sin frío extremo."
+    },
+    {
+      "question": "¿Por qué cambia de color un perfume con vainilla sin estar estropeado?",
+      "answer": "La vainillina y el etil maltol se oscurecen de forma natural al contacto con la luz y el oxígeno, pasando de amarillo claro a ámbar o marrón. Esa maceración suele suavizar la salida sin dañar el rendimiento."
+    },
+    {
+      "question": "¿Sirven las mini neveras de cosmética para guardar fragancias?",
+      "answer": "Solo si permiten regular la temperatura por encima de 12 °C y no generan escarcha ni charcos de condensación en la base. Las más baratas suelen bajar demasiado y mojan las etiquetas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-atomizadores-perfume-recargables-viaje",
+    "mejores-organizadores-perfumes-tocador-amazon",
+    "travalo-classic-hd-atomizador-recargable-viaje-analisis",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

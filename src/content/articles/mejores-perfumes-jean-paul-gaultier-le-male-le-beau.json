@@ -1,0 +1,252 @@
+{
+  "id": 105,
+  "slug": "mejores-perfumes-jean-paul-gaultier-le-male-le-beau",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "perfumes-disenador-hombre",
+  "title": "Mejores Perfumes Jean Paul Gaultier: Le Male y Le Beau",
+  "metaDescription": "Diferencias reales entre Le Male Elixir, Le Male Le Parfum, Ultra Male y Le Beau Le Parfum en fijación y dulzor. Incluye tabla comparativa y precios en Amazon.",
+  "primaryKeyword": "mejores perfumes jean paul gaultier",
+  "secondaryKeywords": [
+    "mejores perfumes jean paul gaultier precio",
+    "mejores perfumes jean paul gaultier duracion",
+    "mejores perfumes jean paul gaultier amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) centrada en mejores perfumes jean paul gaultier con modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Jean Paul Gaultier Le Male Elixir",
+    "Jean Paul Gaultier Le Male Le Parfum",
+    "Jean Paul Gaultier Ultra Male",
+    "Jean Paul Gaultier Le Beau Le Parfum"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "EDT Intense / EDP Intense / Parfum",
+    "olfactoryFamily": "Ambarada, Vainilla y Amaderada",
+    "longevityHours": "8 a 14 horas en piel",
+    "spraysRecommended": "2 a 4 pulverizaciones",
+    "bestSeason": "Otoño, Invierno y Noches Templadas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "readTime": "8 min de lectura",
+  "wordCount": 1521,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro del catálogo masculino de Jean Paul Gaultier, Le Male Elixir lidera en duración pura (11 a 14 horas) con su mezcla de miel, tabaco y benjuí, mientras Le Male Le Parfum ofrece el equilibrio más elegante con cardamomo e iris. Si buscas un aroma dulce fiestero destaca Ultra Male, y para clima templado o verano nocturno sobresale Le Beau Le Parfum con coco y haba tonka.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de los mejores perfumes Jean Paul Gaultier en Amazon",
+    "headers": [
+      "Modelo JPG",
+      "Concentración",
+      "Duración en piel",
+      "Sprays / frasco (125 ml)",
+      "Perfil de uso"
+    ],
+    "rows": [
+      [
+        "Le Male Elixir",
+        "Parfum",
+        "11 a 14 horas",
+        "~1.250 sprays",
+        "Noches frías, citas e invierno"
+      ],
+      [
+        "Le Male Le Parfum",
+        "Eau de Parfum Intense",
+        "9 a 11 horas",
+        "~1.250 sprays",
+        "Cenas, eventos y uso formal"
+      ],
+      [
+        "Ultra Male",
+        "Eau de Toilette Intense",
+        "8 a 10 horas",
+        "~1.250 sprays",
+        "Fiesta, discoteca y salidas jóvenes"
+      ],
+      [
+        "Le Beau Le Parfum",
+        "Eau de Parfum Intense",
+        "8 a 10 horas",
+        "~1.250 sprays",
+        "Primavera, verano nocturno y ocio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir",
+      "badge": "Máxima Potencia",
+      "bestFor": "Noches de invierno, citas y quienes priorizan la máxima fijación y proyección",
+      "concentration": "Parfum",
+      "bottleSize": "75 ml / 125 ml",
+      "longevity": "11 a 14 horas",
+      "priceRange": "95 € – 130 €",
+      "keySpecs": [
+        "Notas: menta, lavanda, miel dorada, benjuí, vainilla y tabaco",
+        "Frasco de 125 ml (~1.250 pulverizaciones totales)",
+        "Proyección alta las primeras 3 horas con solo 3 sprays",
+        "Más de 415 aplicaciones completas por envase grande"
+      ],
+      "pros": [
+        "Duración sobresaliente que supera las 12 horas en piel",
+        "El matiz seco de tabaco y benjuí equilibra el dulzor de la miel",
+        "Atomizador constante de ~0,10 ml por clic"
+      ],
+      "cons": [
+        "Demasiado denso para oficinas pequeñas o calor superior a 24 °C",
+        "Saturación rápida si se aplican más de 4 sprays"
+      ],
+      "analysis": "Jean Paul Gaultier Le Male Elixir es el lanzamiento más potente de la línea masculina de la casa. Conserva la firma aromática de lavanda y menta en los primeros minutos, pero rápidamente vira hacia un corazón cálido de benjuí, miel espesa, haba tonka y un acorde seco de tabaco rubio. En rendimiento real, tres pulverizaciones bastan para cubrir toda una noche y mantener presencia al despertar, haciendo que el formato de 125 ml rinda más de cuatrocientas puestas con un costo por aplicación muy competitivo.",
+      "queryES": "Jean Paul Gaultier Le Male Elixir 125 ml",
+      "queryUS": "Jean Paul Gaultier Le Male Elixir 4.2 oz"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Le Parfum",
+      "badge": "Más Elegante",
+      "bestFor": "Eventos formales, cenas románticas y uso otoñal con perfil maduro y menos empalagoso",
+      "concentration": "Eau de Parfum Intense",
+      "bottleSize": "75 ml / 125 ml",
+      "longevity": "9 a 11 horas",
+      "priceRange": "85 € – 115 €",
+      "keySpecs": [
+        "Notas: cardamomo, lavanda, iris, vainilla y maderas orientales",
+        "125 ml equivalentes a ~1.250 sprays",
+        "Estela moderada-alta elegante sin invadir en exceso",
+        "Dosis ideal de 3 a 4 sprays"
+      ],
+      "pros": [
+        "Más refinado y adulto que Ultra Male y Elixir",
+        "El toque empolvado del iris y el cardamomo aporta clase",
+        "Muy versátil para noches de otoño, invierno y primavera fresca"
+      ],
+      "cons": [
+        "Proyecta algo menos que Le Male Elixir en exteriores muy fríos",
+        "En piel muy seca conviene hidratar antes"
+      ],
+      "analysis": "Le Male Le Parfum (el frasco negro mate) representa el punto dulce entre sensualidad y elegancia dentro de Jean Paul Gaultier. Sustituye la explosión de caramelo o miel por una apertura especiada de cardamomo y un corazón atalcado de iris sobre vainilla oscura. Alcanza entre 9 y 11 horas en piel sin resultar estridente en restaurantes o reuniones nocturnas. Con 3 o 4 sprays por puesta, el frasco de 125 ml supera las 310 aplicaciones.",
+      "queryES": "Jean Paul Gaultier Le Male Le Parfum 125 ml",
+      "queryUS": "Jean Paul Gaultier Le Male Le Parfum 4.2 oz"
+    },
+    {
+      "name": "Jean Paul Gaultier Ultra Male",
+      "badge": "Rey de la Fiesta",
+      "bestFor": "Salidas nocturnas, discotecas y amantes de los perfumes dulces frutales con vainilla",
+      "concentration": "Eau de Toilette Intense",
+      "bottleSize": "75 ml / 125 ml",
+      "longevity": "8 a 10 horas",
+      "priceRange": "78 € – 105 €",
+      "keySpecs": [
+        "Notas: pera jugosa, menta, canela, salvia, vainilla negra y ámbar",
+        "A pesar de ser EDT Intense, rinde como un EDP sólido",
+        "Alrededor de 1.250 sprays en el frasco de 125 ml",
+        "Proyección explosiva en las dos primeras horas"
+      ],
+      "pros": [
+        "Salida adictiva de pera y canela que destaca en ambientes nocturnos",
+        "Excelente fijación en ropa",
+        "Gran acogida social en público joven"
+      ],
+      "cons": [
+        "Perfil muy dulce y juvenil para entornos corporativos",
+        "Los lotes más recientes proyectan algo más suave que los primeros años"
+      ],
+      "analysis": "Ultra Male lleva años consolidado como referencia para la noche gracias a una fórmula directa: pera dulce, lavanda, canela y una base densa de vainilla negra. Aunque en etiqueta figure como Eau de Toilette Intense, su duración en piel ronda las 8 a 10 horas reales. Su estela inicial llena habitaciones con 3 sprays, por lo que no requiere reaplicar durante la salida y mantiene un rendimiento de más de 350 usos en la botella de 125 ml.",
+      "queryES": "Jean Paul Gaultier Ultra Male 125 ml",
+      "queryUS": "Jean Paul Gaultier Ultra Male 4.2 oz"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Beau Le Parfum",
+      "badge": "Mejor Clima Templado",
+      "bestFor": "Primavera, noches de verano y quienes buscan un acorde tropical cremoso con buena duración",
+      "concentration": "Eau de Parfum Intense",
+      "bottleSize": "75 ml / 125 ml",
+      "longevity": "8 a 10 horas",
+      "priceRange": "85 € – 115 €",
+      "keySpecs": [
+        "Notas: piña, iris, ciprés, madera de coco, sándalo y haba tonka",
+        "Combina frescor tropical con fondo amaderado cremoso",
+        "125 ml con ~1.250 pulverizaciones",
+        "Rendimiento sólido de 3 a 4 sprays"
+      ],
+      "pros": [
+        "Mucho más duradero y profundo que el Le Beau EDT original",
+        "Funciona en estaciones cálidas donde la línea Le Male satura",
+        "Equilibrio atractivo entre piña, coco y maderas"
+      ],
+      "cons": [
+        "La nota de coco y tonka puede resultar pesada bajo sol extremo de 35 °C",
+        "Salida ligeramente sintética en los primeros 10 minutos"
+      ],
+      "analysis": "Mientras la familia Le Male domina el frío, Le Beau Le Parfum cubre la primavera y las noches de verano sin perder pegada. Su apertura de piña y jengibre da paso a madera de coco, sándalo y haba tonka, logrando de 8 a 10 horas en piel frente a las 5 o 6 horas del Le Beau EDT clásico. Con 4 sprays por puesta, el envase de 125 ml rinde más de 310 aplicaciones.",
+      "queryES": "Jean Paul Gaultier Le Beau Le Parfum 125 ml",
+      "queryUS": "Jean Paul Gaultier Le Beau Le Parfum 4.2 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-le-male-vs-le-beau",
+      "heading": "Diferencias reales entre la línea Le Male y la línea Le Beau",
+      "level": 2,
+      "paragraphs": [
+        "Aunque comparten la estética icónica del torso, ambas colecciones responden a familias olfativas distintas. La gama Le Male gira en torno a la lavanda aromática combinada con vainilla, especias cálidas, miel o cardamomo, lo que la orienta claramente al otoño, el invierno y la noche.",
+        "Por su parte, la línea Le Beau introduce acordes tropicales de coco, piña y maderas cremosas sobre haba tonka. Es más luminosa y llevable con temperaturas suaves, convirtiéndose en el complemento perfecto si ya tienes un perfume invernal."
+      ],
+      "bullets": [
+        "Le Male Elixir: el más dulce, resinoso y duradero (11–14 h).",
+        "Le Male Le Parfum: el más equilibrado, especiado y elegante (9–11 h).",
+        "Ultra Male: el más frutal y explosivo para fiesta (8–10 h).",
+        "Le Beau Le Parfum: el más versátil para primavera y verano nocturno (8–10 h)."
+      ]
+    },
+    {
+      "id": "rendimiento-75-ml-vs-125-ml",
+      "heading": "Formato de 75 ml vs 125 ml: cuál ofrece mejor precio por spray",
+      "level": 2,
+      "paragraphs": [
+        "Jean Paul Gaultier comercializa la mayoría de sus lanzamientos principales en 75 ml (~750 sprays) y 125 ml (~1.250 sprays), además de ediciones de 200 ml en algunos modelos. En Amazon, la diferencia de precio entre el frasco de 75 ml y el de 125 ml suele rondar apenas entre 15 € y 22 €.",
+        "Ese pequeño salto aporta 500 pulverizaciones adicionales, reduciendo el costo por puesta cerca de un 25 %. Si el perfume va a ser tu fragancia principal de temporada, el formato de 125 ml resulta claramente más rentable."
+      ],
+      "callout": {
+        "label": "Cuidado con la dosis en climas cálidos",
+        "text": "Todos los modelos analizados aquí tienen una carga alta de vainilla o haba tonka. Con más de 22 °C, reduce la aplicación a 2 sprays en el pecho o nuca para evitar fatiga olfativa."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu Jean Paul Gaultier según clima y ocasión",
+    "paragraphs": [
+      "Si buscas un único perfume potente para destacar en citas nocturnas y meses fríos, Le Male Elixir es el ganador indiscutible en longevidad y presencia. En cambio, si prefieres un aroma igualmente duradero pero más sobrio para eventos formales o cenas donde no quieras abrumar, Le Male Le Parfum ofrece mayor finura gracias al iris y al cardamomo.",
+      "Para público joven orientado a fiesta y discoteca, Ultra Male mantiene su atractivo intacto. Y si vives en una ciudad cálida o buscas una fragancia nocturna para primavera y verano, Le Beau Le Parfum te dará ese rendimiento de 8 a 10 horas sin la pesadez de la miel o la canela."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el perfume de Jean Paul Gaultier que más dura en piel?",
+      "answer": "Le Male Elixir es el de mayor duración actual, superando habitualmente las 11 a 14 horas en piel y más de un día completo en prendas de abrigo."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Le Male Le Parfum y Le Male Elixir?",
+      "answer": "Le Male Le Parfum es más seco, especiado y elegante gracias al cardamomo y al iris; Le Male Elixir es más dulce, denso y potente por sus notas de miel, benjuí y tabaco."
+    },
+    {
+      "question": "¿Sigue mereciendo la pena el Le Male EDT clásico de frasco azul?",
+      "answer": "Tiene un aroma nostálgico limpio de menta y lavanda muy agradable, pero las versiones Le Parfum y Elixir ofrecen mucha mayor profundidad y duración hoy en día."
+    },
+    {
+      "question": "¿Cuál funciona mejor para verano: Le Beau EDT o Le Beau Le Parfum?",
+      "answer": "Le Beau EDT es más ligero y fresco para el día con calor alto, mientras que Le Beau Le Parfum aporta mucha mejor fijación y cremosidad para tardes y noches."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-perfumes-hombre-larga-duracion",
+    "dior-sauvage-eau-de-parfum-analisis-duracion-rendimiento",
+    "bleu-de-chanel-eau-de-parfum-analisis-opiniones",
+    "mejores-perfumes-mujer-elegantes-duraderos"
+  ]
+}

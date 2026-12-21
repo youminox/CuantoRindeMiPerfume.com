@@ -1,0 +1,340 @@
+{
+  "id": 99,
+  "slug": "perfumes-especiados-cuero-clima-frio",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "concentraciones-familias-olfativas-y-lujo",
+  "title": "Perfumes Especiados y de Cuero para Clima Frío",
+  "metaDescription": "Análisis de fragancias intensas con cuero, cardamomo, pimienta negra y canela de enorme longevidad invernal. Incluye tabla comparativa y precios en Amazon.",
+  "primaryKeyword": "perfumes especiados cuero clima frio",
+  "secondaryKeywords": [
+    "perfumes especiados cuero clima frio precio",
+    "perfumes especiados cuero clima frio duracion",
+    "perfumes especiados cuero clima frio amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en perfumes especiados cuero clima frio con modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Tom Ford Ombré Leather",
+    "Viktor & Rolf Spicebomb Extreme",
+    "Rasasi La Yuqawam",
+    "Bentley for Men Intense",
+    "Dior Fahrenheit"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "EDP y EDT de Alta Densidad",
+    "olfactoryFamily": "Cuero, Especiada y Ambarada",
+    "longevityHours": "9 a 15 horas en piel",
+    "spraysRecommended": "2 a 3 pulverizaciones",
+    "bestSeason": "Otoño e Invierno (<15 °C)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "8 min de lectura",
+  "wordCount": 1657,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores perfumes especiados y de cuero para clima frío superan las 10 horas en piel gracias a bases pesadas de cardamomo, pimienta negra, incienso y gamuza. Tom Ford Ombré Leather lidera en cuero puro elegante, Spicebomb Extreme manda en especias cálidas con vainilla, Rasasi La Yuqawam ofrece el mejor cuero afrutado económico, Bentley for Men Intense aporta ron e incienso y Dior Fahrenheit conserva su sello clásico.",
+  "comparisonTable": {
+    "caption": "Comparativa de fijación invernal, sprays por frasco y notas clave",
+    "headers": [
+      "Perfume",
+      "Concentración",
+      "Duración en piel",
+      "Sprays / frasco aprox.",
+      "Mejor para"
+    ],
+    "rows": [
+      [
+        "Tom Ford Ombré Leather",
+        "Eau de Parfum",
+        "10 a 13 horas",
+        "1.000 sprays (100 ml)",
+        "Eventos, chaqueta de cuero y noches"
+      ],
+      [
+        "Spicebomb Extreme",
+        "Eau de Parfum",
+        "10 a 14 horas",
+        "900 sprays (90 ml)",
+        "Frío intenso, citas y fiestas"
+      ],
+      [
+        "Rasasi La Yuqawam",
+        "Eau de Parfum",
+        "11 a 15 horas",
+        "750 sprays (75 ml)",
+        "Alternativa cuero-frambuesa potente"
+      ],
+      [
+        "Bentley for Men Intense",
+        "Eau de Parfum",
+        "10 a 12 horas",
+        "1.000 sprays (100 ml)",
+        "Máxima calidad-precio invernal"
+      ],
+      [
+        "Dior Fahrenheit",
+        "Eau de Toilette",
+        "8 a 10 horas",
+        "1.000 sprays (100 ml)",
+        "Clásico distinguido de otoño-invierno"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Tom Ford Ombré Leather",
+      "badge": "Referencia en Cuero",
+      "bestFor": "Amantes del cuero limpio y realista suavizado con cardamomo y jazmín",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 100 ml",
+      "longevity": "10 a 13 horas",
+      "priceRange": "125 € – 175 €",
+      "keySpecs": [
+        "Notas: cardamomo, cuero negro, jazmín sambac, ámbar, musgo y pachulí",
+        "1.000 pulverizaciones en el frasco de 100 ml",
+        "Evolución suave de cuero nuevo hacia gamuza cremosa",
+        "Unisex con clara inclinación elegante nocturna"
+      ],
+      "pros": [
+        "Cuero refinado y ponible sin olor agresivo a neumático o establo",
+        "Con apenas 2 sprays aguanta más de 10 horas reales",
+        "Proyección controlada y lujosa en abrigos"
+      ],
+      "cons": [
+        "Precio elevado por mililitro frente a casas de diseñador estándar",
+        "Exclusivo para temperaturas bajas o noches frescas"
+      ],
+      "analysis": "Tom Ford Ombré Leather EDP es el estándar moderno cuando se habla de perfumes de cuero accesibles y bien pulidos. Abre con cardamomo especiado que da paso inmediato a un cuero negro flexible, suavizado por un toque floral de jazmín sambac, ámbar y pachulí. Su densidad le permite durar de 10 a 13 horas en piel y días en prendas de lana. Aunque su precio es alto, el frasco de 100 ml (~1.000 sprays) rinde hasta 500 aplicaciones con solo 2 sprays.",
+      "queryES": "Tom Ford Ombre Leather 100 ml",
+      "queryUS": "Tom Ford Ombre Leather 3.4 oz"
+    },
+    {
+      "name": "Viktor & Rolf Spicebomb Extreme",
+      "badge": "Rey Especiado",
+      "bestFor": "Noches de invierno y citas con pimienta negra, comino, tabaco y vainilla",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 90 ml",
+      "longevity": "10 a 14 horas",
+      "priceRange": "85 € – 115 €",
+      "keySpecs": [
+        "Notas: pimienta negra, comino, lavanda, tabaco y vainilla bourbon",
+        "Frasco de 90 ml (~900 pulverizaciones)",
+        "Proyección potente durante las primeras 3,5 horas",
+        "Equilibrio perfecto entre picante cálido y dulzor adulto"
+      ],
+      "pros": [
+        "Genera estela envolvente ideal bajo cero o en exteriores",
+        "Vainilla seca con tabaco que evita resultar infantil",
+        "Dos o tres sprays bastan para toda la noche"
+      ],
+      "cons": [
+        "El seguro del frasco tipo granada puede soltarse en mochilas",
+        "Asfixiante por encima de 22 °C"
+      ],
+      "analysis": "Viktor & Rolf Spicebomb Extreme lleva el ADN especiado del Spicebomb original a un terreno nocturno mucho más denso y duradero. La salida explosiva de pimienta negra se funde con comino cálido, lavanda aromática, tabaco seco y vainilla cremosa. Supera con soltura las 10 a 14 horas en piel. Su botella de 90 ml entrega unas 900 pulverizaciones: usando 2 o 3 sprays en clima frío, rinde entre 300 y 450 salidas invernales.",
+      "queryES": "Viktor Rolf Spicebomb Extreme 90 ml",
+      "queryUS": "Viktor Rolf Spicebomb Extreme 3.04 oz"
+    },
+    {
+      "name": "Rasasi La Yuqawam Pour Homme",
+      "badge": "Alternativa Potente",
+      "bestFor": "Quien busca cuero ahumado con frambuesa tipo nicho a precio contenido",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "75 ml",
+      "longevity": "11 a 15 horas",
+      "priceRange": "48 € – 68 €",
+      "keySpecs": [
+        "Notas: frambuesa, azafrán, tomillo, incienso, cuero, gamuza y ámbar",
+        "Frasco de 75 ml (~750 pulverizaciones)",
+        "Potencia extrema que proyecta incluso con viento frío",
+        "Presentación en caja de madera rígida"
+      ],
+      "pros": [
+        "Rendimiento comparable a perfumes de 250 € por menos de 65 €",
+        "El contraste entre frambuesa oscura y cuero ahumado es único",
+        "Con 2 sprays dura toda la jornada y más"
+      ],
+      "cons": [
+        "Perfil intenso y polarizante en oficina cerrada",
+        "Formato único de 75 ml"
+      ],
+      "analysis": "Rasasi La Yuqawam Pour Homme es una joya de la perfumería emiratí inspirada en el perfil de cuero toscano con frambuesa. La mezcla de azafrán, tomillo y fruta roja oscura sobre incienso y gamuza pesada crea una estela imponente que aguanta entre 11 y 15 horas en piel. El envase de 75 ml aporta unas 750 pulverizaciones; como rara vez necesitarás más de 2 sprays, te dará cerca de 375 aplicaciones invernales a un costo mínimo.",
+      "queryES": "Rasasi La Yuqawam 75 ml",
+      "queryUS": "Rasasi La Yuqawam 2.5 oz"
+    },
+    {
+      "name": "Bentley for Men Intense",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Clima frío con presupuesto ajustado buscando ron, cuero, incienso y maderas",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml",
+      "longevity": "10 a 12 horas",
+      "priceRange": "28 € – 42 €",
+      "keySpecs": [
+        "Notas: pimienta negra, hoja de laurel, ron, canela, cuero, benjuí e incienso",
+        "1.000 pulverizaciones en frasco de 100 ml",
+        "Carácter maduro, licoroso y abrigado",
+        "Creado por la perfumista Nathalie Lorson"
+      ],
+      "pros": [
+        "Uno de los costos por puesta más bajos en perfumería de invierno",
+        "Olor profundo y complejo que no parece económico",
+        "Fijación sólida de 10 a 12 horas"
+      ],
+      "cons": [
+        "Aroma muy serio y adulto; no es para gustos juveniles dulces",
+        "Salida alcohólica de ron potente los primeros minutos"
+      ],
+      "analysis": "Bentley for Men Intense sorprende a cualquiera que lo prueba por primera vez frente a su precio en Amazon. Combina pimienta negra y laurel con un acorde licoroso de ron oscuro, canela, cuero, incienso y benjuí resinoso. Se agarra a la piel y a las solapas de abrigo durante 10 a 12 horas. Sus 100 ml (~1.000 sprays) cuestan menos de cuarenta euros, dejando cada aplicación de 3 sprays por debajo de 0,12 €.",
+      "queryES": "Bentley for Men Intense 100 ml",
+      "queryUS": "Bentley for Men Intense 3.4 oz"
+    },
+    {
+      "name": "Dior Fahrenheit Eau de Toilette",
+      "badge": "Clásico Atemporal",
+      "bestFor": "Otoño e invierno con sello inconfundible de hoja de violeta, cuero y nuez moscada",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "100 ml / 200 ml",
+      "longevity": "8 a 10 horas",
+      "priceRange": "85 € – 115 €",
+      "keySpecs": [
+        "Notas: nuez moscada, lavanda, hoja de violeta, cuero, cedro y vetiver",
+        "Frasco de 100 ml (~1.000 pulverizaciones)",
+        "Personalidad icónica imposible de confundir con modas dulces",
+        "Mejor en exteriores frescos y ropa estructurada"
+      ],
+      "pros": [
+        "Distinción absoluta frente a perfumes modernos de vainilla",
+        "Excelente fijación de 8 a 10 horas pese a ser EDT",
+        "Disponible en 200 ml para fieles de la firma"
+      ],
+      "cons": [
+        "Su famoso acorde verde-cuero-gasolina no gusta a todo el mundo",
+        "Lotes actuales proyectan algo menos que en los años noventa"
+      ],
+      "analysis": "Dior Fahrenheit EDT sigue siendo irreemplazable cuando alguien busca especias secas y cuero sin azúcar. Su contraste entre hoja de violeta verde, nuez moscada, manzanilla y un fondo de cuero y vetiver mantiene 8 a 10 horas de presencia real en días fríos. El frasco de 100 ml rinde unas 1.000 pulverizaciones, cubriendo unas 330 puestas con 3 sprays.",
+      "queryES": "Dior Fahrenheit 100 ml",
+      "queryUS": "Dior Fahrenheit 3.4 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-especias-cuero-en-frio",
+      "heading": "Por qué las especias y el cuero brillan cuando baja el termómetro",
+      "level": 2,
+      "paragraphs": [
+        "El aire frío y seco ralentiza la evaporación de los compuestos aromáticos ligeros, haciendo que las colonias cítricas de verano parezcan desaparecer en una hora. En cambio, las moléculas pesadas del cuero, el incienso, el cardamomo, la canela y la vainilla necesitan esa contención térmica para desplegarse sin resultar abrumadoras.",
+        "Por debajo de 15 °C, estas cinco fragancias crean una burbuja cálida alrededor del cuello y el abrigo que dura toda la jornada sin exigir reaplicaciones constantes."
+      ],
+      "bullets": [
+        "Evaporación lenta: las resinas y maderas liberan su aroma de forma gradual con el calor corporal.",
+        "Menor dosis necesaria: bastan 2 o 3 sprays para proyectar entre capas de ropa.",
+        "Mejor fijación en lana y algodón: bufandas y solapas retienen el cuero durante días."
+      ]
+    },
+    {
+      "id": "tabla-costo-por-aplicacion-cuero",
+      "heading": "Costo real por aplicación en clima frío",
+      "level": 2,
+      "paragraphs": [
+        "Al requerir apenas 2 o 3 pulverizaciones por uso, incluso los frascos de gama alta como Tom Ford Ombré Leather ofrecen un costo por puesta muy razonable."
+      ],
+      "table": {
+        "caption": "Rendimiento en puestas y gasto estimado por aplicación invernal",
+        "headers": [
+          "Perfume",
+          "Frasco / Sprays",
+          "Dosis invierno",
+          "Puestas totales",
+          "Costo aprox. / puesta"
+        ],
+        "rows": [
+          [
+            "Tom Ford Ombré Leather",
+            "100 ml (~1.000 sprays)",
+            "2 sprays",
+            "500 puestas",
+            "0,25 € – 0,35 €"
+          ],
+          [
+            "Spicebomb Extreme",
+            "90 ml (~900 sprays)",
+            "3 sprays",
+            "300 puestas",
+            "0,28 € – 0,38 €"
+          ],
+          [
+            "Rasasi La Yuqawam",
+            "75 ml (~750 sprays)",
+            "2 sprays",
+            "375 puestas",
+            "0,13 € – 0,18 €"
+          ],
+          [
+            "Bentley for Men Intense",
+            "100 ml (~1.000 sprays)",
+            "3 sprays",
+            "333 puestas",
+            "0,08 € – 0,13 €"
+          ],
+          [
+            "Dior Fahrenheit",
+            "100 ml (~1.000 sprays)",
+            "3 sprays",
+            "333 puestas",
+            "0,26 € – 0,35 €"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-dosificar-perfumes-densos",
+      "heading": "Cómo aplicar perfumes de cuero y especias en espacios cerrados",
+      "level": 2,
+      "paragraphs": [
+        "Si trabajas en una oficina con calefacción fuerte, la clave está en aplicar el perfume debajo de la camisa o en la nuca media hora antes de salir de casa. Así la salida picante se asienta antes de entrar en espacios compartidos."
+      ],
+      "callout": {
+        "label": "Dosificación invernal segura",
+        "text": "Con Rasasi La Yuqawam y Spicebomb Extreme no superes los 2 sprays si vas a pasar el día en interiores calefactados; reserva el tercer spray únicamente para exteriores."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué perfume especiado o de cuero comprar según tu presupuesto",
+    "paragraphs": [
+      "Si buscas la experiencia de cuero más elegante, moderna y fácil de llevar sin importar el precio, Tom Ford Ombré Leather es la referencia absoluta. Si prefieres un perfil más dulce, picante y festivo para citas invernales, Viktor & Rolf Spicebomb Extreme garantiza cumplidos y enorme duración.",
+      "Con presupuesto ajustado, Bentley for Men Intense (ron, incienso y cuero por unos 35 €) y Rasasi La Yuqawam (cuero con frambuesa de potencia extrema) ofrecen un rendimiento difícil de igualar. Y si huyes de los aromas dulces modernos, Dior Fahrenheit sigue siendo un clásico irrepetible."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál de estos perfumes de cuero es el más fácil de gustar a primera vista?",
+      "answer": "Tom Ford Ombré Leather, porque su cuero negro está suavizado con cardamomo y jazmín, resultando limpio y lujoso sin notas animálicas agresivas."
+    },
+    {
+      "question": "¿Se puede usar Spicebomb Extreme en oficina?",
+      "answer": "Solo con 1 o 2 sprays bajo la camisa en días muy fríos. Si aplicas 4 sprays en una oficina con calefacción alta puede resultar demasiado dulce y especiado."
+    },
+    {
+      "question": "¿Rasasi La Yuqawam realmente se parece a Tuscan Leather?",
+      "answer": "Sí, comparte claramente el acorde central de cuero, azafrán y frambuesa oscura con una duración similar de 11 a 15 horas por una fracción del precio."
+    },
+    {
+      "question": "¿Cuántos sprays debo aplicar con Bentley for Men Intense?",
+      "answer": "Entre 2 y 3 pulverizaciones en cuello y pecho bastan para cubrir 10 horas de uso invernal sin saturar."
+    }
+  ],
+  "relatedSlugs": [
+    "perfumes-elixir-extrait-mayor-concentracion-amazon",
+    "mejores-perfumes-unisex-calidad-precio",
+    "mejores-perfumes-lujo-alta-gama-amazon",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

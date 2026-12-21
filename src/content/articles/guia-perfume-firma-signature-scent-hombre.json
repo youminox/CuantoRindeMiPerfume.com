@@ -1,0 +1,199 @@
+{
+  "id": 43,
+  "slug": "guia-perfume-firma-signature-scent-hombre",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "perfumes-disenador-hombre",
+  "title": "Cómo Elegir tu Perfume Firma Masculino para Todo el Año",
+  "metaDescription": "Criterios de versatilidad, proyección moderada y formato ahorro para tener una fragancia reconocible en cualquier ocasión. Guía práctica en español.",
+  "primaryKeyword": "como elegir perfume firma hombre",
+  "secondaryKeywords": [
+    "como elegir perfume firma hombre precio",
+    "como elegir perfume firma hombre duracion",
+    "como elegir perfume firma hombre amazon"
+  ],
+  "searchIntentSummary": "Intención informativa práctica resolviendo como elegir perfume firma hombre con datos técnicos y cálculo de rendimiento.",
+  "amazonBrandsModels": [
+    "Bleu de Chanel EDP",
+    "Dior Sauvage EDP"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "EDP / EDT Estructurado",
+    "olfactoryFamily": "Amaderada Aromática y Azul Versátil",
+    "longevityHours": "8 a 10 horas en piel",
+    "spraysRecommended": "2 a 4 pulverizaciones",
+    "bestSeason": "Las 4 estaciones"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "5 min de lectura",
+  "wordCount": 979,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para elegir tu perfume firma masculino para todo el año debes buscar una fragancia versátil de 8 a 10 horas de duración que combine salida fresca (bergamota o pomelo) con una base limpia de cedro, sándalo o ambroxan. Así funciona tanto en oficina como en cenas nocturnas, ajustando entre 2 sprays en verano y 4 en invierno.",
+  "products": [
+    {
+      "name": "Bleu de Chanel Eau de Parfum 100 ml",
+      "badge": "Firma Ejecutiva",
+      "bestFor": "Hombres que buscan un aroma pulido, amaderado y elegante que sirva con traje o ropa casual",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml / 150 ml",
+      "longevity": "8 a 10 horas",
+      "priceRange": "115 € – 155 €",
+      "keySpecs": [
+        "Notas: pomelo, menta, jengibre, incienso, cedro y sándalo",
+        "Atomizador presurizado (~950 sprays en 100 ml)",
+        "Más de 315 días de uso con 3 sprays diarios"
+      ],
+      "pros": [
+        "Transición impecable de frescor diurno a calidez nocturna",
+        "Proyección controlada que no molesta en espacios cerrados"
+      ],
+      "cons": [
+        "Precio alto y muy conocido en entornos urbanos"
+      ],
+      "analysis": "Bleu de Chanel EDP encarna el concepto de perfume firma masculino: limpio gracias al pomelo y jengibre, pero con profundidad adulta de sándalo e incienso que aguanta todo el año sin cansar.",
+      "queryES": "Bleu de Chanel Eau de Parfum 100 ml",
+      "queryUS": "Bleu de Chanel Eau de Parfum 3.4 oz"
+    },
+    {
+      "name": "Dior Sauvage Eau de Parfum 100 ml",
+      "badge": "Firma Todoterreno",
+      "bestFor": "Quienes priorizan proyección perceptible, gran fijación y disponibilidad de recargas oficiales",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml / 200 ml / Refill 300 ml",
+      "longevity": "8 a 10 horas",
+      "priceRange": "105 € – 135 €",
+      "keySpecs": [
+        "Notas: bergamota de Calabria, pimienta, anís estrellado, ambroxan y vainilla",
+        "Compatible con botella recargable oficial de 300 ml",
+        "Excelente rendimiento tanto en frío como en noches templadas"
+      ],
+      "pros": [
+        "Gran fijación incluso en pieles secas o días ventosos",
+        "El sistema refill reduce el costo por mililitro a largo plazo"
+      ],
+      "cons": [
+        "Con calor intenso de verano conviene limitar a 2 sprays"
+      ],
+      "analysis": "Dior Sauvage EDP es una opción muy práctica como fragancia única porque combina frescor especiado con una base robusta de ambroxan y vainilla, además de permitir recargar el frasco de 100 ml para ahorrar.",
+      "queryES": "Dior Sauvage Eau de Parfum 100 ml",
+      "queryUS": "Dior Sauvage Eau de Parfum 3.4 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "criterios-perfume-firma-hombre",
+      "heading": "Los 4 pilares de un perfume firma masculino que no cansa",
+      "level": 2,
+      "paragraphs": [
+        "Un perfume firma (signature scent) no es necesariamente el frasco más llamativo de la estantería ni el más dulce para salir de fiesta. Es la fragancia que puedes ponerte un lunes a las ocho de la mañana, un miércoles lluvioso y un sábado por la noche sin sentirte fuera de lugar."
+      ],
+      "bullets": [
+        "Versatilidad térmica: debe rendir entre 10 °C y 30 °C sin evaporarse rápido ni volverse empalagoso.",
+        "Proyección medida: estela de aproximadamente un brazo de distancia para no invadir ascensores o reuniones.",
+        "Fijación mínima de 7–8 horas: evita cargar con atomizadores de bolsillo para reaplicar cada tarde.",
+        "Secado limpio: maderas secas, vetiver, almizcle blanco o sándalo en lugar de azúcar quemado."
+      ]
+    },
+    {
+      "id": "familias-ideales-firma-masculina",
+      "heading": "Familias olfativas que mejor funcionan como sello personal",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de la perfumería masculina, cuatro estilos concentran la gran mayoría de perfumes firma exitosos durante los doce meses del año."
+      ],
+      "table": {
+        "caption": "Comparativa de estilos masculinos aptos para uso continuo todo el año",
+        "headers": [
+          "Familia / Estilo",
+          "Notas representativas",
+          "Edad / Vestimenta",
+          "Duración media",
+          "Dosis diaria"
+        ],
+        "rows": [
+          [
+            "Azul Aromático",
+            "Pomelo, bergamota, ambroxan, incienso",
+            "20–50 años / Casual a traje",
+            "8 a 10 horas",
+            "3 sprays"
+          ],
+          [
+            "Amaderado Especiado",
+            "Cedro, vetiver, pimienta, naranja",
+            "28+ años / Oficina y smart casual",
+            "7 a 9 horas",
+            "3 a 4 sprays"
+          ],
+          [
+            "Fougère Limpio",
+            "Lavanda, neroli, iris, almizcle",
+            "25+ años / Corporativo y diario",
+            "7 a 8 horas",
+            "3 sprays"
+          ],
+          [
+            "Chipre Afrutado Ahumado",
+            "Piña, bergamota, abedul, musgo",
+            "22–45 años / Todo uso",
+            "8 a 11 horas",
+            "3 a 4 sprays"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "metodo-prueba-antes-de-elegir",
+      "heading": "Cómo validar tu perfume firma en 5 días reales",
+      "level": 2,
+      "paragraphs": [
+        "No decidas tu fragancia principal en un centro comercial mezclando cinco tiras de papel en cinco minutos. El olfato se satura y terminarás eligiendo la salida más chillona.",
+        "Compra un vial de 2 ml o pide una muestra del candidato final y úsalo cinco días seguidos en tu rutina normal. Presta atención a cómo huele en el cuello de tu camisa al llegar a casa y si sigues sintiéndote cómodo con él tras ocho horas."
+      ],
+      "callout": {
+        "label": "Regla de la estacionalidad",
+        "text": "Si tu ciudad supera los 35 °C en verano y baja a 5 °C en invierno, adapta el mismo perfume cambiando los sprays: 2 pulverizaciones en la nuca en julio y 4 sprays entre cuello y pecho en enero."
+      }
+    },
+    {
+      "id": "formato-ahorro-para-tu-firma",
+      "heading": "Qué formato comprar para ahorrar si ya tienes perfume firma",
+      "level": 2,
+      "paragraphs": [
+        "Una vez que encuentras tu perfume firma y confirmas que lo usas casi a diario, dejar de comprar frascos pequeños de 50 ml supone un ahorro directo. Pasar a formatos de 100 ml, 150 ml o botellas recargables (refill) reduce el costo por mililitro entre un 25 % y un 40 %.",
+        "Con un uso estándar de 3 sprays diarios, un envase de 100 ml dura unos 11 meses y uno de 150 ml supera el año y medio sin perder propiedades si lo guardas fuera del baño."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor un Eau de Toilette o un Eau de Parfum como perfume firma masculino?",
+      "answer": "El Eau de Parfum suele ofrecer el mejor equilibrio para todo el año, ya que aporta entre 8 y 10 horas de duración con una proyección más pulida y menos alcohólica que muchos EDT."
+    },
+    {
+      "question": "¿Puedo usar un perfume dulce como firma para todo el año?",
+      "answer": "Conviene evitar perfumes muy dulces de vainilla, miel o tabaco como firma única, porque en primavera y verano resultan pesados. Si te gustan los toques cálidos, busca un equilibrio con cítricos o maderas frescas."
+    },
+    {
+      "question": "¿Cuántos perfumes necesito si ya tengo un perfume firma?",
+      "answer": "Con un buen perfume firma cubres el 85 % de tus ocasiones. Si quieres completar tu armario, basta añadir un segundo frasco de 50 ml más cálido y especiado solo para noches de invierno."
+    },
+    {
+      "question": "¿Cuánto cuesta al mes mantener un perfume firma de diseñador?",
+      "answer": "Un frasco de 100 ml de entre 105 € y 130 € usado a razón de 3 sprays diarios dura unos 11 meses, lo que equivale a un gasto aproximado de 10 € a 12 € al mes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-perfumes-hombre-larga-duracion",
+    "dior-sauvage-eau-de-parfum-analisis-duracion-rendimiento",
+    "bleu-de-chanel-eau-de-parfum-analisis-opiniones",
+    "mejores-perfumes-mujer-elegantes-duraderos"
+  ]
+}

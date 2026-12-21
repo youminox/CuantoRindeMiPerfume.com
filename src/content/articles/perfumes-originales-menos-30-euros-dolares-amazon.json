@@ -1,0 +1,342 @@
+{
+  "id": 83,
+  "slug": "perfumes-originales-menos-30-euros-dolares-amazon",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "perfumes-economicos-y-calidad-precio",
+  "title": "Perfumes Originales por Menos de 30 € / $30 en Amazon",
+  "metaDescription": "Los mejores perfumes auténticos de menos de 30 €/$ que superan en duración y calidad a las colonias genéricas. Incluye tabla comparativa y precios en Amazon.",
+  "primaryKeyword": "perfumes originales menos 30 euros dolares",
+  "secondaryKeywords": [
+    "perfumes originales menos 30 euros dolares precio",
+    "perfumes originales menos 30 euros dolares duracion",
+    "perfumes originales menos 30 euros dolares amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en perfumes originales menos 30 euros dolares con modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Nautica Voyage",
+    "Lattafa Fakhar Black",
+    "Lattafa Yara",
+    "Davidoff Cool Water",
+    "Lalique Encre Noire"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "EDT / EDP (100 ml estándar)",
+    "olfactoryFamily": "Acuática, Amaderada, Aromática y Gourmand",
+    "longevityHours": "5 a 10 horas en piel",
+    "spraysRecommended": "3 a 5 pulverizaciones",
+    "bestSeason": "Todo el año (según perfil)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "9 min de lectura",
+  "wordCount": 1734,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores perfumes originales por menos de 30 € o $30 en Amazon ofrecen frascos de 100 ml con fijación real de 6 a 10 horas, muy por encima de las colonias genéricas. Destacan Lattafa Fakhar Black y Lattafa Yara en perfil dulce y moderno, Lalique Encre Noire en maderas de calidad nicho, y Nautica Voyage junto a Davidoff Cool Water como opciones frescas infalibles para diario.",
+  "comparisonTable": {
+    "caption": "Comparativa de perfumes originales económicos en Amazon: duración, sprays y perfil",
+    "headers": [
+      "Marca / Modelo",
+      "Concentración",
+      "Duración en piel",
+      "Sprays / frasco aprox.",
+      "Mejor para"
+    ],
+    "rows": [
+      [
+        "Nautica Voyage",
+        "Eau de Toilette",
+        "5 a 7 horas",
+        "1.000 sprays (100 ml)",
+        "Verano, gimnasio y uso diario"
+      ],
+      [
+        "Lattafa Fakhar Black",
+        "Eau de Parfum",
+        "7 a 9 horas",
+        "1.000 sprays (100 ml)",
+        "Salidas, oficina y todo el año"
+      ],
+      [
+        "Lattafa Yara (Rosa)",
+        "Eau de Parfum",
+        "7 a 9 horas",
+        "1.000 sprays (100 ml)",
+        "Mujer, diario dulce y cremoso"
+      ],
+      [
+        "Davidoff Cool Water",
+        "Eau de Toilette",
+        "5 a 7 horas",
+        "1.250 sprays (125 ml)",
+        "Clima cálido y frescor clásico"
+      ],
+      [
+        "Lalique Encre Noire",
+        "Eau de Toilette",
+        "7 a 9 horas",
+        "1.000 sprays (100 ml)",
+        "Otoño, lluvia y estilo elegante"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Nautica Voyage",
+      "badge": "Rey Fresco Barato",
+      "bestFor": "Quienes buscan un perfume masculino limpio, frutal-acuático y versátil por unos 20 €/$20",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "100 ml (~1.000 sprays)",
+      "longevity": "5 a 7 horas",
+      "priceRange": "18 € – 26 € / $19 – $25",
+      "keySpecs": [
+        "Notas: manzana verde, hojas verdes, flor de loto, cedro y almizcle",
+        "Frasco de 100 ml con atomizador fiable (~0,10 ml/spray)",
+        "~200 aplicaciones con 5 sprays diarios",
+        "Aroma limpio sin estridencias sintéticas"
+      ],
+      "pros": [
+        "Precio imbatible por debajo de 25 €/$25",
+        "Recibe cumplidos constantes en oficina y gimnasio",
+        "Rinde casi 7 horas sobre piel hidratada"
+      ],
+      "cons": [
+        "Poco adecuado para noches frías de invierno",
+        "Proyección moderada tras la tercera hora"
+      ],
+      "analysis": "Nautica Voyage sigue siendo la referencia absoluta cuando buscas un perfume original económico que no huela a colonia genérica de supermercado. Su apertura de manzana verde crujiente y hojas frescas evoluciona hacia un corazón acuático de loto y un fondo limpio de cedro y almizcle. Con 5 pulverizaciones ofrece unas 6 horas reales en primavera y verano. Al rondar los 20 € por 100 ml (1.000 sprays), cada día de uso cuesta apenas 0,10 €.",
+      "queryES": "Nautica Voyage 100 ml",
+      "queryUS": "Nautica Voyage 3.4 oz"
+    },
+    {
+      "name": "Lattafa Fakhar Black",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Uso diario moderno con toque dulce aromático inspirado en perfiles de diseñador",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml (~1.000 sprays)",
+      "longevity": "7 a 9 horas",
+      "priceRange": "22 € – 29 € / $23 – $29",
+      "keySpecs": [
+        "Notas: manzana, bergamota, lavanda, salvia, haba tonka y vetiver",
+        "Concentración EDP en frasco de 100 ml (~1.000 sprays)",
+        "~250 aplicaciones usando 4 sprays diarios",
+        "Gran equilibrio entre frescor inicial y fondo ambarado"
+      ],
+      "pros": [
+        "Duración superior a la media en este rango de precio",
+        "Apto para las cuatro estaciones del año",
+        "Presentación cuidada con tapón metálico pesado"
+      ],
+      "cons": [
+        "Salida algo intensa los primeros 10 minutos",
+        "Perfil dulce aromático muy extendido"
+      ],
+      "analysis": "Lattafa Fakhar Black demuestra por qué la perfumería árabe domina el segmento económico en Amazon. Combina una salida vibrante de manzana y jengibre con lavanda aromática y un fondo cálido de haba tonka y maderas ambaradas. En piel aguanta entre 7 y 9 horas con estela perceptible durante las primeras tres. Su frasco de 100 ml aporta unas 1.000 pulverizaciones, lo que se traduce en más de ocho meses de uso continuo con 4 sprays por puesta.",
+      "queryES": "Lattafa Fakhar Black 100 ml",
+      "queryUS": "Lattafa Fakhar Black 3.4 oz"
+    },
+    {
+      "name": "Lattafa Yara (Frasco Rosa)",
+      "badge": "Top Mujer Económico",
+      "bestFor": "Mujeres que buscan un aroma cremoso de vainilla, orquídea y frutas tropicales por menos de 30 €/$30",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml (~1.000 sprays)",
+      "longevity": "7 a 9 horas",
+      "priceRange": "21 € – 29 € / $22 – $29",
+      "keySpecs": [
+        "Notas: mandarina, heliotropo, orquídea, frutas tropicales, vainilla y almizcle",
+        "Frasco de 100 ml (~1.000 sprays)",
+        "Textura olfativa suave tipo batido cremoso de vainilla",
+        "Fijación destacada en ropa y bufandas"
+      ],
+      "pros": [
+        "Aroma dulce reconfortante que no resulta empalagoso",
+        "Excelente rendimiento en clima templado y frío",
+        "Costo inferior a 0,12 € por aplicación"
+      ],
+      "cons": [
+        "Proyección suave a partir de la cuarta hora",
+        "Atomizador algo rígido en algunas unidades"
+      ],
+      "analysis": "Lattafa Yara en su icónico frasco rosa se ha convertido en un fenómeno de ventas gracias a una mezcla sumamente agradable de orquídea, notas tropicales suaves, vainilla batida y sándalo cremoso. A diferencia de muchos perfumes baratos que huelen a alcohol o azúcar plano, Yara mantiene un secado atalcado y limpio durante 7 a 9 horas. Usando 4 sprays diarios, el envase de 100 ml rinde unas 250 puestas completas.",
+      "queryES": "Lattafa Yara 100 ml",
+      "queryUS": "Lattafa Yara 3.4 oz"
+    },
+    {
+      "name": "Davidoff Cool Water",
+      "badge": "Clásico Infalible",
+      "bestFor": "Hombres que prefieren frescor marino, menta y lavanda clásica en frasco grande",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "125 ml (~1.250 sprays)",
+      "longevity": "5 a 7 horas",
+      "priceRange": "22 € – 29 € / $24 – $29",
+      "keySpecs": [
+        "Notas: agua de mar, menta, lavanda, romero, sándalo y almizcle",
+        "Envase de 125 ml (~1.250 pulverizaciones)",
+        "~250 aplicaciones con 5 sprays diarios",
+        "Fórmula fresca pensada para calor y posducha"
+      ],
+      "pros": [
+        "Formato de 125 ml por debajo de 30 €/$30",
+        "Aroma limpio atemporal para cualquier edad",
+        "Fácil de encontrar original vendido por Amazon"
+      ],
+      "cons": [
+        "En piel seca conviene hidratar antes para pasar de 5 horas",
+        "Perfil clásico muy conocido"
+      ],
+      "analysis": "Creado por Pierre Bourdon, Davidoff Cool Water sigue ofreciendo una calidad aromática notable frente a las colonias genéricas actuales. Su mezcla de menta fresca, lavanda aromática, notas marinas y musgo de roble aporta una sensación inmediata de limpieza masculina. Al comercializarse habitualmente en formato de 125 ml por menos de 30 €, ofrece cerca de 1.250 sprays a un costo mínimo por aplicación.",
+      "queryES": "Davidoff Cool Water 125 ml",
+      "queryUS": "Davidoff Cool Water 4.2 oz"
+    },
+    {
+      "name": "Lalique Encre Noire",
+      "badge": "Calidad Nicho",
+      "bestFor": "Amantes de las maderas oscuras, el vetiver terroso y el ciprés con presupuesto bajo",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "100 ml (~1.000 sprays)",
+      "longevity": "7 a 9 horas",
+      "priceRange": "22 € – 29 € / $25 – $30",
+      "keySpecs": [
+        "Notas: ciprés, vetiver de Haití, vetiver Bourbon, cachemira y almizcle",
+        "Frasco pesado de vidrio negro con tapón de madera",
+        "~250 a 333 aplicaciones con 3 o 4 sprays",
+        "Compuesta por la perfumista Nathalie Lorson"
+      ],
+      "pros": [
+        "Huele a perfume nicho de más de 150 €",
+        "Fijación sólida de 7 a 9 horas pese a ser EDT",
+        "Cero dulzor artificial; elegante y sobrio"
+      ],
+      "cons": [
+        "No es una compra a ciegas fácil si solo te gustan aromas dulces",
+        "Orientado sobre todo a otoño, invierno y días nublados"
+      ],
+      "analysis": "Lalique Encre Noire es la joya oculta de la perfumería económica. Por menos de 30 €/$30 obtienes una composición artística centrada en dos variedades de vetiver, ciprés húmedo y madera de cachemira. Tiene un carácter serio, bosque húmedo y tinta oscura que sorprende por su duración de hasta 9 horas en piel y su presentación de lujo.",
+      "queryES": "Lalique Encre Noire 100 ml",
+      "queryUS": "Lalique Encre Noire 3.3 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-elegir-originales-economicos",
+      "heading": "Por qué un perfume original de 25 € supera a las colonias de imitación",
+      "level": 2,
+      "paragraphs": [
+        "Muchos compradores asumen que por debajo de 30 €/$30 solo existen colonias genéricas que desaparecen a la hora. Sin embargo, casas consolidadas como Lalique, Davidoff o Nautica amortizaron sus fórmulas hace años, lo que les permite vender frascos de 100 ml con aceites de gran calidad a precios muy bajos.",
+        "Al mismo tiempo, marcas árabes como Lattafa trabajan con márgenes comerciales ajustados y sin grandes campañas de televisión, destinando el presupuesto a concentraciones Eau de Parfum con fijadores modernos de alto rendimiento."
+      ],
+      "bullets": [
+        "Evolución real en tres fases (salida, corazón y fondo), sin olor plano a alcohol.",
+        "Atomizadores calibrados que entregan ~0,10 ml en bruma uniforme.",
+        "Mejor fijación en piel: entre 6 y 9 horas reales frente a 1 o 2 horas de una colonia barata."
+      ]
+    },
+    {
+      "id": "tabla-costo-por-uso-menos-30",
+      "heading": "Costo real por aplicación en Amazon por debajo de 30 €/$30",
+      "level": 2,
+      "paragraphs": [
+        "Analizar el precio por mililitro y por día de uso deja claro por qué estos cinco modelos representan la mejor compra inteligente en perfumería económica."
+      ],
+      "table": {
+        "caption": "Estimación de aplicaciones totales y gasto por puesta con 10 sprays/ml",
+        "headers": [
+          "Perfume",
+          "Volumen / Sprays",
+          "Dosis diaria",
+          "Puestas totales",
+          "Costo aprox. por día"
+        ],
+        "rows": [
+          [
+            "Nautica Voyage",
+            "100 ml (~1.000)",
+            "5 sprays",
+            "200 puestas",
+            "0,10 € – 0,13 €"
+          ],
+          [
+            "Lattafa Fakhar Black",
+            "100 ml (~1.000)",
+            "4 sprays",
+            "250 puestas",
+            "0,09 € – 0,12 €"
+          ],
+          [
+            "Lattafa Yara",
+            "100 ml (~1.000)",
+            "4 sprays",
+            "250 puestas",
+            "0,09 € – 0,12 €"
+          ],
+          [
+            "Davidoff Cool Water",
+            "125 ml (~1.250)",
+            "5 sprays",
+            "250 puestas",
+            "0,09 € – 0,12 €"
+          ],
+          [
+            "Lalique Encre Noire",
+            "100 ml (~1.000)",
+            "3 sprays",
+            "333 puestas",
+            "0,07 € – 0,09 €"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-evitar-falsificaciones-amazon",
+      "heading": "Cómo verificar que compras un frasco original en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar perfumes populares por debajo de 30 €/$30 en Amazon ES o Amazon US, revisa siempre el apartado de «Vendido por» debajo del botón de compra. Prioriza unidades vendidas y enviadas directamente por Amazon o por perfumerías oficiales autorizadas.",
+        "También conviene comprobar el código de lote (batch code) impreso en la base de la caja y en el propio cristal al recibir el pedido: ambos números deben coincidir exactamente y el celofán exterior debe llegar sellado de fábrica sin doble pegado."
+      ],
+      "callout": {
+        "label": "Truco para comprar al mejor precio",
+        "text": "Los precios de diseñadores clásicos como Nautica Voyage o Lalique Encre Noire fluctúan entre 18 € y 35 € según la semana. Añadirlos a tu lista de deseos permite cazarlos cuando bajan del umbral de 25 €/$25."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu perfume económico ideal según el uso diario",
+    "paragraphs": [
+      "Si necesitas una fragancia fresca para todos los días, deporte o climas cálidos, Nautica Voyage y Davidoff Cool Water son apuestas seguras por su ligereza y facilidad de uso. Nautica destaca por su toque verde de manzana más juvenil, mientras que Cool Water aporta un frescor marino aromático más clásico.",
+      "Cuando buscas mayor presencia, duración por encima de las 7 horas y un perfil más actual para citas o trabajo en ambientes climatizados, Lattafa Fakhar Black (masculino/versátil) y Lattafa Yara (femenino cremoso) ofrecen concentraciones Eau de Parfum difíciles de igualar por menos de 30 €/$30.",
+      "Por último, si valoras la perfumería amaderada seria, sin dulzor y con personalidad única para días lluviosos, otoño o invierno, Lalique Encre Noire te dará una experiencia olfativa de autor pagando menos de diez céntimos por cada puesta."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los perfumes de menos de 30 € en Amazon son realmente originales?",
+      "answer": "Sí, siempre que los compres vendidos y enviados por Amazon o distribuidores autorizados. Marcas como Nautica, Davidoff, Lalique y Lattafa tienen precios oficiales económicos por volumen de producción y menor gasto publicitario."
+    },
+    {
+      "question": "¿Cuál de estos cinco perfumes dura más horas en la piel?",
+      "answer": "Lattafa Fakhar Black, Lattafa Yara y Lalique Encre Noire lideran la lista con entre 7 y 9 horas reales en piel hidratada, superando fácilmente las 12 horas sobre la ropa."
+    },
+    {
+      "question": "¿Qué perfume económico recomiendan para regalar sin arriesgar?",
+      "answer": "Para hombre, Lattafa Fakhar Black o Nautica Voyage gustan a casi todo el mundo. Para mujer, Lattafa Yara es muy fácil de llevar gracias a su vainilla suave y cremosa."
+    },
+    {
+      "question": "¿Por qué Lalique Encre Noire es tan barato si tiene calidad nicho?",
+      "answer": "Lalique es una casa histórica de cristal que no invierte en anuncios masivos para esta línea, manteniendo su precio accesible desde hace más de una década."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-perfumes-economicos-hombre-calidad-precio",
+    "nautica-voyage-eau-de-toilette-analisis-calidad-precio",
+    "mejores-perfumes-economicos-mujer-amazon",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

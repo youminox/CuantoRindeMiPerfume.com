@@ -1,0 +1,282 @@
+{
+  "id": 145,
+  "slug": "mejores-perfumes-lancome-la-vie-est-belle-idole",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "perfumes-disenador-mujer",
+  "title": "Mejores Perfumes Lancôme: La Vie Est Belle, Idôle y Trésor",
+  "metaDescription": "Comparativa de los perfumes femeninos más duraderos de Lancôme con detalle de notas, recargas y costo por puesta. Incluye tabla comparativa y precios en Amazon.",
+  "primaryKeyword": "mejores perfumes lancome",
+  "secondaryKeywords": [
+    "mejores perfumes lancome precio",
+    "mejores perfumes lancome duracion",
+    "mejores perfumes lancome amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) centrada en mejores perfumes lancome con modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Lancôme La Vie Est Belle",
+    "Lancôme Idôle EDP",
+    "Lancôme La Nuit Trésor",
+    "Lancôme Miracle"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "Eau de Parfum",
+    "olfactoryFamily": "Floral Gourmand / Chipre Limpio",
+    "longevityHours": "7 a 12 horas en piel",
+    "spraysRecommended": "2 a 4 pulverizaciones",
+    "bestSeason": "Todo el año según modelo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1443,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores perfumes de Lancôme combinan alta fijación con formatos recargables que reducen el costo por puesta: La Vie Est Belle EDP lidera en duración (10 a 12 horas) con iris y praliné; Idôle EDP ofrece un floral chipre limpio ideal para oficina; La Nuit Trésor domina las noches frías con frambuesa e incienso; y Miracle sigue siendo la opción fresca más ligera para diario.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores perfumes Lancôme en Amazon por duración y costo de uso",
+    "headers": [
+      "Perfume Lancôme",
+      "Estilo olfativo",
+      "Duración en piel",
+      "Sprays recomendados",
+      "Mejor ocasión"
+    ],
+    "rows": [
+      [
+        "La Vie Est Belle EDP",
+        "Floral gourmand (iris y praliné)",
+        "10 a 12 horas",
+        "2 a 3 sprays",
+        "Otoño, invierno y eventos"
+      ],
+      [
+        "Idôle EDP",
+        "Floral chipre limpio (rosa y almizcle)",
+        "7 a 8 horas",
+        "3 a 4 sprays",
+        "Oficina, primavera y uso diario"
+      ],
+      [
+        "La Nuit Trésor EDP",
+        "Oriental gourmand (frambuesa e incienso)",
+        "9 a 11 horas",
+        "2 a 3 sprays",
+        "Noches frías y citas románticas"
+      ],
+      [
+        "Miracle EDP",
+        "Floral especiado fresco (lichi y fresia)",
+        "6 a 7 horas",
+        "4 a 5 sprays",
+        "Mañanas cálidas y verano"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lancôme La Vie Est Belle",
+      "badge": "Más Duradero",
+      "bestFor": "Quienes buscan máxima estela, fijación superior a 10 horas y frasco recargable",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 100 ml (recargable)",
+      "longevity": "10 a 12 horas",
+      "priceRange": "85 € – 120 €",
+      "keySpecs": [
+        "Notas: iris pallida, jazmín, flor de azahar, pachulí y praliné",
+        "Frasco recargable de 100 ml (~1.000 sprays)",
+        "Estela amplia durante las primeras 4 horas"
+      ],
+      "pros": [
+        "Rendimiento sobresaliente: 2 sprays cubren toda la jornada",
+        "Sistema de recarga oficial de 100 ml que ahorra vidrio y dinero",
+        "Secado reconocible y muy elogiado en climas frescos"
+      ],
+      "cons": [
+        "Puede resultar empalagoso en verano si se aplican más de 2 sprays",
+        "Aroma muy extendido"
+      ],
+      "analysis": "Lancôme La Vie Est Belle EDP sigue siendo uno de los perfumes femeninos con mayor fijación del mercado de diseñador. Su secreto está en la combinación de iris empolvado y pachulí con un acorde dulce de praliné y vainilla que se adhiere a la piel entre 10 y 12 horas. Gracias a su potencia, bastan 2 o 3 pulverizaciones por puesta: el frasco de 100 ml rinde entre 330 y 500 aplicaciones, y al ser recargable permite reponerlo a menor precio.",
+      "queryES": "Lancome La Vie Est Belle Eau de Parfum 100 ml",
+      "queryUS": "Lancome La Vie Est Belle Eau de Parfum 3.4 oz"
+    },
+    {
+      "name": "Lancôme Idôle EDP",
+      "badge": "Mejor para Oficina",
+      "bestFor": "Uso diario moderno, ambientes profesionales y amantes de la rosa limpia",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 100 ml (recargable)",
+      "longevity": "7 a 8 horas",
+      "priceRange": "80 € – 115 €",
+      "keySpecs": [
+        "Notas: pera, bergamota, rosa de Isparta, jazmín y almizcle blanco",
+        "Frasco ultradelgado de 15 mm de grosor",
+        "Perfil chipre limpio sin carga gourmand"
+      ],
+      "pros": [
+        "Fresco, femenino y nada invasivo en espacios cerrados",
+        "Ideal para llevar en el bolso y usar de enero a diciembre",
+        "También disponible en formato recargable"
+      ],
+      "cons": [
+        "El frasco ultraplano de 100 ml es inestable de pie sin su base",
+        "Proyección moderada frente a La Vie Est Belle"
+      ],
+      "analysis": "Lancôme Idôle EDP fue creado precisamente para el público que encontraba La Vie Est Belle demasiado dulce. Aquí manda una rosa luminosa y moderna acompañada de pera jugosa y un fondo limpio de almizcle blanco y cedro. Ofrece entre 7 y 8 horas constantes en piel con 3 o 4 sprays, manteniendo un aura impecable de oficina que no cansa ni en días calurosos.",
+      "queryES": "Lancome Idole Eau de Parfum 100 ml",
+      "queryUS": "Lancome Idole Eau de Parfum 3.4 oz"
+    },
+    {
+      "name": "Lancôme La Nuit Trésor",
+      "badge": "Mejor Nocturno",
+      "bestFor": "Citas nocturnas, cenas de invierno y amantes de los aromas sensuales intensos",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 100 ml",
+      "longevity": "9 a 11 horas",
+      "priceRange": "80 € – 115 €",
+      "keySpecs": [
+        "Notas: pera, bergamota, rosa negra, orquídea de vainilla, frambuesa e incienso",
+        "Frasco diamante multifacetado",
+        "Gran fijación en ropa de abrigo y bufandas"
+      ],
+      "pros": [
+        "Equilibrio adictivo entre fruta oscura, praliné y un toque ahumado",
+        "Dura toda la noche con solo 2 o 3 pulverizaciones"
+      ],
+      "cons": [
+        "Poco apto para mañanas de verano o gimnasio",
+        "El tapón-frasco en forma de diamante requiere apoyarse tumbado"
+      ],
+      "analysis": "Lancôme La Nuit Trésor lleva el perfil nocturno de la casa a un terreno más misterioso y sensual. Combina frambuesa y lichi con rosa negra, vainilla oscura, praliné y un hilo de incienso y papiro que le da profundidad. En piel supera fácilmente las 9 a 11 horas con 2 o 3 sprays, compitiendo de tú a tú con fragancias de lujo mucho más caras.",
+      "queryES": "Lancome La Nuit Tresor Eau de Parfum 100 ml",
+      "queryUS": "Lancome La Nuit Tresor Eau de Parfum 3.4 oz"
+    },
+    {
+      "name": "Lancôme Miracle",
+      "badge": "Clásico Fresco",
+      "bestFor": "Mañanas de primavera y verano, climas húmedos y gustos florales ligeros",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 100 ml",
+      "longevity": "6 a 7 horas",
+      "priceRange": "55 € – 80 €",
+      "keySpecs": [
+        "Notas: lichi, fresia, magnolia, jengibre, pimienta y jazmín",
+        "Precio habitualmente más accesible que Idôle y La Vie Est Belle",
+        "1.000 sprays aproximados en el envase de 100 ml"
+      ],
+      "pros": [
+        "Sensación inmediata de limpieza, energía y frescura floral",
+        "Excelente relación calidad-precio en Amazon"
+      ],
+      "cons": [
+        "Menor longevidad que sus hermanos más recientes (6 a 7 horas)"
+      ],
+      "analysis": "Lanzado en el año 2000, Lancôme Miracle demuestra que un floral especiado con lichi, fresia y jengibre no pasa de moda. No busca llenar habitaciones con dulzor, sino acompañar con limpieza y vitalidad durante 6 a 7 horas. Con un precio sensiblemente más bajo en Amazon, es la compra más lógica de la marca para clima cálido.",
+      "queryES": "Lancome Miracle Eau de Parfum 100 ml",
+      "queryUS": "Lancome Miracle Eau de Parfum 3.4 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "recargas-y-rendimiento-lancome",
+      "heading": "El ahorro real de las recargas oficiales en Lancôme",
+      "level": 2,
+      "paragraphs": [
+        "Lancôme ha apostado fuerte por los frascos recargables tanto en La Vie Est Belle como en Idôle. Al comprar el frasco recargable de 100 ml la primera vez y adquirir posteriormente la botella de recarga (refill) de 100 ml, el ahorro habitual ronda entre un 20 % y un 28 % respecto a comprar un envase nuevo completo.",
+        "Teniendo en cuenta que 100 ml entregan unos 1.000 sprays estándar (~0,10 ml/spray) y que La Vie Est Belle solo pide 2 o 3 pulsaciones por puesta, una sola recarga cubre más de un año de uso frecuente."
+      ],
+      "callout": {
+        "label": "Compatibilidad de recarga",
+        "text": "Antes de pedir un refill de La Vie Est Belle o Idôle en Amazon, comprueba que tu frasco actual tenga cuello desenroscable (modelos fabricados a partir de 2022–2023)."
+      }
+    },
+    {
+      "id": "como-elegir-entre-la-vie-est-belle-e-idole",
+      "heading": "La Vie Est Belle vs Idôle vs La Nuit Trésor: cuál encaja contigo",
+      "level": 2,
+      "paragraphs": [
+        "La elección dentro del catálogo de Lancôme depende básicamente de tu tolerancia al dulzor y de la temperatura habitual de tu ciudad. Si vives en zonas frescas o buscas un aroma envolvente que deje huella al entrar en un restaurante, La Vie Est Belle (más luminoso y empolvado) o La Nuit Trésor (más frutal y nocturno) son apuestas seguras.",
+        "En cambio, si trabajas en oficina, vives en clima cálido o prefieres perfumes florales limpios con sensación de ducha reciente, Idôle EDP y Miracle te darán mucha más libertad diaria sin riesgo de saturar."
+      ]
+    },
+    {
+      "id": "dosis-recomendada-por-modelo",
+      "heading": "Tabla de dosificación y costo aproximado por aplicación",
+      "level": 2,
+      "paragraphs": [
+        "Ajustar los sprays a cada perfume de Lancôme marca la diferencia entre una estela elegante y un exceso cansino. Con esta referencia de 100 ml (~1.000 sprays) puedes estimar cuánto te durará cada frasco."
+      ],
+      "table": {
+        "caption": "Puestas estimadas y costo por aplicación en frascos de 100 ml de Lancôme",
+        "headers": [
+          "Modelo",
+          "Dosis óptima",
+          "Puestas por 100 ml",
+          "Costo aprox. por puesta"
+        ],
+        "rows": [
+          [
+            "La Vie Est Belle EDP",
+            "2 a 3 sprays",
+            "333 a 500 puestas",
+            "0,21 € – 0,33 €"
+          ],
+          [
+            "Idôle EDP",
+            "3 a 4 sprays",
+            "250 a 333 puestas",
+            "0,27 € – 0,42 €"
+          ],
+          [
+            "La Nuit Trésor EDP",
+            "2 a 3 sprays",
+            "333 a 500 puestas",
+            "0,20 € – 0,32 €"
+          ],
+          [
+            "Miracle EDP",
+            "4 a 5 sprays",
+            "200 a 250 puestas",
+            "0,24 € – 0,38 €"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para comprar tu perfume Lancôme en Amazon",
+    "paragraphs": [
+      "Si buscas el mejor rendimiento puro y te gustan los aromas dulces con iris y pachulí, La Vie Est Belle EDP de 100 ml es difícil de superar en duración y rentabilidad por spray. Para noches especiales y climas fríos con un giro más sensual de frambuesa y rosa negra, La Nuit Trésor ofrece una fijación similar con menos presencia en la calle.",
+      "Para el día a día en oficina o climas cálidos, Idôle EDP es la alternativa moderna y limpia más equilibrada, mientras que Miracle sigue siendo el clásico fresco con el precio más amable de la firma."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el perfume de Lancôme que más dura en piel?",
+      "answer": "La Vie Est Belle Eau de Parfum lidera en duración con 10 a 12 horas reales en piel, seguido muy de cerca por La Nuit Trésor EDP (9 a 11 horas)."
+    },
+    {
+      "question": "¿Qué diferencia hay entre La Vie Est Belle e Idôle?",
+      "answer": "La Vie Est Belle es un floral gourmand intenso y dulce basado en iris, praliné y pachulí. Idôle es un floral chipre mucho más ligero, limpio y fresco protagonizado por rosa, pera y almizcle blanco."
+    },
+    {
+      "question": "¿Merece la pena comprar la recarga de Lancôme?",
+      "answer": "Sí. Siempre que ya tengas un frasco recargable con rosca, el refill de 100 ml reduce el precio por mililitro cerca de un 25 % frente al envase estándar."
+    },
+    {
+      "question": "¿Miracle EDP sigue siendo buena opción para verano?",
+      "answer": "Totalmente. Su mezcla de lichi, fresia, jengibre y pimienta suave funciona muy bien con calor y humedad, donde los perfumes gourmand resultarían pesados."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-perfumes-mujer-elegantes-duraderos",
+    "carolina-herrera-good-girl-perfume-analisis-duracion",
+    "yves-saint-laurent-libre-eau-de-parfum-analisis",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

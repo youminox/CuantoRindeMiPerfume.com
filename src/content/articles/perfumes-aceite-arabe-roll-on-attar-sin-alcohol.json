@@ -1,0 +1,249 @@
+{
+  "id": 67,
+  "slug": "perfumes-aceite-arabe-roll-on-attar-sin-alcohol",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "perfumes-arabes-hombre-y-mujer",
+  "title": "Perfumes en Aceite Árabe (Roll-On Attar) Sin Alcohol",
+  "metaDescription": "Análisis de aceites concentrados de Swiss Arabian y Al-Rehab: por qué 12 ml rinden tanto como 100 ml en spray y cómo usarlos. Precios en Amazon.",
+  "primaryKeyword": "perfumes aceite arabe roll on sin alcohol",
+  "secondaryKeywords": [
+    "perfumes aceite arabe roll on sin alcohol precio",
+    "perfumes aceite arabe roll on sin alcohol duracion",
+    "perfumes aceite arabe roll on sin alcohol amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en perfumes aceite arabe roll on sin alcohol con modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Swiss Arabian Jamila Perfume Oil",
+    "Swiss Arabian Layali Rouge Oil",
+    "Al-Rehab Choco Musk Roll-On",
+    "Lattafa Yara Perfume Oil"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "Concentrated Perfume Oil (0 % Alcohol)",
+    "olfactoryFamily": "Floral Frutal, Gourmand y Almizcle Árabe",
+    "longevityHours": "10 a 16 horas en piel",
+    "spraysRecommended": "2 a 3 toques de roll-on / varilla",
+    "bestSeason": "Todo el año (según perfil)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "8 min de lectura",
+  "wordCount": 1499,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los perfumes en aceite árabe (roll-on y attar sin alcohol) eliminan el etanol para fijarse directamente en la piel entre 10 y 16 horas sin resecar. Un frasco de 6 a 20 ml rinde entre 120 y 300 aplicaciones con dos toques diarios; en Amazon destacan Swiss Arabian Jamila, Layali Rouge, Al-Rehab Choco Musk y Lattafa Yara Oil.",
+  "comparisonTable": {
+    "caption": "Comparativa de aceites concentrados árabes sin alcohol más vendidos en Amazon",
+    "headers": [
+      "Aceite / Roll-on",
+      "Formato",
+      "Perfil olfativo",
+      "Duración en piel",
+      "Costo aprox. por puesta"
+    ],
+    "rows": [
+      [
+        "Swiss Arabian Jamila Oil",
+        "15 ml (varilla)",
+        "Floral limpio, manzana y sándalo",
+        "10 a 14 horas",
+        "0,08 € – 0,11 €"
+      ],
+      [
+        "Swiss Arabian Layali Rouge",
+        "15 ml (varilla)",
+        "Frutal tropical, papaya, coco y ámbar",
+        "10 a 13 horas",
+        "0,08 € – 0,12 €"
+      ],
+      [
+        "Al-Rehab Choco Musk Roll-On",
+        "6 ml (roll-on)",
+        "Vainilla cremosa, chocolate y almizcle",
+        "8 a 11 horas",
+        "0,04 € – 0,06 €"
+      ],
+      [
+        "Lattafa Yara Perfume Oil",
+        "20 ml (gotero/varilla)",
+        "Orquídea, frutas tropicales y vainilla",
+        "10 a 12 horas",
+        "0,06 € – 0,09 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Swiss Arabian Jamila Perfume Oil",
+      "badge": "Más Elegante",
+      "bestFor": "Uso diario femenino en oficina o entretiempo buscando un floral frutal limpio y muy duradero",
+      "concentration": "Concentrated Perfume Oil (Sin Alcohol)",
+      "bottleSize": "15 ml (~250 aplicaciones)",
+      "longevity": "10 a 14 horas",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "Notas: manzana, mermelada de rosa, jazmín, orquídea, sándalo y almizcle",
+        "Frasco ornamental de 15 ml con aplicador de varilla de cristal",
+        "Fórmula 0 % alcohol suave con pieles sensibles"
+      ],
+      "pros": [
+        "Aroma pulcro y luminoso sin notas orientales pesadas",
+        "Fija más de 12 horas con apenas dos toques en muñecas y cuello"
+      ],
+      "cons": [
+        "El aplicador de varilla requiere cuidado para no verter exceso"
+      ],
+      "analysis": "Jamila de Swiss Arabian rompe el mito de que todos los aceites árabes huelen a oud o especias intensas. Su composición gira en torno a una manzana jugosa mezclada con rosa suave, magnolia y un fondo cremoso de sándalo y almizcle blanco. Al no llevar alcohol, evita esa ráfaga punzante de los primeros segundos y evoluciona de forma gradual durante 10 a 14 horas. Con dos pequeños toques por puesta, el frasco de 15 ml supera las 250 aplicaciones reales.",
+      "queryES": "Swiss Arabian Jamila Perfume Oil 15 ml",
+      "queryUS": "Swiss Arabian Jamila Perfume Oil 0.5 oz"
+    },
+    {
+      "name": "Swiss Arabian Layali Rouge Oil",
+      "badge": "Frutal Tropical",
+      "bestFor": "Primavera, verano y amantes de los aromas frutales exóticos dulces con fondo ambarado",
+      "concentration": "Concentrated Perfume Oil (Sin Alcohol)",
+      "bottleSize": "15 ml (~250 aplicaciones)",
+      "longevity": "10 a 13 horas",
+      "priceRange": "20 € – 28 €",
+      "keySpecs": [
+        "Notas: papaya, limón, piña, hibisco, melocotón, sándalo y coco",
+        "Excelente base para layering bajo perfumes florales o avainillados",
+        "Envase compacto apto para bolso y equipaje de mano"
+      ],
+      "pros": [
+        "Gran persistencia para ser un perfil frutal tropical",
+        "No irrita ni reseca la piel en climas cálidos"
+      ],
+      "cons": [
+        "Perfil marcadamente dulce que puede resultar juvenil para eventos formales"
+      ],
+      "analysis": "Layali Rouge ofrece una explosión frutal de papaya, piña y melocotón suavizada por flor de hibisco y una base cremosa de coco y sándalo. Mientras los sprays frutales económicos suelen desaparecer en tres horas, esta concentración en aceite mantiene el dulzor tropical pegado a la piel entre 10 y 13 horas. Funciona de maravilla tanto solo como combinado debajo de un EDP ligero para multiplicar su fijación.",
+      "queryES": "Swiss Arabian Layali Rouge Perfume Oil 15 ml",
+      "queryUS": "Swiss Arabian Layali Rouge Perfume Oil 0.5 oz"
+    },
+    {
+      "name": "Al-Rehab Choco Musk Roll-On (6 ml)",
+      "badge": "Mejor Económico",
+      "bestFor": "Amantes de la vainilla cálida, el cacao dulce y quienes quieren probar el formato roll-on por menos de 10 €",
+      "concentration": "Concentrated Perfume Oil (Sin Alcohol)",
+      "bottleSize": "6 ml (~120 aplicaciones)",
+      "longevity": "8 a 11 horas",
+      "priceRange": "6 € – 10 €",
+      "keySpecs": [
+        "Notas: vainilla, chocolate con leche, canela, rosa y almizcle blanco",
+        "Formato roll-on de bolsillo de 6 ml con bola metálica",
+        "Uno de los perfumes gourmand más populares de Amazon"
+      ],
+      "pros": [
+        "Precio mínimo con duración real superior a 8 horas",
+        "Tamaño diminuto ideal para llevar en cualquier bolsillo o neceser"
+      ],
+      "cons": [
+        "Aroma gourmand muy literal (recuerda a galleta de vainilla y cacao)",
+        "La bola del roll-on puede recoger células de la piel si se usa sobre piel sucia"
+      ],
+      "analysis": "Al-Rehab Choco Musk en roll-on de 6 ml es la puerta de entrada más económica a los aceites árabes. Huele directamente a vainilla tibia, chocolate suave y un toque de canela sobre almizcle limpio. Pese a su diminuto tamaño de 6 ml, dos pasadas de bola en las muñecas y detrás de las orejas rinden alrededor de 120 usos completos, dejando un costo por aplicación cercano a los cinco céntimos.",
+      "queryES": "Al Rehab Choco Musk roll on 6 ml",
+      "queryUS": "Al Rehab Choco Musk roll on 6 ml"
+    },
+    {
+      "name": "Lattafa Yara Perfume Oil (20 ml)",
+      "badge": "Favorito Actual",
+      "bestFor": "Seguidoras del famoso Yara rosa que buscan mayor fijación en piel y formato portátil sin alcohol",
+      "concentration": "Concentrated Perfume Oil (Sin Alcohol)",
+      "bottleSize": "20 ml (~300 aplicaciones)",
+      "longevity": "10 a 12 horas",
+      "priceRange": "16 € – 24 €",
+      "keySpecs": [
+        "Notas: orquídea, heliotropo, mandarina, acorde tropical, vainilla y sándalo",
+        "Versión concentrada en aceite del éxito viral Lattafa Yara",
+        "20 ml con rendimiento equivalente a más de 100 ml de spray"
+      ],
+      "pros": [
+        "Suavidad cremosa atalcada de vainilla y frutas sin estridencias",
+        "Prolonga la duración del Yara EDP cuando se usan juntos"
+      ],
+      "cons": [
+        "Estela moderada; está pensado para disfrutarse en distancia corta"
+      ],
+      "analysis": "La versión en aceite de Lattafa Yara conserva el carácter cremoso, lactónico y avainillado del frasco rosa original, pero concentra la fórmula en 20 ml sin alcohol. En piel aguanta entre 10 y 12 horas con un secado aterciopelado de sándalo y almizcle. Si ya tienes el spray de 100 ml, aplicar primero una gota de Yara Oil en los puntos de pulso duplica la presencia durante todo el día.",
+      "queryES": "Lattafa Yara Perfume Oil 20 ml",
+      "queryUS": "Lattafa Yara Concentrated Perfume Oil 20 ml"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-roll-on-attar-y-spray",
+      "heading": "Por qué el aceite sin alcohol dura más horas en la piel",
+      "level": 2,
+      "paragraphs": [
+        "Un perfume convencional contiene entre un 75 % y un 85 % de alcohol desnaturalizado. Al pulverizarlo, el etanol se evapora con rapidez y arrastra consigo las notas volátiles hacia el aire: eso produce una gran nube inicial, pero también reseca la capa superficial de la piel y acelera la pérdida del aroma.",
+        "Los aceites árabes (conocidos tradicionalmente como attar o Concentrated Perfume Oil) sustituyen el alcohol por aceites portadores neutros o resinas aromáticas. Al no evaporarse de golpe, se funden con el manto lipídico natural de tu piel y liberan las moléculas de forma lenta y continua durante 10 a 16 horas."
+      ],
+      "bullets": [
+        "Cero escozor: no irrita pieles secas, sensibles o recién depiladas.",
+        "Sin evaporación en el frasco: no pierde notas de salida por volatilización al abrirlo.",
+        "Apto para viajes: formatos de 6 a 20 ml pasan cualquier control de aeropuerto sin problema."
+      ]
+    },
+    {
+      "id": "como-aplicar-roll-on-sin-manchar",
+      "heading": "Cómo aplicar correctamente un roll-on o varilla sin manchar la ropa",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del spray, un aceite concentrado nunca debe aplicarse directamente sobre camisas, vestidos o bufandas, porque su base oleosa puede dejar cercos grasos difíciles de eliminar en tejidos claros.",
+        "Aplícalo siempre sobre la piel limpia y seca tras la ducha en los puntos de pulso cálidos: interior de las muñecas, detrás de los lóbulos de las orejas, base del cuello o cara interna de los codos. Deja que la piel absorba el aceite durante 60 segundos antes de vestirte y evita frotar las muñecas entre sí."
+      ],
+      "callout": {
+        "label": "Mantenimiento del roll-on",
+        "text": "Aplica el roll-on siempre sobre piel recién lavada. Si lo pasas sobre piel con crema solar o sudor, la bola metálica arrastra residuos al interior del frasco y puede enturbiar el aceite con el tiempo."
+      }
+    },
+    {
+      "id": "rendimiento-real-ml-aceite-vs-spray",
+      "heading": "Equivalencia real: cuánto rinde un aceite de 6, 12 o 20 ml",
+      "level": 2,
+      "paragraphs": [
+        "En un atomizador normal, cada pulsación gasta unos 0,10 ml; una puesta habitual de 4 sprays consume 0,40 ml. En cambio, dos toques de varilla o dos pasadas cortas de roll-on apenas consumen entre 0,05 y 0,07 ml de aceite concentrado.",
+        "Eso significa que un pequeño envase de 15 ml rinde alrededor de 250 puestas completas: prácticamente lo mismo que un perfume de 100 ml en spray usado a 4 pulverizaciones diarias."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu primer perfume en aceite árabe en Amazon",
+    "paragraphs": [
+      "Si nunca has usado formatos roll-on o varilla y quieres probar sin gastar mucho, Al-Rehab Choco Musk (6 ml) es una compra segura si te gustan la vainilla y el cacao. Para un perfil más sofisticado y duradero en formato de regalo o uso diario de oficina, Swiss Arabian Jamila (15 ml) destaca por su limpieza floral.",
+      "Recuerda que los aceites proyectan menos a distancia que los sprays con alcohol, pero ganan en intimidad, duración total y cuidado de la piel. Si buscas estela amplia, úsalos como base debajo de tu Eau de Parfum favorito."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los perfumes en aceite árabe caducan más rápido que los de alcohol?",
+      "answer": "Al contrario, si se mantienen limpios y lejos del calor directo suelen conservarse entre 3 y 5 años. Solo conviene aplicar el roll-on sobre piel limpia para evitar contaminar el aceite."
+    },
+    {
+      "question": "¿Huelen menos fuerte que un perfume en spray?",
+      "answer": "Proyectan a menor distancia (alrededor de medio metro), pero duran muchas más horas pegados a la piel porque no se evaporan con el alcohol."
+    },
+    {
+      "question": "¿Puedo usar un aceite árabe sin alcohol si tengo piel sensible?",
+      "answer": "Sí, la ausencia de etanol elimina la sequedad e irritación habitual de los sprays. No obstante, realiza siempre una pequeña prueba en el antebrazo si eres alérgico a fragancias."
+    },
+    {
+      "question": "¿Cuánto dura un roll-on de 6 ml como Al-Rehab Choco Musk?",
+      "answer": "Aplicando dos toques al día en muñecas y cuello, un roll-on de 6 ml ofrece entre 100 y 120 aplicaciones completas, es decir, de 3 a 4 meses de uso diario."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-perfumes-arabes-hombre-amazon",
+    "mejores-perfumes-arabes-mujer-amazon",
+    "lattafa-khamrah-perfume-arabe-analisis-duracion",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

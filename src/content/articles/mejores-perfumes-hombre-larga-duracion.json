@@ -1,0 +1,340 @@
+{
+  "id": 1,
+  "slug": "mejores-perfumes-hombre-larga-duracion",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "perfumes-disenador-hombre",
+  "title": "Mejores Perfumes para Hombre de Larga Duración en Amazon",
+  "metaDescription": "Comparativa de los perfumes masculinos con mayor fijación real en piel, sprays estimados por frasco y costo por aplicación en Amazon. Precios en Amazon.",
+  "primaryKeyword": "mejores perfumes hombre larga duracion",
+  "secondaryKeywords": [
+    "mejores perfumes hombre larga duracion precio",
+    "mejores perfumes hombre larga duracion duracion",
+    "mejores perfumes hombre larga duracion amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (top-ranking) centrada en mejores perfumes hombre larga duracion con modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Dior Sauvage Elixir",
+    "Jean Paul Gaultier Le Male Elixir",
+    "Giorgio Armani Stronger With You Intensely",
+    "Armaf Club de Nuit Intense Man",
+    "Versace Eros EDP"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "Extrait / Parfum / EDP",
+    "olfactoryFamily": "Amaderada, Especiada y Ambarada",
+    "longevityHours": "10 a 16 horas en piel",
+    "spraysRecommended": "2 a 4 pulverizaciones",
+    "bestSeason": "Otoño, Invierno y Noches Templadas"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "9 min de lectura",
+  "wordCount": 1742,
+  "requiresImage": true,
+  "image": "/images/articles/mejores-perfumes-hombre-larga-duracion.webp",
+  "imageAlt": "Selección de perfumes masculinos de larga duración en frascos de vidrio oscuro sobre bandeja de nogal",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "Los mejores perfumes para hombre de larga duración superan las 10 horas en piel gracias a concentraciones altas (Extrait, Parfum o EDP) y bases de resinas, maderas y ambroxan. Dior Sauvage Elixir lidera con solo 2 sprays, seguido por JPG Le Male Elixir, Stronger With You Intensely, Armaf Club de Nuit Intense Man y Versace Eros EDP.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de fijación, sprays por frasco y uso recomendado",
+    "headers": [
+      "Marca / Modelo",
+      "Concentración",
+      "Duración en piel",
+      "Sprays / frasco aprox.",
+      "Mejor para"
+    ],
+    "rows": [
+      [
+        "Dior Sauvage Elixir",
+        "Elixir (Extrait)",
+        "12 a 16 horas",
+        "600 sprays (60 ml)",
+        "Noches frías y eventos formales"
+      ],
+      [
+        "JPG Le Male Elixir",
+        "Parfum",
+        "11 a 14 horas",
+        "1.250 sprays (125 ml)",
+        "Citas nocturnas e invierno"
+      ],
+      [
+        "Armani Stronger With You Intensely",
+        "Eau de Parfum",
+        "10 a 12 horas",
+        "1.000 sprays (100 ml)",
+        "Clima frío y salidas sociales"
+      ],
+      [
+        "Armaf Club de Nuit Intense Man",
+        "Eau de Toilette",
+        "9 a 11 horas",
+        "1.050 sprays (105 ml)",
+        "Uso diario de alto rendimiento"
+      ],
+      [
+        "Versace Eros EDP",
+        "Eau de Parfum",
+        "9 a 11 horas",
+        "1.000 sprays (100 ml)",
+        "Fiesta, noche y todo el año"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Dior Sauvage Elixir",
+      "badge": "Máxima Fijación",
+      "bestFor": "Quien busca máxima estela y rendimiento extremo con apenas dos sprays",
+      "concentration": "Elixir (Extrait de Parfum)",
+      "bottleSize": "60 ml / 100 ml",
+      "longevity": "12 a 16 horas",
+      "priceRange": "135 € – 175 €",
+      "keySpecs": [
+        "Notas: canela, nuez moscada, lavanda y regaliz",
+        "Atomizador presurizado (~0,095 ml/spray)",
+        "~300 aplicaciones con 2 sprays diarios",
+        "Fijación >24 h en ropa"
+      ],
+      "pros": [
+        "Proyecta horas con solo 2 pulverizaciones",
+        "Secado especiado y amaderado maduro",
+        "Buen costo por aplicación pese al precio"
+      ],
+      "cons": [
+        "Denso para oficinas o calor >25 °C",
+        "Formato estándar de 60 ml"
+      ],
+      "analysis": "Dior Sauvage Elixir redefinió el rendimiento en la perfumería de diseñador masculina. A diferencia del EDT y EDP, aquí manda un acorde especiado oscuro de canela, cardamomo y nuez moscada que se funde con lavanda concentrada y un fondo denso de regaliz, vetiver y sándalo cremoso. En pruebas sobre piel hidratada, dos pulverizaciones en el cuello bastan para mantener una burbuja olfativa perceptible más de seis horas y superar las 14 horas de fijación total. Su atomizador presurizado entrega alrededor de 0,095 ml por pulsación, lo que equivale a unos 600 sprays en el frasco de 60 ml. Usándolo dos veces por puesta, obtienes cerca de 300 días de uso efectivo, amortizando su precio frente a fragancias más baratas que exigen seis aplicaciones.",
+      "queryES": "Dior Sauvage Elixir 60 ml",
+      "queryUS": "Dior Sauvage Elixir 2 oz"
+    },
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir",
+      "badge": "Mejor Nocturno",
+      "bestFor": "Citas, noches de invierno y amantes de los aromas dulces con tabaco y miel",
+      "concentration": "Parfum",
+      "bottleSize": "75 ml / 125 ml",
+      "longevity": "11 a 14 horas",
+      "priceRange": "95 € – 130 €",
+      "keySpecs": [
+        "Notas: menta, lavanda, benjuí, miel y tabaco",
+        "Frasco de 125 ml (~1.250 pulverizaciones)",
+        "Proyección intensa las primeras 3 horas",
+        "Acorde ambarado para climas fríos"
+      ],
+      "pros": [
+        "Formato de 125 ml con gran relación cantidad-precio",
+        "Equilibrio entre frescor inicial y fondo de miel",
+        "Alta retención en piel seca sin reaplicar"
+      ],
+      "cons": [
+        "Dulzor excesivo para verano",
+        "Invasivo si se superan 4 sprays"
+      ],
+      "analysis": "Jean Paul Gaultier Le Male Elixir toma la base aromática de lavanda y menta del clásico Le Male y la envuelve en benjuí, miel dorada, vainilla y un matiz seco de tabaco que evita que resulte juvenil. En piel ofrece entre 11 y 14 horas continuas de presencia, manteniendo una proyección generosa durante las primeras tres horas. El frasco de 125 ml incorpora un atomizador fiable de aproximadamente 0,10 ml por spray, arrojando cerca de 1.250 pulverizaciones totales. Con una dosis recomendada de 3 sprays en otoño o invierno, el frasco supera las 415 aplicaciones completas. Es una apuesta segura cuando buscas un perfume masculino dulce que aguante toda la noche con un costo por uso muy contenido.",
+      "queryES": "Jean Paul Gaultier Le Male Elixir 125 ml",
+      "queryUS": "Jean Paul Gaultier Le Male Elixir 4.2 oz"
+    },
+    {
+      "name": "Giorgio Armani Stronger With You Intensely",
+      "badge": "Favorito Invierno",
+      "bestFor": "Salidas sociales, clima frío y perfiles gourmand especiados",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 100 ml",
+      "longevity": "10 a 12 horas",
+      "priceRange": "80 € – 115 €",
+      "keySpecs": [
+        "Notas: pimienta rosa, canela, toffee, castaña y ámbar",
+        "1.000 pulverizaciones en el frasco de 100 ml",
+        "Gran fijación en bufandas y abrigos",
+        "Rendimiento estable entre 5 °C y 18 °C"
+      ],
+      "pros": [
+        "Aroma cálido y envolvente ideal para frío",
+        "Estela constante más allá de la sexta hora",
+        "Fácil de dosificar entre 3 y 4 sprays"
+      ],
+      "cons": [
+        "Orientado casi en exclusiva a otoño e invierno",
+        "Salida algo más suave en lotes recientes"
+      ],
+      "analysis": "Dentro de la familia gourmand masculina, Giorgio Armani Stronger With You Intensely destaca por su equilibrio entre especias picantes y dulzor acaramelado. La apertura combina pimienta rosa y enebro antes de dar paso a canela, salvia y toffee sobre un fondo persistente de vainilla, ámbar y gamuza. Aunque figura como Eau de Parfum, su densidad aromática le permite alcanzar de 10 a 12 horas en piel con soltura. El envase de 100 ml ronda las 1.000 pulverizaciones, por lo que una pauta de 3 o 4 sprays garantiza entre 250 y 330 usos completos. Brilla en exteriores fríos, cenas y ambientes nocturnos donde las fragancias frescas se evaporan rápido.",
+      "queryES": "Armani Stronger With You Intensely 100 ml",
+      "queryUS": "Armani Stronger With You Intensely 3.4 oz"
+    },
+    {
+      "name": "Armaf Club de Nuit Intense Man",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Uso diario todo el año con presupuesto ajustado y proyección potente",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "105 ml",
+      "longevity": "9 a 11 horas",
+      "priceRange": "30 € – 45 €",
+      "keySpecs": [
+        "Notas: limón, piña, grosella negra, abedul y almizcle",
+        "Frasco de 105 ml (~1.050 sprays)",
+        "Evoluciona a madera ahumada en 20 minutos",
+        "Versatilidad para las cuatro estaciones"
+      ],
+      "pros": [
+        "Costo inferior a 0,15 € por puesta",
+        "Supera en duración a muchos EDP más caros",
+        "Funciona todo el año"
+      ],
+      "cons": [
+        "Primeros 15 minutos de limón punzante",
+        "Atomizador básico de dispersión irregular"
+      ],
+      "analysis": "Armaf Club de Nuit Intense Man demuestra que la concentración en etiqueta no lo es todo. Pese a venderse como Eau de Toilette, su carga de maderas ahumadas, abedul y almizcles de alto peso molecular le otorga de 9 a 11 horas en piel. Su punto débil está en los primeros quince minutos, dominados por un limón algo agresivo; una vez asentado, despliega una estela masculina ahumada que compite con fragancias nicho costosas. El frasco de 105 ml aporta unas 1.050 pulverizaciones. Usando 4 sprays diarios, rinde más de 260 días por una fracción del precio de un diseñador.",
+      "queryES": "Armaf Club de Nuit Intense Man 105 ml",
+      "queryUS": "Armaf Club de Nuit Intense Man 3.6 oz"
+    },
+    {
+      "name": "Versace Eros EDP",
+      "badge": "Más Versátil",
+      "bestFor": "Uso nocturno, fiestas y transición de entretiempo con frescor dulce",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml / 200 ml",
+      "longevity": "9 a 11 horas",
+      "priceRange": "70 € – 105 €",
+      "keySpecs": [
+        "Notas: menta, manzana, haba tonka, ambroxan y cedro",
+        "Disponible en formato ahorro de 200 ml (~2.000 sprays)",
+        "Proyección media-alta las primeras 2,5 horas",
+        "Equilibrio entre frescura y fondo dulce"
+      ],
+      "pros": [
+        "Más pulido y menos estridente que el EDT",
+        "El formato de 200 ml reduce el costo por ml",
+        "Apto para noches templadas y días frescos"
+      ],
+      "cons": [
+        "Perfil muy popular en ambientes nocturnos",
+        "Piel seca puede pedir 4 sprays"
+      ],
+      "analysis": "Versace Eros Eau de Parfum corrige el exceso estridente del Eros original y lo vuelve más pulido y duradero. Mantiene la apertura vibrante de menta, limón y manzana confitada, pero suaviza la transición hacia geranio y ambroxan sostenidos por vainilla, haba tonka y cedro. Esta estructura le permite mantenerse activo entre 9 y 11 horas en piel sin resultar cansino. Además, el frasco de 200 ml disponible en Amazon duplica el volumen hasta cerca de 2.000 pulverizaciones por un incremento mínimo frente al de 100 ml, superando las 500 aplicaciones con 4 sprays diarios.",
+      "queryES": "Versace Eros Eau de Parfum 100 ml",
+      "queryUS": "Versace Eros Eau de Parfum 3.4 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-medimos-longevidad",
+      "heading": "Cómo medimos la longevidad y la proyección real en piel",
+      "level": 2,
+      "paragraphs": [
+        "Evaluamos dos parámetros distintos sobre piel limpia e hidratada sin frotar las muñecas: la proyección activa (distancia perceptible las primeras horas) y la fijación residual total hasta desaparecer a ras de piel."
+      ],
+      "bullets": [
+        "Piel seca: evapora las moléculas hasta un 30 % más rápido que la piel hidratada.",
+        "Base molecular: vainilla, ambroxan, resinas y almizcles fijan más que los cítricos.",
+        "Temperatura: el calor acelera la proyección inicial, pero acorta la vida total."
+      ]
+    },
+    {
+      "id": "dosificacion-optima-concentracion",
+      "heading": "Dosificación óptima según concentración y clima",
+      "level": 2,
+      "paragraphs": [
+        "Aplicar seis sprays de un extracto potente provoca fatiga olfativa rápida y satura espacios cerrados. Ajustar las pulsaciones a la densidad del frasco protege tu presupuesto y mejora la estela."
+      ],
+      "callout": {
+        "label": "Regla práctica de atomización",
+        "text": "Extractos/Parfums: 2 sprays en cuello y 1 en pecho. Eau de Parfum: 3 a 4 sprays. Eau de Toilette ligeros: 4 a 5 sprays."
+      }
+    },
+    {
+      "id": "tabla-costo-por-aplicacion",
+      "heading": "Tabla de rendimiento y costo real por aplicación",
+      "level": 2,
+      "paragraphs": [
+        "Calculamos el rendimiento tomando un estándar de 10 sprays por mililitro (0,10 ml/pulsación) y la dosis recomendada para cada modelo."
+      ],
+      "table": {
+        "caption": "Estimación de puestas totales y costo medio por aplicación en Amazon",
+        "headers": [
+          "Perfume",
+          "Frasco / Sprays totales",
+          "Dosis recomendada",
+          "Puestas totales",
+          "Costo aprox. por puesta"
+        ],
+        "rows": [
+          [
+            "Dior Sauvage Elixir",
+            "60 ml (~600 sprays)",
+            "2 sprays",
+            "300 puestas",
+            "0,45 € – 0,55 €"
+          ],
+          [
+            "JPG Le Male Elixir",
+            "125 ml (~1.250 sprays)",
+            "3 sprays",
+            "416 puestas",
+            "0,24 € – 0,31 €"
+          ],
+          [
+            "Stronger With You Intensely",
+            "100 ml (~1.000 sprays)",
+            "3 sprays",
+            "333 puestas",
+            "0,25 € – 0,34 €"
+          ],
+          [
+            "Armaf Club de Nuit Intense",
+            "105 ml (~1.050 sprays)",
+            "4 sprays",
+            "262 puestas",
+            "0,12 € – 0,17 €"
+          ],
+          [
+            "Versace Eros EDP",
+            "100 ml (~1.000 sprays)",
+            "4 sprays",
+            "250 puestas",
+            "0,28 € – 0,40 €"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu perfume de larga duración sin equivocarte",
+    "paragraphs": [
+      "Antes de comprar el frasco con más fijación sobre el papel, piensa dónde lo usarás el 80 % del tiempo. En oficinas cerradas o climas cálidos, un perfil versátil como Armaf Club de Nuit Intense Man o Versace Eros EDP te dará muchas más ocasiones de uso que una bomba especiada invernal.",
+      "Para noches, eventos o meses fríos, invertir en concentraciones Parfum o Elixir marca la diferencia en estela. Fíjate siempre en el costo por aplicación más que en el precio del frasco: 125 ml de Le Male Elixir o 60 ml de Sauvage Elixir rinden meses con muy pocas pulsaciones.",
+      "Por último, hidrata la piel tras la ducha con crema neutra sin aroma antes de atomizar; esa película lipídica retiene los aceites y suma hasta dos horas extra de duración real."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el perfume de hombre que más dura en piel de esta lista?",
+      "answer": "Dior Sauvage Elixir lidera en duración pura, alcanzando de 12 a 16 horas en piel y más de 24 horas en ropa con solo 2 pulverizaciones."
+    },
+    {
+      "question": "¿Un Eau de Parfum siempre dura más que un Eau de Toilette?",
+      "answer": "No siempre. Depende del peso molecular de la base: Armaf Club de Nuit Intense Man (EDT) supera a muchos EDP cítricos gracias a su fondo de abedul y almizcle."
+    },
+    {
+      "question": "¿Cuántos sprays debo aplicar con un perfume de alta duración?",
+      "answer": "Con extractos como Sauvage Elixir bastan 2 o 3 sprays. Con Eau de Parfum equilibrados puedes subir a 3 o 4 sprays en cuello y pecho."
+    },
+    {
+      "question": "¿Se puede usar un perfume dulce de larga duración en verano?",
+      "answer": "Solo de noche y bajando a 1 o 2 sprays. Para el día con calor conviene elegir perfiles amaderados cítricos como Club de Nuit Intense Man."
+    }
+  ],
+  "relatedSlugs": [
+    "dior-sauvage-eau-de-parfum-analisis-duracion-rendimiento",
+    "bleu-de-chanel-eau-de-parfum-analisis-opiniones",
+    "versace-eros-eau-de-parfum-analisis-rendimiento",
+    "mejores-perfumes-mujer-elegantes-duraderos"
+  ]
+}

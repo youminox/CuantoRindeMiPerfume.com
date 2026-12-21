@@ -1,0 +1,279 @@
+{
+  "id": 71,
+  "slug": "perfumes-citricos-azules-alto-rendimiento",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "concentraciones-familias-olfativas-y-lujo",
+  "title": "Perfumes Cítricos y Azules de Alto Rendimiento en Amazon",
+  "metaDescription": "Las fragancias azules más versátiles y duraderas basadas en bergamota, pomelo y ambroxan para cualquier época del año. Precios en Amazon.",
+  "primaryKeyword": "perfumes citricos azules alto rendimiento",
+  "secondaryKeywords": [
+    "perfumes citricos azules alto rendimiento precio",
+    "perfumes citricos azules alto rendimiento duracion",
+    "perfumes citricos azules alto rendimiento amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en perfumes citricos azules alto rendimiento con modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Bleu de Chanel EDP",
+    "Versace Dylan Blue",
+    "Yves Saint Laurent Y EDP",
+    "Dior Sauvage EDP",
+    "Afnan Turathi Blue"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "Eau de Parfum / EDT",
+    "olfactoryFamily": "Cítrica Aromática Amaderada (Azul)",
+    "longevityHours": "7 a 11 horas en piel",
+    "spraysRecommended": "3 a 4 pulverizaciones",
+    "bestSeason": "Todo el año (Primavera a Invierno)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "8 min de lectura",
+  "wordCount": 1541,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los perfumes cítricos y azules de alto rendimiento combinan salidas de bergamota o pomelo con bases sintéticas y amaderadas (ambroxan, incienso, cedro) para superar las 8 horas en piel sin perder frescor. Yves Saint Laurent Y EDP y Dior Sauvage EDP lideran en duración, mientras Afnan Turathi Blue y Versace Dylan Blue destacan en calidad-precio.",
+  "comparisonTable": {
+    "caption": "Comparativa de duración real, sprays por frasco y costo por puesta en perfumes azules",
+    "headers": [
+      "Perfume",
+      "Nota cítrica / Base",
+      "Duración en piel",
+      "Sprays recomendados",
+      "Costo aprox. por puesta"
+    ],
+    "rows": [
+      [
+        "YSL Y Eau de Parfum",
+        "Bergamota, manzana y madera ambarada",
+        "9 a 11 horas",
+        "3 sprays",
+        "0,29 € – 0,38 €"
+      ],
+      [
+        "Dior Sauvage EDP",
+        "Bergamota, ambroxan y vainilla",
+        "8 a 10 horas",
+        "3 a 4 sprays",
+        "0,36 € – 0,48 €"
+      ],
+      [
+        "Bleu de Chanel EDP",
+        "Pomelo, incienso y sándalo",
+        "8 a 9 horas",
+        "3 a 4 sprays",
+        "0,40 € – 0,52 €"
+      ],
+      [
+        "Afnan Turathi Blue",
+        "Pomelo jugoso, ámbar y almizcle",
+        "8 a 10 horas",
+        "3 a 4 sprays",
+        "0,10 € – 0,14 €"
+      ],
+      [
+        "Versace Dylan Blue",
+        "Bergamota, ambroxan e incienso",
+        "7 a 9 horas",
+        "3 a 4 sprays",
+        "0,18 € – 0,25 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yves Saint Laurent Y Eau de Parfum",
+      "badge": "Mayor Potencia Azul",
+      "bestFor": "Quien busca el perfume azul con mayor proyección y fijación de oficina a fiesta nocturna",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "60 ml / 100 ml / 200 ml",
+      "longevity": "9 a 11 horas",
+      "priceRange": "88 € – 120 € (100 ml)",
+      "keySpecs": [
+        "Notas: manzana verde, jengibre, bergamota, salvia, bayas de enebro y madera ambarada",
+        "~1.000 sprays en el frasco de 100 ml",
+        "Proyección firme las primeras 3 horas con solo 3 pulverizaciones"
+      ],
+      "pros": [
+        "Rendimiento sobresaliente: aguanta toda la jornada laboral sin reaplicar",
+        "Perfil moderno y dulce-fresco con gran aceptación social"
+      ],
+      "cons": [
+        "El toque dulce de manzana y tonka puede sentirse denso en olas de calor de 35 °C"
+      ],
+      "analysis": "YSL Y EDP elevó el listón de los perfumes azules al unir un arranque fresco de bergamota, jengibre y manzana verde con un corazón aromático de salvia y un fondo potente de maderas ambaradas. En piel supera con facilidad las 9 a 11 horas, necesitando apenas 3 sprays por puesta. Con un frasco de 100 ml obtienes unas 330 aplicaciones reales de alto impacto.",
+      "queryES": "Yves Saint Laurent Y Eau de Parfum 100 ml",
+      "queryUS": "Yves Saint Laurent Y Eau de Parfum 3.4 oz"
+    },
+    {
+      "name": "Bleu de Chanel Eau de Parfum",
+      "badge": "Más Elegante",
+      "bestFor": "Entornos ejecutivos, trajes, bodas y uso diario sofisticado sin aristas agresivas",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 100 ml / 150 ml",
+      "longevity": "8 a 9 horas",
+      "priceRange": "120 € – 150 € (100 ml)",
+      "keySpecs": [
+        "Notas: pomelo, limón, menta, jengibre, nuez moscada, incienso y sándalo",
+        "Atomizador de precisión Chanel (~1.000 sprays en 100 ml)",
+        "Equilibrio maestro entre frescor cítrico y fondo amaderado limpio"
+      ],
+      "pros": [
+        "El perfume azul más refinado y atemporal de la lista",
+        "Nunca resulta estridente ni artificial en espacios cerrados"
+      ],
+      "cons": [
+        "Precio por mililitro más alto y estela más moderada que YSL Y EDP"
+      ],
+      "analysis": "Bleu de Chanel EDP es el estándar de oro de la categoría azul. En lugar de apoyarse en una dosis masiva de ambroxan metálico, combina pomelo amargo y menta con un corazón cálido de jengibre y un secado cremoso de incienso y sándalo. Dura entre 8 y 9 horas en piel con 3 o 4 sprays, creando un aura limpia y distinguida en cualquier estación.",
+      "queryES": "Bleu de Chanel Eau de Parfum 100 ml",
+      "queryUS": "Bleu de Chanel Eau de Parfum 3.4 oz"
+    },
+    {
+      "name": "Dior Sauvage Eau de Parfum",
+      "badge": "Todoterreno Clásico",
+      "bestFor": "Uso diario de enero a diciembre con máxima facilidad para recibir cumplidos",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "60 ml / 100 ml / 200 ml",
+      "longevity": "8 a 10 horas",
+      "priceRange": "105 € – 130 € (100 ml)",
+      "keySpecs": [
+        "Notas: bergamota de Calabria, pimienta de Sichuan, anís, nuez moscada y vainilla",
+        "Atomizador presurizado Dior (~950 sprays en 100 ml)",
+        "Ambroxan suavizado con vainilla frente al EDT original"
+      ],
+      "pros": [
+        "Proyección constante y gran fijación en piel y camisas",
+        "Disponible en formato de 200 ml y recarga oficial"
+      ],
+      "cons": [
+        "Aroma muy común en ciudades y oficinas"
+      ],
+      "analysis": "Dior Sauvage EDP demuestra por qué el ambroxan revolucionó la perfumería cítrica: ancla la bergamota de Calabria durante 8 a 10 horas sin perder sensación de limpieza. Frente al EDT, la versión EDP redondea el conjunto con vainilla y anís estrellado, haciéndolo más llevadero en otoño e invierno sin sacrificar frescura en primavera.",
+      "queryES": "Dior Sauvage Eau de Parfum 100 ml",
+      "queryUS": "Dior Sauvage Eau de Parfum 3.4 oz"
+    },
+    {
+      "name": "Afnan Turathi Blue",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Amantes del pomelo jugoso con fondo ambarado que buscan rendimiento de nicho por unos 30 €",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "90 ml (~900 sprays)",
+      "longevity": "8 a 10 horas",
+      "priceRange": "28 € – 38 € (90 ml)",
+      "keySpecs": [
+        "Notas: pomelo intenso, bergamota, ámbar, maderas y almizcle",
+        "Envase de 90 ml con ~900 pulverizaciones",
+        "Inspirado en Bvlgari Tygar a una fracción mínima de su precio"
+      ],
+      "pros": [
+        "Cítrico de pomelo sorprendentemente duradero (8+ horas reales)",
+        "Costo por aplicación en torno a 0,12 €"
+      ],
+      "cons": [
+        "La salida de pomelo con ámbar puede sentirse ligeramente sintética en los primeros 5 minutos"
+      ],
+      "analysis": "Afnan Turathi Blue es la gran sorpresa económica dentro de los perfumes cítricos azules. Mientras casi todos los perfumes de pomelo desaparecen en tres horas, Turathi Blue fija su acorde cítrico sobre una base potente de ámbar y almizcle que aguanta de 8 a 10 horas en piel. Con 3 o 4 sprays rinde cerca de 250 puestas por menos de 38 €.",
+      "queryES": "Afnan Turathi Blue 90 ml",
+      "queryUS": "Afnan Turathi Blue 3 oz"
+    },
+    {
+      "name": "Versace Dylan Blue Pour Homme",
+      "badge": "Opción Equilibrada",
+      "bestFor": "Presupuesto medio que busca un azul diario de diseñador versátil y fiable",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "100 ml / 200 ml",
+      "longevity": "7 a 9 horas",
+      "priceRange": "50 € – 72 € (100 ml)",
+      "keySpecs": [
+        "Notas: bergamota, pomelo, notas acuáticas, hoja de higuera, ambroxan e incienso",
+        "~1.000 pulverizaciones en 100 ml (hasta 2.000 en el formato de 200 ml)",
+        "Excelente relación marca-precio en Amazon"
+      ],
+      "pros": [
+        "Aroma limpio y masculino fácil de llevar en cualquier edad",
+        "El formato de 200 ml reduce el costo por spray a niveles de perfumería económica"
+      ],
+      "cons": [
+        "Menor sofisticación que Bleu de Chanel en el secado"
+      ],
+      "analysis": "Versace Dylan Blue combina lo mejor de los cítricos acuáticos con la fijación del ambroxan y el incienso. Pese a ser Eau de Toilette, supera sin problemas las 7 a 9 horas con 3 o 4 sprays, posicionándose como el puente perfecto entre las opciones económicas y las casas de lujo.",
+      "queryES": "Versace Dylan Blue 100 ml",
+      "queryUS": "Versace Dylan Blue 3.4 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-duran-tanto-perfumes-azules",
+      "heading": "El secreto técnico de los perfumes azules: por qué no se evaporan rápido",
+      "level": 2,
+      "paragraphs": [
+        "Un perfume cítrico tradicional de limón o bergamota suele durar entre 3 y 4 horas porque sus terpenos se volatilizan enseguida. La revolución de los llamados 'perfumes azules' consiste en acoplar esa salida cítrica a moléculas modernas de alto peso molecular, principalmente ambroxan, Iso E Super y almizcles limpios.",
+        "Estas moléculas actúan como un imán sobre la piel: mantienen la sensación de ducha recién dada y limpieza durante 8 a 11 horas, permitiendo usar un mismo frasco en primavera, verano, otoño e invierno."
+      ],
+      "bullets": [
+        "Salida: bergamota, pomelo, limón o manzana verde para impacto inmediato.",
+        "Corazón: jengibre, lavanda, salvia o pimienta para dar cuerpo aromático.",
+        "Base: ambroxan, incienso, cedro y sándalo para fijar todo el día."
+      ]
+    },
+    {
+      "id": "cual-elegir-segun-entorno-y-presupuesto",
+      "heading": "Cómo elegir entre los 5 modelos según tu rutina diaria",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas la máxima potencia y proyección para destacar en oficinas amplias o salidas nocturnas, Yves Saint Laurent Y EDP y Dior Sauvage EDP lideran por presencia. Si prefieres un perfil más sobrio y elegante que nunca invada el espacio ajeno, Bleu de Chanel EDP sigue siendo insuperable.",
+        "Cuando el objetivo es optimizar el presupuesto manteniendo más de 8 horas reales de fijación, Afnan Turathi Blue (para amantes del pomelo intenso) y Versace Dylan Blue (en formato de 100 o 200 ml) ofrecen un costo por aplicación hasta tres veces menor."
+      ],
+      "callout": {
+        "label": "Cuidado con la fatiga olfativa por ambroxan",
+        "text": "Las moléculas como el ambroxan saturan temporalmente los receptores nasales si aplicas demasiado cerca de la cara. Si dejas de oler tu Sauvage o Dylan Blue a las dos horas, no reapliques de golpe: quienes te rodean siguen percibiéndolo perfectamente."
+      }
+    },
+    {
+      "id": "dosificacion-perfumes-azules-calor-vs-frio",
+      "heading": "Dosificación recomendada en verano frente a invierno",
+      "level": 2,
+      "paragraphs": [
+        "Gracias a su equilibrio, los perfumes azules admiten ajustes sencillos según el termómetro. En verano (por encima de 28 °C), 2 o 3 sprays bastan para proyectar frescor sin que el ambroxan o la manzana dulce resulten pesados. En invierno, puedes subir a 4 pulverizaciones repartidas entre cuello y pecho para mantener una estela constante sobre el abrigo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final para comprar un perfume azul de alto rendimiento",
+    "paragraphs": [
+      "Todo armario perfumero se beneficia de al menos un perfume azul fiable para los días en que no sabes qué ponerte. Si quieres ir a lo seguro con presupuesto medio, Versace Dylan Blue o Afnan Turathi Blue cumplen de sobra con más de 8 horas de rendimiento.",
+      "Si prefieres invertir en un frasco de gama alta para usar todo el año, elige YSL Y EDP si te gustan los aromas frescos con un punto dulce moderno, o Bleu de Chanel EDP si priorizas la elegancia clásica."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el perfume azul que más dura de esta comparativa?",
+      "answer": "Yves Saint Laurent Y Eau de Parfum lidera ligeramente en duración y proyección continua (9 a 11 horas), seguido muy de cerca por Dior Sauvage EDP y Afnan Turathi Blue."
+    },
+    {
+      "question": "¿Por qué se llaman 'perfumes azules' si no huelen a mar?",
+      "answer": "El término agrupa fragancias versátiles de frasco oscuro o azulado que combinan cítricos, notas aromáticas limpias, maderas y ambroxan para rendir en cualquier época y ocasión."
+    },
+    {
+      "question": "¿Afnan Turathi Blue es una buena alternativa barata a perfumes azules de lujo?",
+      "answer": "Sí. Aunque su perfil se inclina más hacia el pomelo jugoso con ámbar (estilo Bvlgari Tygar), ofrece entre 8 y 10 horas de duración real por alrededor de 30 €."
+    },
+    {
+      "question": "¿Cuántos sprays debo usar con un perfume azul EDP?",
+      "answer": "Con 3 a 4 pulverizaciones en cuello y pecho es suficiente para cubrir toda la jornada laboral sin provocar fatiga olfativa."
+    }
+  ],
+  "relatedSlugs": [
+    "perfumes-elixir-extrait-mayor-concentracion-amazon",
+    "mejores-perfumes-unisex-calidad-precio",
+    "mejores-perfumes-lujo-alta-gama-amazon",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

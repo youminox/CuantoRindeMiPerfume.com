@@ -1,0 +1,295 @@
+{
+  "id": 89,
+  "slug": "jeringas-embudos-pipetas-decantar-perfumes",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "decants-atomizadores-y-conservacion",
+  "title": "Jeringas, Embudos y Adaptadores para Decantar Perfumes",
+  "metaDescription": "Herramientas precisas en Amazon para trasvasar mililitros exactos desde cualquier frasco a viales sin desperdiciar ni oxidar. Precios en Amazon.",
+  "primaryKeyword": "jeringas embudos decantar perfumes",
+  "secondaryKeywords": [
+    "jeringas embudos decantar perfumes precio",
+    "jeringas embudos decantar perfumes duracion",
+    "jeringas embudos decantar perfumes amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en jeringas embudos decantar perfumes con modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Jeringas 5 ml con Adaptador Perfume",
+    "Mini Embudos Acero Inoxidable",
+    "Pipetas Pasteur 3 ml",
+    "Cinta PTFE Sellado Viales"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "Accesorios de Trasvase (2 a 10 ml)",
+    "olfactoryFamily": "Decants, Viales y Conservación",
+    "longevityHours": "Conserva 100 % el aroma original",
+    "spraysRecommended": "Trasvase exacto de 1 a 10 ml",
+    "bestSeason": "Todo el año (viajes y colección)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "8 min de lectura",
+  "wordCount": 1619,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para decantar perfumes sin desperdiciar líquido ni oxidar el aroma, la herramienta más precisa es la jeringa graduada de 5 ml con adaptador de boquilla, que extrae el perfume directo del tubo interno del frasco. Los mini embudos de acero inoxidable y las pipetas Pasteur de 3 ml sirven para pulverizar o trasvasar desde frascos splash, mientras que la cinta PTFE sella la rosca de los viales evitando fugas y evaporación.",
+  "comparisonTable": {
+    "caption": "Comparativa de herramientas para decantar perfumes en Amazon",
+    "headers": [
+      "Herramienta",
+      "Capacidad / Medida",
+      "Precisión de mililitros",
+      "Pérdida por aireación",
+      "Mejor para"
+    ],
+    "rows": [
+      [
+        "Jeringas 5 ml con Adaptador",
+        "5 ml graduada",
+        "Exacta (0,1 ml)",
+        "Casi nula (sin pulverizar)",
+        "Decants rápidos desde cualquier spray"
+      ],
+      [
+        "Mini Embudos Acero Inoxidable",
+        "Boca 5–6 mm",
+        "Aproximada (a ojo)",
+        "Media (si pulverizas dentro)",
+        "Frascos splash y atomizadores anchos"
+      ],
+      [
+        "Pipetas Pasteur 3 ml",
+        "3 ml graduada",
+        "Alta (0,5 ml)",
+        "Baja",
+        "Colonias de litro y bocas abiertas"
+      ],
+      [
+        "Cinta PTFE Sellado Viales",
+        "Rollo 12 mm",
+        "N/A (sellado)",
+        "Evita evaporación total",
+        "Sellar roscas de viales de 2 a 10 ml"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kit de Jeringas 5 ml con Adaptador de Cabezal para Perfume",
+      "badge": "Método Más Limpio",
+      "bestFor": "Extraer 2, 5 o 10 ml exactos directamente del vástago del frasco sin pulverizar al aire",
+      "concentration": "Jeringa polipropileno + boquilla adaptadora",
+      "bottleSize": "Pack de 5 a 10 unidades (5 ml)",
+      "longevity": "Reutilizable (1 jeringa por perfume)",
+      "priceRange": "7 € – 12 €",
+      "keySpecs": [
+        "Escala graduada de 0,5 en 0,5 ml hasta 5 ml",
+        "Conector cónico compatible con la mayoría de vástagos (3–4 mm)",
+        "Evita la pérdida del 15 % por niebla y reduce la oxidación",
+        "Incluye tapones o adaptadores de trasvase directo"
+      ],
+      "pros": [
+        "Mide mililitros exactos para viales de 2, 5 o 10 ml",
+        "No llena la habitación de perfume ni desperdicia gotas",
+        "Mantiene intactas las notas de salida cítricas al no atomizar"
+      ],
+      "cons": [
+        "Conviene dedicar una jeringa distinta por cada perfume para no mezclar aromas",
+        "No encaja en frascos muy antiguos con vástago ancho no estándar"
+      ],
+      "analysis": "La jeringa de 5 ml con adaptador de boquilla es el estándar favorito de los coleccionistas que preparan decants o viales de viaje. Tras retirar el cabezal plástico del frasco original, encajas el adaptador en el tubo blanco y aspiras suavemente el émbolo. En diez segundos obtienes 5 ml exactos sin crear bruma, evitando tanto el desperdicio como la evaporación prematura de las notas altas.",
+      "queryES": "jeringas decantar perfume 5 ml adaptador",
+      "queryUS": "perfume refill syringe 5ml adapter"
+    },
+    {
+      "name": "Mini Embudos de Acero Inoxidable 304",
+      "badge": "Más Duradero",
+      "bestFor": "Trasvasar desde frascos con boca ancha o pulverizar en viales de cuello estrecho",
+      "concentration": "Acero inoxidable grado alimentario",
+      "bottleSize": "Pack de 2 a 4 mini embudos (tallo 4–5 mm)",
+      "longevity": "Vida útil ilimitada",
+      "priceRange": "6 € – 10 €",
+      "keySpecs": [
+        "Acero inoxidable no poroso que no retiene olores tras lavar con alcohol",
+        "Diámetro superior de ~30 mm y tallo estrecho de ~4,5 mm",
+        "Apto para viales de vidrio de 5 ml, 10 ml y petacas de viaje",
+        "Fácil de limpiar con alcohol isopropílico o agua caliente"
+      ],
+      "pros": [
+        "Irrompible y reutilizable de por vida entre distintos perfumes",
+        "No reacciona químicamente con aceites esenciales concentrados",
+        "Tallo fino compatible con casi cualquier rosca estándar"
+      ],
+      "cons": [
+        "Si pulverizas dentro del embudo parte de la nube se pierde al aire",
+        "No sirve para medir mililitros exactos por sí solo"
+      ],
+      "analysis": "Frente a los embudos de plástico barato que absorben el olor del primer perfume para siempre, los mini embudos de acero inoxidable 304 se limpian en segundos con un poco de alcohol de farmacia y quedan listos para otra fragancia. Son ideales cuando tienes frascos splash sin spray o cuando rellenas atomizadores de bolsillo con boca estrecha.",
+      "queryES": "mini embudos acero inoxidable perfume",
+      "queryUS": "mini stainless steel funnels perfume"
+    },
+    {
+      "name": "Pipetas Pasteur Desechables de 3 ml",
+      "badge": "Más Económico",
+      "bestFor": "Extraer líquido de colonias de litro, frascos splash o muestras abiertas con precisión",
+      "concentration": "Polietileno graduado desechable",
+      "bottleSize": "Pack de 50 a 100 unidades (3 ml)",
+      "longevity": "Un solo uso por fragancia",
+      "priceRange": "6 € – 9 €",
+      "keySpecs": [
+        "Capacidad de 3 ml con marcas grabadas cada 0,5 ml",
+        "Punta fina flexible que entra en viales de 2 ml",
+        "Pack económico (~0,08 € por pipeta)",
+        "Cero contaminación cruzada al usar una nueva cada vez"
+      ],
+      "pros": [
+        "Precio mínimo por unidad para uso ocasional o intercambios",
+        "Alcanza el fondo de frascos pequeños o decants rotos",
+        "No requiere limpieza posterior"
+      ],
+      "cons": [
+        "No sirve para frascos sellados con atomizador crimpado fijo",
+        "Genera residuo plástico tras cada trasvase"
+      ],
+      "analysis": "Las pipetas Pasteur de 3 ml son indispensables si manejas colonias de formato grande sin vaporizador, aceites árabes en roll-on o viales de muestra con tapón a presión. Permiten succionar el líquido con control total y depositarlo en el fondo del vial sin manchar la rosca exterior.",
+      "queryES": "pipetas pasteur 3 ml 100 unidades",
+      "queryUS": "3ml disposable transfer pipettes 100 pack"
+    },
+    {
+      "name": "Cinta de PTFE (Teflón) para Sellado de Viales de Perfume",
+      "badge": "Imprescindible Viaje",
+      "bestFor": "Evitar que los decants de 2, 5 o 10 ml se evaporen o goteen en la maleta",
+      "concentration": "Cinta selladora PTFE sin adhesivo",
+      "bottleSize": "Rollos de 12 mm x 10 metros",
+      "longevity": "Sella cientos de viales",
+      "priceRange": "5 € – 8 €",
+      "keySpecs": [
+        "Ancho estándar de 12 mm adaptable a roscas de viales de vidrio",
+        "Material inerte sin pegamento que no contamina el perfume",
+        "Frena la evaporación del alcohol por microfugas en la rosca",
+        "Un rollo alcanza para más de 200 decants"
+      ],
+      "pros": [
+        "Elimina fugas en vuelos y cambios de presión",
+        "Conserva el nivel de líquido intacto durante meses en cajón",
+        "Se retira limpiamente sin dejar residuos pegajosos"
+      ],
+      "cons": [
+        "Requiere dar 2 o 3 vueltas tensas en el sentido de la rosca",
+        "Es un complemento de sellado, no una herramienta de trasvase"
+      ],
+      "analysis": "Quien prepara decants sabe que el mayor enemigo de un vial de rosca no es el cristal, sino la evaporación lenta por el cuello. Envolver dos vueltas finas de cinta PTFE alrededor de la rosca antes de cerrar el atomizador crea un sello hermético perfecto. Por menos de 8 €, proteges tus perfumes caros durante viajes en avión o almacenamiento prolongado.",
+      "queryES": "cinta teflon ptfe 12 mm sellado",
+      "queryUS": "ptfe thread seal tape 1/2 inch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "jeringa-vs-pulverizar-en-embudo",
+      "heading": "Jeringa con adaptador vs. pulverizar en embudo: cuál desperdicia menos",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al empezar a hacer decants es quitar el tapón de un vial de 10 ml, poner un embudo y pulverizar 100 veces dentro. Aunque funciona, cada spray atomiza microgotas que rebotan en las paredes del embudo y se evaporan en el aire: pierdes entre un 10 % y un 18 % del perfume y las notas cítricas se oxidan por el contacto brusco con el oxígeno.",
+        "Con una jeringa de 5 ml y adaptador de boquilla extraes el perfume en fase líquida cerrada desde el tubo interno del frasco. El aprovechamiento supera el 98 %, no perfumas toda la habitación y mides el volumen exacto al milímetro."
+      ],
+      "bullets": [
+        "Jeringa + adaptador: ideal para perfumes caros, extractos y viales de 2 a 10 ml.",
+        "Embudo de acero: útil para frascos splash de boca abierta o atomizadores que no permiten retirar el cabezal.",
+        "Pipeta Pasteur: perfecta para rescatar el fondo de frascos casi vacíos o colonias de litro."
+      ]
+    },
+    {
+      "id": "tabla-equivalencias-trasvase",
+      "heading": "Guía rápida de equivalencias al llenar viales y decants",
+      "level": 2,
+      "paragraphs": [
+        "Si alguna vez necesitas saber cuántos sprays equivalen a cada jeringazo o cuánto rinde el vial que acabas de preparar, toma esta tabla como referencia directa."
+      ],
+      "table": {
+        "caption": "Volumen trasvasado, sprays aproximados y autonomía de viaje",
+        "headers": [
+          "Volumen del vial",
+          "Jeringazos (5 ml)",
+          "Sprays en vial fino (0,075 ml)",
+          "Días de viaje (4 sprays/día)"
+        ],
+        "rows": [
+          [
+            "2 ml (muestra)",
+            "0,4 jeringas",
+            "26 sprays",
+            "6 días"
+          ],
+          [
+            "3 ml (fin de semana)",
+            "0,6 jeringas",
+            "40 sprays",
+            "10 días"
+          ],
+          [
+            "5 ml (viaje corto)",
+            "1 jeringa completa",
+            "66 sprays",
+            "16 días"
+          ],
+          [
+            "10 ml (bolsillo / bolso)",
+            "2 jeringas completas",
+            "133 sprays",
+            "33 días"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-frecuentes-al-decantar",
+      "heading": "Tres errores comunes que arruinan un decant recién hecho",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es reutilizar la misma jeringa de plástico con dos perfumes distintos: por mucho que la enjuagues con agua, el polipropileno retiene aceites esenciales y contamina el segundo frasco. Etiqueta cada jeringa con el nombre del perfume y guárdala en una bolsa hermética.",
+        "El segundo fallo es llenar el vial hasta el borde mismo de la rosca; deja siempre 2 o 3 milímetros de cámara de aire para que al enroscar el tubo del atomizador no rebose líquido. El tercero es olvidar la cinta PTFE en viales que irán en equipaje facturado o de cabina."
+      ],
+      "callout": {
+        "label": "Cuidado con el alcohol en la presión",
+        "text": "Al retirar la jeringa del vástago del perfume, hazlo despacio y con un pañuelo alrededor por si queda una gota residual en la boquilla."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué kit comprar según cómo vayas a decantar tus perfumes",
+    "paragraphs": [
+      "Si tu objetivo es preparar viales de 5 o 10 ml de tus perfumes de diseñador o nicho para llevar en el bolsillo, viajar en avión o intercambiar con amigos, compra directamente un pack de jeringas de 5 ml con adaptador de boquilla y un rollo de cinta PTFE. Es la combinación más limpia, exacta y económica.",
+      "En cambio, si sueles comprar colonias de litro, frascos antiguos con boca roscada sin spray o aceites concentrados, añade un pack de pipetas Pasteur de 3 ml y un par de mini embudos de acero inoxidable.",
+      "Invertir menos de 20 € en estas cuatro herramientas te ahorrará mililitros valiosos de tus mejores fragancias y evitará que tus decants pierdan volumen por evaporación en el cajón."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirven las jeringas con adaptador para todos los frascos de perfume?",
+      "answer": "Funcionan en aproximadamente el 90 % de los frascos modernos con cabezal extraíble (el tubo plástico blanco suele medir entre 3 y 4 mm). Algunos frascos con cabezal sellado de fábrica, como ciertos modelos de Paco Rabanne o Jean Paul Gaultier con cuello fijo, requieren embudo."
+    },
+    {
+      "question": "¿Se puede lavar un mini embudo de acero inoxidable para usar con otro perfume?",
+      "answer": "Sí. A diferencia del plástico, el acero inoxidable no es poroso. Basta con enjuagarlo con alcohol etílico o isopropílico y dejarlo secar 5 minutos."
+    },
+    {
+      "question": "¿La cinta PTFE va por dentro o por fuera del vial?",
+      "answer": "Se enrolla por fuera sobre las estrías de la rosca de vidrio del vial antes de enroscar el tapón del atomizador, nunca en contacto directo con el líquido interior."
+    },
+    {
+      "question": "¿Cuántos sprays caben en un vial decantado de 5 ml?",
+      "answer": "Como los viales pequeños montan boquillas finas de unos 0,075 ml por pulsación, 5 ml rinden alrededor de 65 a 70 pulverizaciones."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-atomizadores-perfume-recargables-viaje",
+    "mejores-organizadores-perfumes-tocador-amazon",
+    "travalo-classic-hd-atomizador-recargable-viaje-analisis",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

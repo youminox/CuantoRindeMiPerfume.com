@@ -1,0 +1,342 @@
+{
+  "id": 87,
+  "slug": "perfumes-olor-limpio-jabon-ropa-recien-lavada",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "fijacion-piel-estaciones-y-ocasiones",
+  "title": "Perfumes con Olor a Limpio, Jabón y Ropa Recién Lavada",
+  "metaDescription": "Selección de fragancias atalcadas y almizcladas que proyectan frescura impecable de recién salido de la ducha durante horas. Precios en Amazon.",
+  "primaryKeyword": "perfumes olor limpio jabon ropa lavada",
+  "secondaryKeywords": [
+    "perfumes olor limpio jabon ropa lavada precio",
+    "perfumes olor limpio jabon ropa lavada duracion",
+    "perfumes olor limpio jabon ropa lavada amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en perfumes olor limpio jabon ropa lavada con modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Prada L'Homme",
+    "Montblanc Legend Spirit",
+    "Chanel Chance Eau Tendre",
+    "Calvin Klein CK One",
+    "Narciso Rodriguez For Her"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "EDT / EDP (Limpio y Almizclado)",
+    "olfactoryFamily": "Floral Atalcada, Almizclada y Cítrica",
+    "longevityHours": "5 a 10 horas en piel",
+    "spraysRecommended": "3 a 5 pulverizaciones",
+    "bestSeason": "Todo el año (ideal oficina y diario)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "8 min de lectura",
+  "wordCount": 1666,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores perfumes con olor a limpio, jabón y ropa recién lavada combinan iris atalcado, neroli, aldehídos suaves y almizcle blanco. Prada L'Homme lidera en aroma a camisa recién planchada para hombre; Chanel Chance Eau Tendre y Narciso Rodriguez For Her dominan el segmento femenino limpio; mientras Montblanc Legend Spirit y Calvin Klein CK One ofrecen frescura diaria de ducha a menor precio.",
+  "comparisonTable": {
+    "caption": "Comparativa de perfumes con olor a limpio y jabón en Amazon",
+    "headers": [
+      "Marca / Modelo",
+      "Concentración",
+      "Duración en piel",
+      "Sprays / frasco aprox.",
+      "Mejor para"
+    ],
+    "rows": [
+      [
+        "Prada L'Homme",
+        "Eau de Toilette",
+        "7 a 9 horas",
+        "1.000 sprays (100 ml)",
+        "Oficina, camisas y uso profesional"
+      ],
+      [
+        "Montblanc Legend Spirit",
+        "Eau de Toilette",
+        "5 a 7 horas",
+        "1.000 sprays (100 ml)",
+        "Gimnasio, diario y verano"
+      ],
+      [
+        "Chanel Chance Eau Tendre",
+        "Eau de Parfum / EDT",
+        "6 a 8 horas",
+        "1.000 sprays (100 ml)",
+        "Mujer, diario elegante y primavera"
+      ],
+      [
+        "Calvin Klein CK One",
+        "Eau de Toilette",
+        "3 a 5 horas",
+        "2.000 sprays (200 ml)",
+        "Unisex, post-ducha y calor"
+      ],
+      [
+        "Narciso Rodriguez For Her",
+        "Eau de Parfum",
+        "8 a 10 horas",
+        "1.000 sprays (100 ml)",
+        "Mujer, almizcle limpio de alta fijación"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Prada L'Homme",
+      "badge": "Rey Jabón Limpio",
+      "bestFor": "Proyectar limpieza impecable de jabón de lujo y camisa recién planchada en oficina",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "50 ml / 100 ml (~1.000 sprays)",
+      "longevity": "7 a 9 horas",
+      "priceRange": "75 € – 105 €",
+      "keySpecs": [
+        "Notas: neroli, pimienta negra, iris atalcado, violeta, ámbar y cedro",
+        "Frasco de 100 ml (~1.000 pulverizaciones)",
+        "~250 aplicaciones con 4 sprays diarios",
+        "Cero notas agresivas; pulcro de principio a fin"
+      ],
+      "pros": [
+        "Referencia absoluta en olor a limpio elegante masculino",
+        "Excelente fijación de 7 a 9 horas para ser un EDT fresco",
+        "Imposible incomodar en reuniones o espacios cerrados"
+      ],
+      "cons": [
+        "El iris atalcado puede parecer serio para público muy joven",
+        "Precio medio-alto frente a opciones deportivas"
+      ],
+      "analysis": "Prada L'Homme es el estándar de oro cuando alguien pide olor a jabón caro y ropa recién lavada. La combinación de neroli brillante con iris cremoso y ámbar suave crea una sensación pulcra y profesional que aguanta toda la jornada laboral (7 a 9 horas). Con 4 sprays diarios, el frasco de 100 ml cubre más de ocho meses de uso en oficina.",
+      "queryES": "Prada L'Homme 100 ml",
+      "queryUS": "Prada L'Homme 3.4 oz"
+    },
+    {
+      "name": "Montblanc Legend Spirit",
+      "badge": "Frescura Deportiva",
+      "bestFor": "Sensación de gel de ducha fresco, limpio y juvenil por menos de 50 €",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "100 ml (~1.000 sprays)",
+      "longevity": "5 a 7 horas",
+      "priceRange": "35 € – 50 €",
+      "keySpecs": [
+        "Notas: pomelo, bergamota, notas acuáticas, lavanda, cardamomo y almizcle blanco",
+        "Frasco de 100 ml (~1.000 sprays)",
+        "~200 puestas aplicando 5 sprays",
+        "Acorde limpio tipo suavizante fresco y aire libre"
+      ],
+      "pros": [
+        "Muy fácil de gustar y económico en Amazon",
+        "Ideal después del gimnasio o para días calurosos",
+        "Proyección alegre durante las primeras 2 horas"
+      ],
+      "cons": [
+        "Menor complejidad y duración que Prada L'Homme",
+        "Pide reaplicación si la jornada supera las 7 horas"
+      ],
+      "analysis": "Montblanc Legend Spirit traslada el concepto de olor a limpio a un terreno más dinámico y deportivo. Abre con pomelo chispeante y notas acuáticas que se funden con lavanda y almizcles blancos de efecto suavizante. Por menos de 50 €, es una compra muy práctica para el día a día cálido y ofrece unas 200 puestas completas por frasco de 100 ml.",
+      "queryES": "Montblanc Legend Spirit 100 ml",
+      "queryUS": "Montblanc Legend Spirit 3.3 oz"
+    },
+    {
+      "name": "Chanel Chance Eau Tendre",
+      "badge": "Elegancia Limpia",
+      "bestFor": "Mujeres que buscan frescura floral afrutada con aura de ropa limpia y aire primaveral",
+      "concentration": "Eau de Parfum / Eau de Toilette",
+      "bottleSize": "50 ml / 100 ml (~1.000 sprays)",
+      "longevity": "6 a 8 horas",
+      "priceRange": "110 € – 155 €",
+      "keySpecs": [
+        "Notas: membrillo, pomelo, jazmín, rosa y almizcle blanco",
+        "Atomizador fino de alta precisión Chanel",
+        "~250 aplicaciones con 4 sprays diarios",
+        "Versión EDP ofrece mayor redondez floral y fijación"
+      ],
+      "pros": [
+        "Olor limpio refinado que nunca resulta infantil",
+        "Brilla en primavera, verano y eventos diurnos",
+        "Alta aceptación en entornos laborales y bodas de día"
+      ],
+      "cons": [
+        "Precio elevado respecto a otras opciones limpias",
+        "Proyección suave y cercana a la piel"
+      ],
+      "analysis": "Chanel Chance Eau Tendre (especialmente en Eau de Parfum) logra un equilibrio envidiable entre frescura de pomelo y membrillo y un fondo aterciopelado de almizcle blanco y jazmín. Transmite pulcritud, luminosidad y cuidado personal sin recurrir a notas jabonosas agresivas. Aguanta entre 6 y 8 horas en piel hidratada.",
+      "queryES": "Chanel Chance Eau Tendre 100 ml",
+      "queryUS": "Chanel Chance Eau Tendre 3.4 oz"
+    },
+    {
+      "name": "Calvin Klein CK One",
+      "badge": "Mejor Económico 200 ml",
+      "bestFor": "Uso abundante después de la ducha con aroma cítrico limpio unisex",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "100 ml / 200 ml (~2.000 sprays)",
+      "longevity": "3 a 5 horas",
+      "priceRange": "25 € – 40 €",
+      "keySpecs": [
+        "Notas: limón, bergamota, té verde, violeta, jazmín y almizcle",
+        "Disponible en frasco gigante de 200 ml (~2.000 sprays)",
+        "~330 aplicaciones con 6 sprays",
+        "Fórmula ligera perfecta para reaplicar"
+      ],
+      "pros": [
+        "Costo por mililitro bajísimo en formato 200 ml",
+        "Sensación inmediata de recién salido de la ducha",
+        "Totalmente unisex y atemporal"
+      ],
+      "cons": [
+        "Fijación corta de 3 a 5 horas",
+        "Requiere atomizador si se usa el frasco sin rosca puesta"
+      ],
+      "analysis": "Calvin Klein CK One es el sinónimo clásico de frescor limpio unisex. Su mezcla de té verde, cítricos brillantes y almizcle suave evoca sábanas blancas aireadas al sol. Aunque su duración ronda las 4 horas, el frasco de 200 ml cuesta menos que muchos perfumes de 50 ml, permitiendo reaplicar libremente durante todo el día.",
+      "queryES": "Calvin Klein CK One 200 ml",
+      "queryUS": "Calvin Klein CK One 6.7 oz"
+    },
+    {
+      "name": "Narciso Rodriguez For Her (Frasco Rosa EDP)",
+      "badge": "Almizcle Duradero",
+      "bestFor": "Mujeres que quieren olor a piel limpia y jabón de tocador con fijación de 9 horas",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 100 ml (~1.000 sprays)",
+      "longevity": "8 a 10 horas",
+      "priceRange": "75 € – 115 €",
+      "keySpecs": [
+        "Notas: rosa, melocotón suave, corazón de almizcle blanco, sándalo y pachulí limpio",
+        "Frasco de 100 ml (~1.000 pulverizaciones)",
+        "~333 aplicaciones con 3 sprays",
+        "Secado atalcado y sensual a ras de piel"
+      ],
+      "pros": [
+        "De los perfumes limpios más duraderos del mercado femenino",
+        "El corazón de almizcle aporta una estela elegante todo el día",
+        "Funciona de día y de noche en cualquier estación"
+      ],
+      "cons": [
+        "El almizcle intenso puede resultar algo denso en calor extremo",
+        "Conviene probar primero si no te gustan los florales atalcados"
+      ],
+      "analysis": "Narciso Rodriguez For Her EDP demuestra que un perfume con olor a limpio no tiene por qué durar poco. Su icónico corazón de almizcle envuelto en rosa cremosa y sándalo crea un efecto de jabón fino y piel recién hidratada que permanece activo de 8 a 10 horas. Con solo 3 sprays obtienes más de 330 aplicaciones por frasco de 100 ml.",
+      "queryES": "Narciso Rodriguez For Her Eau de Parfum 100 ml",
+      "queryUS": "Narciso Rodriguez For Her Eau de Parfum 3.3 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "notas-que-crean-olor-a-limpio",
+      "heading": "Qué notas químicas crean el efecto de jabón y ropa recién lavada",
+      "level": 2,
+      "paragraphs": [
+        "El olor a limpio no es un ingrediente único, sino una combinación precisa de moléculas. Los aldehídos limpios aportan ese chispazo efervescente típico del jabón en pastilla, mientras que el neroli y la bergamota replican la frescura del agua y la ducha.",
+        "Para que esa sensación no desaparezca en una hora, los perfumistas añaden almizcles blancos sintéticos e iris (manteca de lirio). Estas dos notas proporcionan una textura algodonosa y atalcada que recuerda directamente a sábanas lavadas con suavizante y secadas al aire."
+      ],
+      "bullets": [
+        "Almizcle blanco: aporta suavidad de algodón y prolonga la duración hasta 8–10 horas.",
+        "Iris y violeta: crean el matiz atalcado de camisa planchada (clave en Prada L'Homme).",
+        "Té verde y cítricos: brindan frescor inmediato de recién duchado."
+      ]
+    },
+    {
+      "id": "tabla-costo-por-puesta-limpio",
+      "heading": "Rendimiento y costo real por aplicación",
+      "level": 2,
+      "paragraphs": [
+        "Comparar el volumen del frasco junto con la dosis habitual de cada fragancia ayuda a ver qué opción ofrece mejor rendimiento económico para uso diario en oficina."
+      ],
+      "table": {
+        "caption": "Estimación de aplicaciones totales y gasto diario (10 sprays/ml)",
+        "headers": [
+          "Perfume",
+          "Frasco / Sprays",
+          "Dosis diaria",
+          "Puestas totales",
+          "Costo aprox. por día"
+        ],
+        "rows": [
+          [
+            "Prada L'Homme",
+            "100 ml (~1.000)",
+            "4 sprays",
+            "250 puestas",
+            "0,30 € – 0,42 €"
+          ],
+          [
+            "Montblanc Legend Spirit",
+            "100 ml (~1.000)",
+            "5 sprays",
+            "200 puestas",
+            "0,18 € – 0,25 €"
+          ],
+          [
+            "Chanel Chance Eau Tendre",
+            "100 ml (~1.000)",
+            "4 sprays",
+            "250 puestas",
+            "0,44 € – 0,62 €"
+          ],
+          [
+            "Calvin Klein CK One",
+            "200 ml (~2.000)",
+            "6 sprays",
+            "333 puestas",
+            "0,08 € – 0,12 €"
+          ],
+          [
+            "Narciso Rodriguez For Her EDP",
+            "100 ml (~1.000)",
+            "3 sprays",
+            "333 puestas",
+            "0,23 € – 0,34 €"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "trucos-prolongar-aroma-limpio",
+      "heading": "Cómo hacer que un perfume limpio dure toda la jornada laboral",
+      "level": 2,
+      "paragraphs": [
+        "Las fragancias frescas y jabonosas suelen proyectar de forma discreta. Para alargar su estela sin duplicar los sprays, aplica siempre crema hidratante sin perfume tras la ducha y pulveriza una de las dosis directamente sobre el cuello de la camisa o el pecho de la camiseta.",
+        "Las fibras textiles de algodón retienen los almizcles blancos mucho mejor que la piel seca, manteniendo esa sensación de ropa recién lavada durante más de diez horas."
+      ],
+      "callout": {
+        "label": "Ideal para entornos cerrados",
+        "text": "Si trabajas en oficinas compartidas, clínicas o atención al público, los perfumes de esta lista permiten usar 3 o 4 sprays con total seguridad de no incomodar a nadie."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu perfume con olor a limpio ideal",
+    "paragraphs": [
+      "Si buscas la máxima elegancia masculina para oficina y reuniones, Prada L'Homme no tiene rival gracias a su mezcla pulcra de iris y neroli con gran fijación. Si prefieres un perfil más deportivo, económico y refrescante para el gimnasio o el verano, Montblanc Legend Spirit cumple con creces.",
+      "Para mujer, la elección depende de la intensidad deseada: Chanel Chance Eau Tendre es luminoso, afrutado y ligero para el día, mientras que Narciso Rodriguez For Her EDP ofrece un almizcle jabonoso más profundo que aguanta hasta la noche.",
+      "Por último, si quieres un frasco familiar o de uso diario sin mirar el reloj ni el presupuesto para reaplicar tras la ducha, Calvin Klein CK One en 200 ml sigue siendo la compra más práctica."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el perfume que más huele a jabón y ropa recién planchada?",
+      "answer": "En perfumería masculina y unisex, Prada L'Homme es el referente más exacto por su combinación de iris atalcado, neroli y cedro limpio."
+    },
+    {
+      "question": "¿Por qué los perfumes con olor a limpio suelen durar menos que los dulces?",
+      "answer": "Porque dependen en mayor medida de notas cítricas y acuáticas ligeras. Sin embargo, los que incorporan almizcle blanco e iris (como Narciso Rodriguez For Her o Prada L'Homme) superan las 7 a 10 horas."
+    },
+    {
+      "question": "¿Puedo usar perfumes con olor a limpio en invierno?",
+      "answer": "Sí. Aunque brillan especialmente en primavera y verano, en invierno funcionan muy bien en oficinas con calefacción donde las fragancias dulces resultan pesadas."
+    },
+    {
+      "question": "¿Es mejor Chanel Chance Eau Tendre en EDT o en EDP?",
+      "answer": "El Eau de Parfum dura entre 1,5 y 2 horas más y tiene un toque floral más redondo, mientras que el Eau de Toilette es ligeramente más cítrico y fresco."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-perfumes-frescos-verano-alta-fijacion",
+    "mejores-perfumes-invierno-dulces-hombre",
+    "mejores-perfumes-dulces-gourmand-mujer",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

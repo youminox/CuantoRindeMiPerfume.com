@@ -1,0 +1,334 @@
+{
+  "id": 115,
+  "slug": "perfumes-bodas-eventos-formales-etiqueta",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "fijacion-piel-estaciones-y-ocasiones",
+  "title": "Mejores Perfumes para Bodas y Eventos Formales de Etiqueta",
+  "metaDescription": "Fragancias refinadas de día y noche con duración garantizada de 10+ horas para novios, novias e invitados. Incluye tabla comparativa y precios en Amazon.",
+  "primaryKeyword": "perfumes bodas eventos formales",
+  "secondaryKeywords": [
+    "perfumes bodas eventos formales precio",
+    "perfumes bodas eventos formales duracion",
+    "perfumes bodas eventos formales amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en perfumes bodas eventos formales con modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Dior Homme Intense",
+    "Chanel Coco Mademoiselle",
+    "Dior J'adore",
+    "Bleu de Chanel EDP",
+    "Yves Saint Laurent Libre"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "Eau de Parfum / Parfum",
+    "olfactoryFamily": "Floral Elegante, Iris y Amaderada",
+    "longevityHours": "9 a 12 horas en piel",
+    "spraysRecommended": "3 a 4 pulverizaciones",
+    "bestSeason": "Todo el año (Eventos de Día y Noche)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "readTime": "8 min de lectura",
+  "wordCount": 1578,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores perfumes para bodas y eventos formales combinan elegancia pulida, proyección controlada para no invadir la mesa del banquete y una fijación de 9 a 12 horas. Dior Homme Intense y Bleu de Chanel EDP destacan en trajes masculinos, mientras Chanel Coco Mademoiselle, Dior J'adore e Yves Saint Laurent Libre brillan en ceremonias de día y galas nocturnas.",
+  "comparisonTable": {
+    "caption": "Comparativa de perfumes elegantes para bodas de día, noche y etiqueta formal",
+    "headers": [
+      "Marca / Modelo",
+      "Perfil y etiqueta",
+      "Duración en piel",
+      "Sprays / frasco aprox.",
+      "Mejor para"
+    ],
+    "rows": [
+      [
+        "Dior Homme Intense",
+        "Iris empolvado y madera",
+        "10 a 12 horas",
+        "1.000 sprays (100 ml)",
+        "Novio e invitados en noche o tarde"
+      ],
+      [
+        "Chanel Coco Mademoiselle EDP",
+        "Chipre floral luminoso",
+        "9 a 11 horas",
+        "1.000 sprays (100 ml)",
+        "Bodas de día y primavera"
+      ],
+      [
+        "Dior J'adore EDP",
+        "Ramo floral dorado",
+        "8 a 10 horas",
+        "1.000 sprays (100 ml)",
+        "Novias y ceremonias al aire libre"
+      ],
+      [
+        "Bleu de Chanel EDP",
+        "Cítrico amaderado e incienso",
+        "8 a 10 horas",
+        "1.000 sprays (100 ml)",
+        "Traje formal en cualquier clima"
+      ],
+      [
+        "YSL Libre EDP",
+        "Lavanda, flor de naranjo y vainilla",
+        "9 a 11 horas",
+        "900 sprays (90 ml)",
+        "Eventos de tarde-noche y gala"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Dior Homme Intense",
+      "badge": "Elegancia de Etiqueta",
+      "bestFor": "Novios, padrinos e invitados con traje oscuro o esmoquin en bodas de tarde y noche",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 100 ml",
+      "longevity": "10 a 12 horas",
+      "priceRange": "110 € – 145 €",
+      "keySpecs": [
+        "Notas: lavanda, iris toscano, ambreta, cedro de Virginia y vetiver",
+        "Frasco de 100 ml (~1.000 pulverizaciones)",
+        "~330 aplicaciones con 3 sprays",
+        "Estela distinguida sin resultar estridente"
+      ],
+      "pros": [
+        "Acorde de iris atalcado y maderas que transmite lujo inmediato",
+        "Aguanta desde la ceremonia hasta el final de la barra libre",
+        "No compite con olores de comida en el banquete"
+      ],
+      "cons": [
+        "Menos recomendable bajo sol intenso de mediodía en julio o agosto",
+        "Su toque cosmético de iris no gusta a quien solo busca cítricos"
+      ],
+      "analysis": "Dior Homme Intense es considerado por muchos expertos el traje hecho perfume. Su corazón de iris toscano y semilla de ambreta crea una textura aterciopelada que se funde con la camisa y la solapa de la americana. En piel alcanza entre 10 y 12 horas reales, manteniendo una burbuja elegante de medio metro que invita a acercarse sin saturar a los comensales.",
+      "queryES": "Dior Homme Intense 100 ml",
+      "queryUS": "Dior Homme Intense 3.4 oz"
+    },
+    {
+      "name": "Chanel Coco Mademoiselle Eau de Parfum",
+      "badge": "Clásico de Ceremonia",
+      "bestFor": "Bodas diurnas, cócteles en jardín y eventos de primavera u otoño",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 100 ml",
+      "longevity": "9 a 11 horas",
+      "priceRange": "125 € – 160 €",
+      "keySpecs": [
+        "Notas: naranja, bergamota, rosa turca, jazmín y pachulí limpio",
+        "Frasco de 100 ml (~1.000 pulverizaciones)",
+        "~330 puestas usando 3 sprays",
+        "Fijación excepcional en tejidos"
+      ],
+      "pros": [
+        "Equilibrio perfecto entre frescor cítrico y fondo chipre sofisticado",
+        "Proyecta alegría y pulcritud durante más de 9 horas",
+        "Atemporal: funciona igual para invitadas jóvenes o maduras"
+      ],
+      "cons": [
+        "Aroma muy reconocido en eventos sociales",
+        "Precio elevado respecto a otras marcas comerciales"
+      ],
+      "analysis": "Chanel Coco Mademoiselle EDP domina las bodas de día gracias a su salida chispeante de naranja y bergamota seguida de un pachulí fraccionado sumamente limpio. A diferencia de los florales dulces empalagosos, respira muy bien al aire libre y conserva su elegancia tras horas de baile. Con 3 sprays cubre toda la celebración.",
+      "queryES": "Chanel Coco Mademoiselle Eau de Parfum 100 ml",
+      "queryUS": "Chanel Coco Mademoiselle Eau de Parfum 3.4 oz"
+    },
+    {
+      "name": "Dior J'adore Eau de Parfum",
+      "badge": "Favorito Novias",
+      "bestFor": "Novias e invitadas que buscan un bouquet floral luminoso, femenino y nada invasivo",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 100 ml",
+      "longevity": "8 a 10 horas",
+      "priceRange": "115 € – 150 €",
+      "keySpecs": [
+        "Notas: pera, melón, ylang-ylang, rosa damascena, jazmín y almizcle",
+        "Frasco de 100 ml (~1.000 pulverizaciones)",
+        "~250 a 330 aplicaciones por frasco",
+        "Estela suave y envolvente en fotografías y abrazos"
+      ],
+      "pros": [
+        "Floral equilibrado sin aristas ácidas ni exceso de azúcar",
+        "Muy agradable a corta distancia durante los saludos",
+        "Versátil para bodas en playa, finca o salón"
+      ],
+      "cons": [
+        "En piel muy seca puede necesitar un retoque en el cabello a las 7 horas"
+      ],
+      "analysis": "Dior J'adore EDP sigue siendo una referencia indiscutible para novias por su construcción floral luminosa donde el ylang-ylang, la rosa y el jazmín sambac se sienten naturales y sedosos. No abruma en espacios cerrados ni en la iglesia, ofreciendo entre 8 y 10 horas de presencia suave con 3 o 4 pulverizaciones.",
+      "queryES": "Dior J'adore Eau de Parfum 100 ml",
+      "queryUS": "Dior J'adore Eau de Parfum 3.4 oz"
+    },
+    {
+      "name": "Bleu de Chanel Eau de Parfum",
+      "badge": "Todoterreno Formal",
+      "bestFor": "Hombres que asisten a bodas en cualquier estación y buscan un aroma impecable con traje",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml",
+      "longevity": "8 a 10 horas",
+      "priceRange": "120 € – 150 €",
+      "keySpecs": [
+        "Notas: pomelo, limón, jengibre, incienso, ámbar y sándalo",
+        "Frasco de 100 ml (~1.000 pulverizaciones)",
+        "~250 puestas con 4 sprays",
+        "Apto para día caluroso y noche fresca"
+      ],
+      "pros": [
+        "Cero riesgo de incomodar a otros invitados",
+        "Transiciona con naturalidad del cóctel al aire libre a la fiesta",
+        "Atomizador preciso de bruma uniforme"
+      ],
+      "cons": [
+        "Perfil seguro que prioriza la elegancia sobre la originalidad"
+      ],
+      "analysis": "Si solo vas a tener un perfume para bodas, bautizos y cenas formales durante todo el año, Bleu de Chanel EDP es la apuesta más fiable. Combina la limpieza del pomelo y el jengibre con un corazón ambarado y sándalo cremoso que dura entre 8 y 10 horas sin flaquear.",
+      "queryES": "Bleu de Chanel Eau de Parfum 100 ml",
+      "queryUS": "Bleu de Chanel Eau de Parfum 3.4 oz"
+    },
+    {
+      "name": "Yves Saint Laurent Libre Eau de Parfum",
+      "badge": "Gala Nocturna",
+      "bestFor": "Bodas de tarde-noche y eventos de etiqueta donde se busca carácter moderno y estela firme",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 90 ml",
+      "longevity": "9 a 11 horas",
+      "priceRange": "95 € – 130 €",
+      "keySpecs": [
+        "Notas: lavanda francesa, flor de naranjo de Marruecos, vainilla y ámbar gris",
+        "Frasco de 90 ml (~900 pulverizaciones)",
+        "~300 aplicaciones con 3 sprays",
+        "Gran fijación en vestidos y fulares"
+      ],
+      "pros": [
+        "Contraste sofisticado entre lavanda aromática y flor blanca cálida",
+        "Aguanta sin retoques jornadas de boda de más de 10 horas",
+        "Disponible en versión recargable"
+      ],
+      "cons": [
+        "En bodas de verano a mediodía conviene bajar a 2 sprays"
+      ],
+      "analysis": "Yves Saint Laurent Libre EDP aporta una presencia segura y contemporánea ideal para recepciones nocturnas. La lavanda equilibra la dulzura de la flor de naranjo y la vainilla de Madagascar, logrando una estela elegante que supera las 9 horas en piel.",
+      "queryES": "Yves Saint Laurent Libre Eau de Parfum 90 ml",
+      "queryUS": "Yves Saint Laurent Libre Eau de Parfum 3.0 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "reglas-etiqueta-olfativa-bodas",
+      "heading": "Reglas de etiqueta olfativa para no saturar en ceremonias ni banquetes",
+      "level": 2,
+      "paragraphs": [
+        "Una boda reúne decenas de personas en espacios cercanos durante seis a doce horas seguidas, incluyendo momentos de comida donde un perfume excesivamente dulce o ahumado puede resultar molesto para quien se sienta al lado. La clave de etiqueta está en elegir composiciones pulidas y controlar los puntos de aplicación.",
+        "Evita perfumes de proyección agresiva en la parte frontal del cuello si vas a estar en una mesa cerrada. Atomizar detrás de las orejas, en la nuca y en el pecho bajo la camisa o el vestido libera el aroma de forma gradual con el calor corporal."
+      ],
+      "bullets": [
+        "Ceremonia religiosa o salón cerrado: máximo 3 pulverizaciones en puntos cubiertos.",
+        "Cóctel y cena al aire libre: 3 a 4 sprays distribuidos entre cuello y muñecas.",
+        "Aplica el perfume 30 minutos antes de salir para que la salida alcohólica ya se haya asentado al llegar."
+      ]
+    },
+    {
+      "id": "tabla-rendimiento-bodas",
+      "heading": "Rendimiento por frasco y dosis óptima para eventos",
+      "level": 2,
+      "paragraphs": [
+        "Comparativa de sprays totales y costo aproximado por evento para los cinco modelos analizados."
+      ],
+      "table": {
+        "caption": "Dosis recomendada en eventos y costo por aplicación",
+        "headers": [
+          "Perfume",
+          "Frasco / Sprays",
+          "Dosis boda",
+          "Eventos por frasco",
+          "Costo por evento"
+        ],
+        "rows": [
+          [
+            "Dior Homme Intense",
+            "100 ml (~1.000)",
+            "3 sprays",
+            "333 puestas",
+            "0,33 € – 0,43 €"
+          ],
+          [
+            "Coco Mademoiselle EDP",
+            "100 ml (~1.000)",
+            "3 sprays",
+            "333 puestas",
+            "0,38 € – 0,48 €"
+          ],
+          [
+            "Dior J'adore EDP",
+            "100 ml (~1.000)",
+            "4 sprays",
+            "250 puestas",
+            "0,46 € – 0,60 €"
+          ],
+          [
+            "Bleu de Chanel EDP",
+            "100 ml (~1.000)",
+            "4 sprays",
+            "250 puestas",
+            "0,48 € – 0,60 €"
+          ],
+          [
+            "YSL Libre EDP",
+            "90 ml (~900)",
+            "3 sprays",
+            "300 puestas",
+            "0,32 € – 0,43 €"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "dia-vs-noche-en-celebraciones",
+      "heading": "Cómo adaptar tu perfume según sea boda de día o gala nocturna",
+      "level": 2,
+      "paragraphs": [
+        "En bodas de mañana y tarde con temperaturas suaves, brillan los perfiles luminosos con salida cítrica o floral aireada como Chanel Coco Mademoiselle, Dior J'adore o Bleu de Chanel. Resisten el sol sin volverse pesados.",
+        "Cuando el evento comienza al atardecer o se celebra en otoño e invierno, las bases de iris, vainilla o ámbar —como Dior Homme Intense o YSL Libre— proyectan con mucha más elegancia sobre tejidos gruesos como lana, seda o terciopelo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el perfume perfecto para tu próxima boda",
+    "paragraphs": [
+      "Si eres el novio o buscas un perfume de traje oscuro para celebraciones de tarde y noche, Dior Homme Intense ofrece una firma inconfundible y distinguida. Si prefieres un comodín que funcione igual de bien en julio a mediodía que en diciembre de noche, Bleu de Chanel EDP es la compra más segura.",
+      "Para novias o invitadas que desean un floral radiante y delicado, Dior J'adore sigue siendo imbatible. Para bodas de primavera al aire libre, Chanel Coco Mademoiselle aporta frescor y fijación todo el día, mientras YSL Libre EDP destaca cuando la etiqueta pide fuerza nocturna."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos sprays debo aplicar para que el perfume dure toda la boda sin molestar?",
+      "answer": "Entre 3 y 4 pulverizaciones aplicadas 30 minutos antes del evento. Si la boda dura más de 10 horas, lleva un atomizador de 5 ml para dar 1 spray de retoque antes de la fiesta."
+    },
+    {
+      "question": "¿Conviene aplicar perfume sobre el vestido de novia o el traje?",
+      "answer": "Aplica en piel hidratada y, si quieres fijación extra en ropa, hazlo solo a 25 cm de distancia sobre el forro interior o tejidos oscuros para evitar manchas en sedas claras."
+    },
+    {
+      "question": "¿Es buena idea estrenar un perfume el mismo día de la boda?",
+      "answer": "No es recomendable comprar a ciegas para un evento importante. Pruébalo al menos dos veces antes para comprobar cómo evoluciona en tu piel tras 6 horas."
+    },
+    {
+      "question": "¿Cuál es el perfume más versátil de esta selección para cualquier estación?",
+      "answer": "Bleu de Chanel EDP en hombre y Chanel Coco Mademoiselle EDP en mujer se adaptan sin esfuerzo tanto a calor moderado como a noches frescas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-perfumes-frescos-verano-alta-fijacion",
+    "mejores-perfumes-invierno-dulces-hombre",
+    "mejores-perfumes-dulces-gourmand-mujer",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

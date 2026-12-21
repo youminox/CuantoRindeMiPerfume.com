@@ -1,0 +1,279 @@
+{
+  "id": 63,
+  "slug": "mejores-perfumes-dior-hombre-mujer-comparativa",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "perfumes-disenador-hombre",
+  "title": "Mejores Perfumes Dior (Hombre y Mujer): Cuál Elegir",
+  "metaDescription": "Comparativa de las líneas Sauvage, Dior Homme, J'adore, Miss Dior y Poison analizando atomizador, duración y costo por spray. Precios en Amazon.",
+  "primaryKeyword": "mejores perfumes dior",
+  "secondaryKeywords": [
+    "mejores perfumes dior precio",
+    "mejores perfumes dior duracion",
+    "mejores perfumes dior amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) centrada en mejores perfumes dior con modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Dior Sauvage EDP",
+    "Dior Sauvage Elixir",
+    "Dior Homme Intense",
+    "Dior J'adore EDP",
+    "Miss Dior EDP"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "EDP / Intense / Elixir",
+    "olfactoryFamily": "Fougère, Amaderada Iris y Floral",
+    "longevityHours": "8 a 16 horas según línea",
+    "spraysRecommended": "2 a 4 pulverizaciones (atomizador presurizado)",
+    "bestSeason": "Todo el año (según versión)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1551,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores perfumes de Dior combinan materias primas pulidas con uno de los atomizadores presurizados más precisos del mercado (~0,095 a 0,11 ml por spray). Para hombre destacan Sauvage EDP (versátil), Sauvage Elixir (máxima fijación) y Dior Homme Intense (elegancia nocturna); para mujer lideran J'adore EDP y Miss Dior EDP.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de los 5 perfumes Dior más buscados en Amazon",
+    "headers": [
+      "Perfume Dior",
+      "Público / Perfil",
+      "Duración en piel",
+      "Sprays recomendados",
+      "Costo aprox. por puesta"
+    ],
+    "rows": [
+      [
+        "Dior Sauvage EDP",
+        "Hombre / Versátil diario",
+        "8 a 10 horas",
+        "3 a 4 sprays",
+        "0,36 € – 0,48 €"
+      ],
+      [
+        "Dior Sauvage Elixir",
+        "Hombre / Noche y frío",
+        "12 a 16 horas",
+        "2 sprays",
+        "0,45 € – 0,55 €"
+      ],
+      [
+        "Dior Homme Intense",
+        "Hombre / Elegante formal",
+        "9 a 11 horas",
+        "3 sprays",
+        "0,34 € – 0,44 €"
+      ],
+      [
+        "Dior J'adore EDP",
+        "Mujer / Floral luminoso",
+        "7 a 9 horas",
+        "3 a 4 sprays",
+        "0,38 € – 0,50 €"
+      ],
+      [
+        "Miss Dior EDP (2021)",
+        "Mujer / Floral cálido",
+        "7 a 9 horas",
+        "3 sprays",
+        "0,35 € – 0,46 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Dior Sauvage Eau de Parfum",
+      "badge": "Más Versátil Hombre",
+      "bestFor": "Quien busca un único perfume masculino para oficina, citas y cualquier estación del año",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "60 ml / 100 ml / 200 ml",
+      "longevity": "8 a 10 horas",
+      "priceRange": "105 € – 130 € (100 ml)",
+      "keySpecs": [
+        "Notas: bergamota de Calabria, pimienta de Sichuan, anís estrellado y vainilla",
+        "Atomizador presurizado Dior (~950 sprays en 100 ml)",
+        "Equilibrio entre frescura limpia y fondo ambarado cálido"
+      ],
+      "pros": [
+        "Funciona bien tanto en primavera como en invierno",
+        "Recibe cumplidos con facilidad sin resultar agresivo"
+      ],
+      "cons": [
+        "Aroma muy popular y reconocible en entornos urbanos"
+      ],
+      "analysis": "Dior Sauvage EDP suaviza el filo metálico del EDT original incorporando vainilla cremosa y un toque especiado de anís estrellado sobre la base de ambroxan. El resultado es un perfume masculino sumamente equilibrado que aguanta entre 8 y 10 horas en piel con 3 o 4 pulverizaciones. Su atomizador presurizado reparte una bruma uniforme que evita gotas concentradas, rindiendo alrededor de 270 a 300 puestas en el frasco de 100 ml.",
+      "queryES": "Dior Sauvage Eau de Parfum 100 ml",
+      "queryUS": "Dior Sauvage Eau de Parfum 3.4 oz"
+    },
+    {
+      "name": "Dior Sauvage Elixir",
+      "badge": "Máxima Duración",
+      "bestFor": "Clima frío, cenas nocturnas y quienes exigen más de 12 horas con apenas 2 sprays",
+      "concentration": "Elixir (Extrait de Parfum)",
+      "bottleSize": "60 ml / 100 ml",
+      "longevity": "12 a 16 horas",
+      "priceRange": "135 € – 175 € (60 ml)",
+      "keySpecs": [
+        "Notas: canela, nuez moscada, cardamomo, lavanda AOP y regaliz",
+        "Frasco de 60 ml con ~600 sprays (~300 aplicaciones)",
+        "Proyección potente durante las primeras 4 horas"
+      ],
+      "pros": [
+        "El mayor rendimiento real dentro de toda la casa Dior",
+        "Perfil maduro y complejo alejado del Sauvage clásico"
+      ],
+      "cons": [
+        "Demasiado denso para verano o espacios cerrados calurosos"
+      ],
+      "analysis": "Sauvage Elixir comparte nombre con la línea principal, pero olfativamente juega en otra liga. Sustituye el frescor de bergamota y ambroxan por un acorde especiado oscuro de canela, nuez moscada, lavanda concentrada y regaliz amaderado. Con solo 2 sprays supera las 12 horas en piel, amortizando su frasco de 60 ml durante casi un año de uso frecuente en otoño e invierno.",
+      "queryES": "Dior Sauvage Elixir 60 ml",
+      "queryUS": "Dior Sauvage Elixir 2 oz"
+    },
+    {
+      "name": "Dior Homme Intense",
+      "badge": "Elegancia Nocturna",
+      "bestFor": "Eventos formales, trajes, bodas y amantes de la nota de iris atalcada y amaderada",
+      "concentration": "Eau de Parfum Intense",
+      "bottleSize": "50 ml / 100 ml / 150 ml",
+      "longevity": "9 a 11 horas",
+      "priceRange": "95 € – 125 € (100 ml)",
+      "keySpecs": [
+        "Notas: lavanda, iris de Toscana, ambreta, pera y cedro de Virginia",
+        "~950 a 1.000 sprays en el frasco de 100 ml",
+        "Secado aterciopelado, sofisticado y menos invasivo que Elixir"
+      ],
+      "pros": [
+        "Uno de los mejores perfumes de iris de diseñador jamás creados",
+        "Disponible en formato de 150 ml para coleccionistas"
+      ],
+      "cons": [
+        "El acorde atalcado de iris puede recordar a cosmética clásica si no estás acostumbrado"
+      ],
+      "analysis": "Dior Homme Intense es la referencia de elegancia masculina dentro de la marca. Su protagonista absoluto es un iris cremoso y atalcado envuelto en almizcle vegetal de ambreta, vetiver y cedro seco. No busca proyectar a metros de distancia como Sauvage Elixir, sino crear un aura refinada durante 9 a 11 horas con 3 pulverizaciones. Es la elección predilecta para ocasiones formales y noches frescas.",
+      "queryES": "Dior Homme Intense 100 ml",
+      "queryUS": "Dior Homme Intense 3.4 oz"
+    },
+    {
+      "name": "Dior J'adore Eau de Parfum",
+      "badge": "Clásico Floral Mujer",
+      "bestFor": "Uso diario elegante, bodas de día y primavera-verano en busca de un floral dorado luminoso",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 100 ml",
+      "longevity": "7 a 9 horas",
+      "priceRange": "110 € – 145 € (100 ml)",
+      "keySpecs": [
+        "Notas: pera, melón, ylang-ylang, jazmín sambac y rosa de Damasco",
+        "~1.000 pulverizaciones en el ánfora de 100 ml",
+        "Floral blanco y amarillo limpio sin exceso de azúcar"
+      ],
+      "pros": [
+        "Atemporal, luminoso y muy fácil de llevar en cualquier edad",
+        "Buena fijación en piel y cabello sin resultar pesado"
+      ],
+      "cons": [
+        "Su precio por mililitro es superior a otras líneas femeninas comerciales"
+      ],
+      "analysis": "J'adore EDP representa la cara más luminosa y clásica de la perfumería femenina de Dior. Construye un ramo floral pulido de jazmín, ylang-ylang y rosa suavizado por una salida frutal jugosa de pera. A diferencia de los perfumes gourmand actuales cargados de praliné, J'adore mantiene una estela limpia y solar durante 7 a 9 horas con 3 o 4 sprays, rindiendo cerca de 280 aplicaciones en su frasco de 100 ml.",
+      "queryES": "Dior Jadore Eau de Parfum 100 ml",
+      "queryUS": "Dior Jadore Eau de Parfum 3.4 oz"
+    },
+    {
+      "name": "Miss Dior Eau de Parfum (Versión 2021)",
+      "badge": "Floral Cálido Juvenil",
+      "bestFor": "Mujeres que prefieren un floral romántico con fondo cremoso de vainilla, iris y sándalo",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 100 ml",
+      "longevity": "7 a 9 horas",
+      "priceRange": "105 € – 135 € (100 ml)",
+      "keySpecs": [
+        "Notas: rosa centifolia, iris, peonía, melocotón, vainilla y sándalo",
+        "~1.000 sprays en el envase de 100 ml con lazo textil",
+        "Más dulce y acogedor que J'adore, ideal para otoño y primavera"
+      ],
+      "pros": [
+        "Fijación sólida de 8 horas gracias a su base de sándalo y haba tonka",
+        "Perfil femenino moderno muy agradecido en citas"
+      ],
+      "cons": [
+        "Menos fresco que Miss Dior Blooming Bouquet en días de calor extremo"
+      ],
+      "analysis": "La reformulación de Miss Dior EDP apuesta por una rosa aterciopelada apoyada sobre iris, albaricoque suave y un fondo cremoso de vainilla y sándalo. Resulta más cálida y juvenil que J'adore, manteniendo un equilibrio muy cuidado para no caer en el dulzor empalagoso. Con 3 sprays cubre una jornada laboral completa de 8 horas y ofrece unas 330 aplicaciones por frasco de 100 ml.",
+      "queryES": "Miss Dior Eau de Parfum 100 ml",
+      "queryUS": "Miss Dior Eau de Parfum 3.4 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "adn-y-atomizador-casa-dior",
+      "heading": "Qué diferencia a los perfumes Dior: atomizador presurizado y fijación",
+      "level": 2,
+      "paragraphs": [
+        "Quien pasa de una marca convencional a Dior nota enseguida dos detalles técnicos. El primero es su atomizador presurizado: en lugar de disparar un chorro estrecho, pulveriza una nube amplia y constante de microgotas mientras mantienes presionado el cabezal.",
+        "Cada pulsación completa entrega entre 0,095 y 0,11 ml (alrededor de 9 a 10 sprays por mililitro). Esta dispersión fina maximiza el contacto con la piel sin desperdiciar líquido, permitiendo que 3 sprays cubran la misma superficie olfativa que 5 pulsaciones de un atomizador básico."
+      ],
+      "bullets": [
+        "Atomización fina: menos goteo en el cuello y evaporación más controlada.",
+        "Líneas masculinas destacadas: Sauvage (fresca/especiada) y Dior Homme (iris/madera).",
+        "Líneas femeninas destacadas: J'adore (floral solar), Miss Dior (floral cálido) y Poison (oriental intenso)."
+      ]
+    },
+    {
+      "id": "comparativa-lineas-hombre-y-mujer",
+      "heading": "Cómo elegir entre Sauvage, Dior Homme, J'adore, Miss Dior y Poison",
+      "level": 2,
+      "paragraphs": [
+        "El catálogo de Dior está segmentado con mucha claridad por ocasiones de uso. En hombre, si buscas un aroma diario que sirva para todo el año, Sauvage EDP es la apuesta más segura; si ya tienes perfumes diarios y quieres una firma elegante para eventos nocturnos o invierno, Dior Homme Intense y Sauvage Elixir ofrecen mayor carácter.",
+        "En mujer, J'adore EDP triunfa cuando prefieres flores blancas luminosas y limpias; Miss Dior EDP añade un punto dulce y aterciopelado de vainilla y sándalo, mientras que la familia Poison (como Hypnotic Poison) queda reservada para amantes de la vainilla almendrada nocturna de gran estela."
+      ],
+      "callout": {
+        "label": "Cuidado con las versiones del mismo nombre",
+        "text": "Antes de comprar en Amazon, verifica si el frasco dice Eau de Toilette, Eau de Parfum, Parfum o Elixir. En Dior, cambiar de concentración altera por completo las notas principales y la duración en piel."
+      }
+    },
+    {
+      "id": "rendimiento-y-costo-real-dior",
+      "heading": "Costo real por aplicación de las fragancias Dior",
+      "level": 2,
+      "paragraphs": [
+        "Aunque los frascos de Dior rondan entre 100 € y 150 €, su alta fijación reduce la necesidad de reaplicar a mediodía. En la práctica, usar 3 sprays de Dior Homme Intense o Miss Dior EDP una sola vez por la mañana resulta más rentable que reaplicar 8 sprays diarios de una colonia ligera."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejos para comprar perfumes Dior originales en Amazon",
+    "paragraphs": [
+      "Al tratarse de una de las firmas más demandadas, conviene revisar siempre que el vendedor sea Amazon directamente o distribuidores autorizados verificados, comprobando el volumen exacto (50 ml, 60 ml, 100 ml o 200 ml) y la concentración indicada en la caja.",
+      "Si compras un perfume Dior para regalo y no conoces los gustos exactos de la persona, Dior Sauvage EDP en hombre y Dior J'adore EDP en mujer son las dos opciones con mayor tasa de acierto universal dentro de la marca."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el perfume de Dior que más dura para hombre?",
+      "answer": "Dior Sauvage Elixir es el campeón absoluto de fijación en la línea masculina, alcanzando de 12 a 16 horas en piel con apenas 2 pulverizaciones."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Dior J'adore EDP y Miss Dior EDP?",
+      "answer": "J'adore es un floral blanco y amarillo más luminoso, frutal y clásico (jazmín, ylang-ylang y pera), mientras que Miss Dior EDP es más cálido, romántico y cremoso gracias a la rosa combinada con vainilla y sándalo."
+    },
+    {
+      "question": "¿Cuántos sprays trae un Dior de 100 ml?",
+      "answer": "Debido a su atomizador presurizado de ~0,10 ml por pulsación, un frasco de 100 ml entrega alrededor de 950 a 1.000 pulverizaciones reales."
+    },
+    {
+      "question": "¿Dior Homme Intense sirve para uso diario en verano?",
+      "answer": "No es su punto fuerte. Su densidad atalcada de iris y maderas rinde mejor en otoño, invierno, noches templadas y eventos formales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-perfumes-hombre-larga-duracion",
+    "dior-sauvage-eau-de-parfum-analisis-duracion-rendimiento",
+    "bleu-de-chanel-eau-de-parfum-analisis-opiniones",
+    "mejores-perfumes-mujer-elegantes-duraderos"
+  ]
+}

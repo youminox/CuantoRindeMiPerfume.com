@@ -1,0 +1,251 @@
+{
+  "id": 111,
+  "slug": "mejores-perfumes-hugo-boss-bottled-scent",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "perfumes-economicos-y-calidad-precio",
+  "title": "Mejores Perfumes Hugo Boss: Boss Bottled y The Scent",
+  "metaDescription": "Qué versión de Hugo Boss dura más horas hoy y cuál ofrece mejor relación rendimiento-precio en Amazon. Incluye tabla comparativa y precios en Amazon.",
+  "primaryKeyword": "mejores perfumes hugo boss",
+  "secondaryKeywords": [
+    "mejores perfumes hugo boss precio",
+    "mejores perfumes hugo boss duracion",
+    "mejores perfumes hugo boss amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) centrada en mejores perfumes hugo boss con modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Hugo Boss Bottled EDT",
+    "Hugo Boss Bottled Elixir",
+    "Hugo Boss The Scent",
+    "Hugo Boss Alive"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "EDT / EDP / Elixir",
+    "olfactoryFamily": "Amaderada Especiada, Ambarada y Frutal",
+    "longevityHours": "5 a 12 horas según versión",
+    "spraysRecommended": "2 a 5 pulverizaciones",
+    "bestSeason": "Todo el año según modelo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1362,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro de Hugo Boss, Boss Bottled Elixir es la versión con mayor duración real hoy en día (10 a 12 horas) gracias a su fondo resinoso de incienso y ládano. Para uso diario económico de oficina destaca el clásico Boss Bottled EDT (especialmente en 200 ml), mientras que The Scent apuesta por una estela cercana y seductora de jengibre y maninka, y Boss Alive lidera la línea femenina.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores perfumes Hugo Boss disponibles en Amazon",
+    "headers": [
+      "Modelo Hugo Boss",
+      "Concentración",
+      "Duración en piel",
+      "Sprays / frasco",
+      "Mejor uso"
+    ],
+    "rows": [
+      [
+        "Boss Bottled Elixir",
+        "Parfum (Elixir)",
+        "10 a 12 horas",
+        "~1.000 sprays (100 ml)",
+        "Otoño, invierno y noches formales"
+      ],
+      [
+        "Boss Bottled EDT",
+        "Eau de Toilette",
+        "5 a 6 horas",
+        "~1.000 / 2.000 sprays",
+        "Oficina, diario y regalo seguro"
+      ],
+      [
+        "Boss The Scent EDT",
+        "Eau de Toilette",
+        "5 a 6 horas",
+        "~1.000 sprays (100 ml)",
+        "Citas cercanas y clima templado"
+      ],
+      [
+        "Boss Alive EDP",
+        "Eau de Parfum",
+        "7 a 8 horas",
+        "~800 sprays (80 ml)",
+        "Mujer, diario y trabajo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hugo Boss Bottled Elixir",
+      "badge": "Máxima Duración",
+      "bestFor": "Quienes buscan un Hugo Boss maduro, oscuro y con fijación superior a 10 horas",
+      "concentration": "Parfum (Elixir)",
+      "bottleSize": "50 ml / 100 ml",
+      "longevity": "10 a 12 horas",
+      "priceRange": "75 € – 105 €",
+      "keySpecs": [
+        "Notas: incienso, cardamomo, vetiver, pachulí, ládano y cedro",
+        "Frasco de 100 ml (~1.000 sprays)",
+        "Basta con 2 a 3 pulverizaciones para toda la jornada",
+        "Más de 330 aplicaciones por envase grande"
+      ],
+      "pros": [
+        "Salto enorme de rendimiento frente al Boss Bottled EDT clásico",
+        "Aroma elegante, resinoso y sin dulzor empalagoso",
+        "Excelente fijación en piel seca y ropa de invierno"
+      ],
+      "cons": [
+        "Demasiado serio y denso para verano caluroso",
+        "Se aleja de la manzana fresca del Bottled original"
+      ],
+      "analysis": "Boss Bottled Elixir transformó la percepción de Hugo Boss entre quienes buscaban rendimiento serio. Dejando atrás la ligereza del EDT tradicional, apuesta por una base densa de incienso, ládano, vetiver y cedro que aguanta entre 10 y 12 horas en piel. Con apenas 2 o 3 sprays por puesta, el frasco de 100 ml supera los 330 usos y compite con perfumes de gama alta mucho más costosos.",
+      "queryES": "Hugo Boss Bottled Elixir 100 ml",
+      "queryUS": "Hugo Boss Bottled Elixir 3.3 oz"
+    },
+    {
+      "name": "Hugo Boss Bottled EDT",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Uso diario en oficina, entrevistas y quienes buscan un clásico amaderado especiado barato en 100 o 200 ml",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "100 ml / 200 ml",
+      "longevity": "5 a 6 horas",
+      "priceRange": "42 € – 68 €",
+      "keySpecs": [
+        "Notas: manzana, ciruela, canela, clavo, sándalo y vainilla",
+        "Frecuentemente disponible en 200 ml (~2.000 sprays) por muy buen precio",
+        "Proyección moderada y agradable para espacios cerrados",
+        "Dosis recomendada de 5 sprays"
+      ],
+      "pros": [
+        "Costo por mililitro bajísimo en Amazon, sobre todo en formato 200 ml",
+        "Aroma atemporal de manzana con canela aceptado por todo el mundo",
+        "Cero riesgo de resultar ofensivo en el trabajo"
+      ],
+      "cons": [
+        "Duración limitada a unas 5–6 horas en piel; pide reaplicación en días largos",
+        "Proyección suave tras la segunda hora"
+      ],
+      "analysis": "Hugo Boss Bottled EDT sigue siendo uno de los pilares de la perfumería masculina económica. Aunque su duración actual ronda las 5 a 6 horas y exige unas 5 pulverizaciones por puesta, su precio rebajado en Amazon —especialmente en el frasco de 200 ml con unas 2.000 pulsaciones— mantiene un costo por jornada muy bajo. Es ideal para oficina y uso diario relajado.",
+      "queryES": "Hugo Boss Bottled Eau de Toilette 100 ml",
+      "queryUS": "Hugo Boss Bottled Eau de Toilette 3.3 oz"
+    },
+    {
+      "name": "Hugo Boss The Scent",
+      "badge": "Citas Cercanas",
+      "bestFor": "Planes en pareja, cenas íntimas y personas que prefieren aromas suaves a ras de piel",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "100 ml / 200 ml",
+      "longevity": "5 a 6 horas",
+      "priceRange": "48 € – 72 €",
+      "keySpecs": [
+        "Notas: jengibre, mandarina, fruta de maninka, lavanda y cuero suave",
+        "Frasco de 100 ml (~1.000 sprays)",
+        "Burbuja aromática cercana y cálida",
+        "Dosis recomendada de 4 a 5 sprays"
+      ],
+      "pros": [
+        "Acorde exótico de fruta de maninka y jengibre muy agradable en distancias cortas",
+        "Buen equilibrio para primavera, otoño y noches templadas",
+        "Precio competitivo en ofertas de Amazon"
+      ],
+      "cons": [
+        "Proyección discreta; no destaca en discotecas o exteriores ventosos",
+        "Si buscas potencia, la versión Le Parfum o Magnetic rinde mejor"
+      ],
+      "analysis": "Hugo Boss The Scent EDT fue diseñado deliberadamente como un perfume de distancia corta. Su combinación de jengibre picante, maninka afrutada y cuero suave resulta muy atractiva en citas o cenas, aunque su proyección es moderada y dura alrededor de 5 a 6 horas. Para quienes buscan mayor longevidad dentro de la misma línea, conviene valorar The Scent Magnetic o Le Parfum.",
+      "queryES": "Hugo Boss The Scent 100 ml",
+      "queryUS": "Hugo Boss The Scent 3.3 oz"
+    },
+    {
+      "name": "Hugo Boss Alive",
+      "badge": "Mejor Femenino",
+      "bestFor": "Mujeres que quieren un perfume amaderado afrutado moderno con buena fijación diaria",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 80 ml",
+      "longevity": "7 a 8 horas",
+      "priceRange": "52 € – 78 €",
+      "keySpecs": [
+        "Notas: manzana, grosella negra, canela, vainilla de Madagascar y cedro",
+        "Frasco de 80 ml (~800 pulverizaciones)",
+        "Rendimiento sólido de 7 a 8 horas en piel",
+        "Apto para trabajo y ocio en tres estaciones"
+      ],
+      "pros": [
+        "Combina dulzor de manzana y vainilla con una base amaderada con carácter",
+        "Mejor duración media que los EDT masculinos de la marca",
+        "Frasco elegante y precio accesible en Amazon"
+      ],
+      "cons": [
+        "La nota de canela y madera puede resultar cálida en pleno julio",
+        "Estela moderada tras la tercera hora"
+      ],
+      "analysis": "Boss Alive Eau de Parfum traslada el ADN de manzana y canela de la casa al público femenino, añadiendo ciruela, jazmín sambac y un secado amaderado cremoso de cedro y sándalo. Alcanza entre 7 y 8 horas en piel con 3 o 4 sprays, ofreciendo unas 200 a 260 aplicaciones por frasco de 80 ml.",
+      "queryES": "Hugo Boss Alive Eau de Parfum 80 ml",
+      "queryUS": "Hugo Boss Alive Eau de Parfum 2.7 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "evolucion-duracion-hugo-boss",
+      "heading": "Por qué Boss Bottled Elixir dura el doble que los clásicos EDT",
+      "level": 2,
+      "paragraphs": [
+        "Durante años, la crítica principal hacia Hugo Boss fue la moderada duración de sus Eau de Toilette clásicos (Boss Bottled y The Scent rondan las 5 a 6 horas). La marca respondió lanzando concentraciones Parfum y Elixir cargadas de resinas, incienso y maderas densas.",
+        "En pruebas de rendimiento, Boss Bottled Elixir exige la mitad de pulverizaciones que el EDT tradicional y duplica el tiempo en piel, compensando de sobra su precio ligeramente superior."
+      ],
+      "bullets": [
+        "Boss Bottled EDT (5 sprays): ~200 puestas en 100 ml.",
+        "Boss Bottled Elixir (3 sprays): ~333 puestas en 100 ml con el doble de horas por puesta.",
+        "En 200 ml, el EDT sigue siendo imbatible para quien prefiere reaplicar un aroma ligero."
+      ]
+    },
+    {
+      "id": "cuando-elegir-bottled-vs-the-scent",
+      "heading": "Boss Bottled vs The Scent: diferencias de estilo y ocasión",
+      "level": 2,
+      "paragraphs": [
+        "La familia Boss Bottled gira en torno a la manzana especiada con canela y maderas cálidas (o incienso y cardamomo en el Elixir), transmitiendo un aire pulcro, profesional y versátil para trabajo o eventos.",
+        "La gama The Scent apuesta por el jengibre, la fruta de maninka y un acorde de cuero aterciopelado más sensual, pensado para salidas nocturnas tranquilas y clima templado."
+      ],
+      "callout": {
+        "label": "Tip para estirar el EDT clásico",
+        "text": "Si compras Boss Bottled EDT o The Scent EDT, hidrata el cuello con crema sin aroma antes de salir y lleva un pequeño atomizador de 5 ml en el bolsillo para reforzar a media tarde."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al elegir tu Hugo Boss en Amazon",
+    "paragraphs": [
+      "Si tu prioridad absoluta es la longevidad y quieres un perfume masculino para otoño, invierno o eventos nocturnos, elige Boss Bottled Elixir sin dudarlo. Su fijación de 10 a 12 horas lo sitúa en otra liga dentro del catálogo de la marca.",
+      "Si buscas un aroma económico para ir a trabajar todos los días sin molestar a nadie, Boss Bottled EDT en 100 ml o 200 ml ofrece una relación cantidad-precio difícil de igualar. Para citas íntimas elige The Scent, y en el catálogo femenino Boss Alive EDP es la apuesta más equilibrada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el perfume de Hugo Boss que más dura en piel?",
+      "answer": "Boss Bottled Elixir es actualmente el más duradero de la firma, superando las 10 a 12 horas en piel con apenas 2 o 3 sprays."
+    },
+    {
+      "question": "¿Vale la pena comprar Boss Bottled EDT hoy en día?",
+      "answer": "Sí, siempre que busques un perfume limpio y agradable para oficina a buen precio, especialmente en ofertas de 100 ml o 200 ml, asumiendo que dura unas 5 a 6 horas."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Boss Bottled EDT y Boss Bottled EDP?",
+      "answer": "El EDP tiene un punto más cálido y especiado con castaña y cardamomo que suma entre 1 y 2 horas extra frente al EDT, aunque el Elixir sigue siendo mucho más potente."
+    },
+    {
+      "question": "¿Para qué edad se recomienda Hugo Boss Alive?",
+      "answer": "Es muy versátil a partir de los 25 años en adelante gracias a su equilibrio entre fruta dulce (manzana y ciruela) y fondo amaderado serio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-perfumes-economicos-hombre-calidad-precio",
+    "nautica-voyage-eau-de-toilette-analisis-calidad-precio",
+    "mejores-perfumes-economicos-mujer-amazon",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "id": 121,
+  "slug": "mejores-perfumes-prada-lhomme-paradoxe",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "perfumes-disenador-mujer",
+  "title": "Mejores Perfumes Prada: Paradoxe, L'Homme y Luna Rossa",
+  "metaDescription": "Guía de las fragancias más limpias y sofisticadas de Prada con análisis de frascos refill y duración laboral. Incluye tabla comparativa y precios en Amazon.",
+  "primaryKeyword": "mejores perfumes prada",
+  "secondaryKeywords": [
+    "mejores perfumes prada precio",
+    "mejores perfumes prada duracion",
+    "mejores perfumes prada amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) centrada en mejores perfumes prada con modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Prada Paradoxe EDP",
+    "Prada L'Homme",
+    "Prada Luna Rossa Black",
+    "Prada Luna Rossa Carbon"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "Eau de Parfum / Eau de Toilette",
+    "olfactoryFamily": "Floral Ambarada, Iris Limpio y Fougère",
+    "longevityHours": "7 a 11 horas en piel",
+    "spraysRecommended": "3 a 4 pulverizaciones",
+    "bestSeason": "Todo el año (Oficina y Noche)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1396,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores perfumes de Prada destacan por su acabado pulcro, elegante y sin estridencias artificiales. Prada Paradoxe EDP lidera en mujer con flor de naranjo, ámbar y frasco recargable de gran duración; Prada L'Homme es la referencia masculina de oficina gracias a su iris jabonoso; mientras Luna Rossa Carbon y Luna Rossa Black cubren el uso versátil diario y las noches seductoras respectivamente.",
+  "comparisonTable": {
+    "caption": "Comparativa de las fragancias estrella de Prada en Amazon y su rendimiento real",
+    "headers": [
+      "Marca / Modelo",
+      "Concentración",
+      "Duración en piel",
+      "Sprays / frasco aprox.",
+      "Mejor para"
+    ],
+    "rows": [
+      [
+        "Prada Paradoxe EDP",
+        "Eau de Parfum",
+        "9 a 11 horas",
+        "900 sprays (90 ml)",
+        "Uso femenino versátil y citas"
+      ],
+      [
+        "Prada L'Homme EDT",
+        "Eau de Toilette",
+        "7 a 9 horas",
+        "1.000 sprays (100 ml)",
+        "Oficina, camisa blanca y trabajo"
+      ],
+      [
+        "Prada Luna Rossa Black",
+        "Eau de Parfum",
+        "8 a 10 horas",
+        "1.000 sprays (100 ml)",
+        "Noches frescas, otoño e invierno"
+      ],
+      [
+        "Prada Luna Rossa Carbon",
+        "Eau de Toilette",
+        "7 a 9 horas",
+        "1.000 sprays (100 ml)",
+        "Todo el año, diario y deporte"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Prada Paradoxe Eau de Parfum",
+      "badge": "Top Femenino Refill",
+      "bestFor": "Mujeres que buscan un floral ambarado luminoso con neroli, vainilla y frasco recargable",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 90 ml (Recargable)",
+      "longevity": "9 a 11 horas",
+      "priceRange": "95 € – 130 €",
+      "keySpecs": [
+        "Notas: pera, mandarina, neroli, flor de naranjo, ámbar, benjuí y almizcle blanco",
+        "Frasco de 90 ml (~900 pulverizaciones)",
+        "~300 aplicaciones usando 3 sprays",
+        "Compatible con botella de recarga oficial de 100 ml"
+      ],
+      "pros": [
+        "Equilibrio moderno entre frescor cítrico-floral y calidez ambarada",
+        "Duración excelente de 9 a 11 horas en piel y más en ropa",
+        "Sistema refill que ahorra dinero y envase en futuras compras"
+      ],
+      "cons": [
+        "El frasco triangular se apoya tumbado y ocupa más base en el tocador",
+        "Muy popular en entornos urbanos"
+      ],
+      "analysis": "Prada Paradoxe EDP combina la extracción fresca del brote de neroli con moléculas modernas de ámbar (Ambrofix) y almizcle blanco (Serenolide). El resultado es un perfume femenino radiante, limpio y con cuerpo dulce que no llega a empalagar. En piel supera con holgura las 9 horas con solo 3 sprays, y su formato recargable permite rellenar el frasco de 90 ml con un ahorro notable por mililitro.",
+      "queryES": "Prada Paradoxe Eau de Parfum 90 ml",
+      "queryUS": "Prada Paradoxe Eau de Parfum 3.0 oz"
+    },
+    {
+      "name": "Prada L'Homme Eau de Toilette",
+      "badge": "Rey de la Oficina",
+      "bestFor": "Uso profesional diario, entrevistas y amantes del iris limpio con sensación de camisa impecable",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "50 ml / 100 ml / 150 ml",
+      "longevity": "7 a 9 horas",
+      "priceRange": "80 € – 105 €",
+      "keySpecs": [
+        "Notas: neroli, pimienta negra, iris, violeta, geranio, ámbar y cedro",
+        "Frasco de 100 ml (~1.000 pulverizaciones)",
+        "~250 aplicaciones con 4 sprays",
+        "Proyección elegante de burbuja personal"
+      ],
+      "pros": [
+        "Considerado el estándar de oro del perfume masculino limpio para oficina",
+        "Fijación muy superior a la media de los Eau de Toilette frescos",
+        "Cero riesgo de incomodar en reuniones cerradas"
+      ],
+      "cons": [
+        "No busca proyectar a metros de distancia en discotecas",
+        "El iris empolvado puede sentirse demasiado formal para ropa muy deportiva"
+      ],
+      "analysis": "Prada L'Homme EDT es la definición de pulcritud masculina. Su acorde de iris atalcado, neroli jabonoso y ámbar suave transmite orden y profesionalidad desde las ocho de la mañana hasta el final de la tarde. A pesar de ser un Eau de Toilette, aguanta entre 7 y 9 horas en piel gracias a su base de almizcle y cedro. Con 4 pulverizaciones rinde unas 250 jornadas laborales por frasco.",
+      "queryES": "Prada L'Homme Eau de Toilette 100 ml",
+      "queryUS": "Prada L'Homme Eau de Toilette 3.4 oz"
+    },
+    {
+      "name": "Prada Luna Rossa Black",
+      "badge": "Mejor Nocturno",
+      "bestFor": "Citas nocturnas, otoño e invierno con un perfil cálido, atalcado y ligeramente especiado",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "50 ml / 100 ml",
+      "longevity": "8 a 10 horas",
+      "priceRange": "85 € – 115 €",
+      "keySpecs": [
+        "Notas: bergamota, angélica, pachulí, cumarina, ámbar y almizcle",
+        "Frasco de 100 ml (~1.000 pulverizaciones)",
+        "~330 aplicaciones usando 3 sprays",
+        "Acorde envolvente sin dulzor juvenil excesivo"
+      ],
+      "pros": [
+        "Aroma seductor de cumarina y ámbar con toque de goma suave y talco oscuro",
+        "Estela muy atractiva a corta distancia",
+        "Buena duración de 8 a 10 horas en clima frío"
+      ],
+      "cons": [
+        "Demasiado cálido para tardes de verano",
+        "La botella negra opaca impide ver cuánto perfume queda"
+      ],
+      "analysis": "Prada Luna Rossa Black se distancia del frescor deportivo de la línea Luna Rossa para ofrecer un Eau de Parfum nocturno, íntimo y adictivo. La mezcla de angélica, pachulí y cumarina crea una textura cremosa y ambarada que funciona de maravilla en citas y cenas de invierno con solo 3 sprays.",
+      "queryES": "Prada Luna Rossa Black 100 ml",
+      "queryUS": "Prada Luna Rossa Black 3.4 oz"
+    },
+    {
+      "name": "Prada Luna Rossa Carbon",
+      "badge": "Todoterreno Diario",
+      "bestFor": "Quien busca un fougère aromático moderno tipo ambroxan-lavanda más suave y pulido que Sauvage",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "50 ml / 100 ml / 150 ml",
+      "longevity": "7 a 9 horas",
+      "priceRange": "78 € – 105 €",
+      "keySpecs": [
+        "Notas: bergamota, pimienta, lavanda, notas metálicas, pachulí y ambroxan",
+        "Frasco de 100 ml (~1.000 pulverizaciones)",
+        "~250 aplicaciones con 4 sprays",
+        "Apto para las cuatro estaciones"
+      ],
+      "pros": [
+        "Más suave y refinado que otros perfumes de ambroxan",
+        "Sirve para gimnasio, trabajo y salidas informales todo el año",
+        "Atomizador cómodo con buena dispersión"
+      ],
+      "cons": [
+        "Menor potencia bruta que Dior Sauvage EDP"
+      ],
+      "analysis": "Prada Luna Rossa Carbon toma la estructura moderna de bergamota, lavanda y ambroxan, pero la pule con el sello limpio de la casa italiana. Elimina la pimienta agresiva de otros rivales para entregar un aroma metálico-aromático suave que rinde entre 7 y 9 horas en piel y nunca falla como perfume único de diario.",
+      "queryES": "Prada Luna Rossa Carbon 100 ml",
+      "queryUS": "Prada Luna Rossa Carbon 3.4 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sello-olfativo-prada-limpieza",
+      "heading": "Qué diferencia a Prada de otras casas de diseñador: el sello de limpieza",
+      "level": 2,
+      "paragraphs": [
+        "Mientras muchas marcas comerciales compiten por ver quién lanza el perfume más dulce o ruidoso, Prada mantiene una identidad coherente basada en la elegancia pulcra. Incluso sus fragancias nocturnas o ambaradas —como Paradoxe o Luna Rossa Black— evitan los excesos de azúcar quemado para priorizar texturas sedosas de iris, neroli y almizcle blanco.",
+        "Esto convierte a los perfumes de Prada en apuestas sumamente seguras para entornos profesionales, cenas elegantes o regalos sin margen de error, manteniendo siempre una duración sólida de jornada completa."
+      ],
+      "bullets": [
+        "Prada Paradoxe EDP ofrece sistema refill oficial que reduce el costo de reposición.",
+        "Prada L'Homme y Luna Rossa Carbon brillan en oficina por su proyección educada.",
+        "Luna Rossa Black cubre las noches frías con calidez sin perder refinamiento."
+      ]
+    },
+    {
+      "id": "tabla-costo-rendimiento-prada",
+      "heading": "Rendimiento por frasco y costo real por aplicación",
+      "level": 2,
+      "paragraphs": [
+        "Comparamos el número de puestas totales y el gasto por aplicación en Amazon para los cuatro modelos analizados."
+      ],
+      "table": {
+        "caption": "Estimación de aplicaciones y costo por puesta de perfumes Prada",
+        "headers": [
+          "Perfume",
+          "Frasco / Sprays totales",
+          "Dosis recomendada",
+          "Puestas totales",
+          "Costo aprox. por puesta"
+        ],
+        "rows": [
+          [
+            "Prada Paradoxe EDP",
+            "90 ml (~900 sprays)",
+            "3 sprays",
+            "300 puestas",
+            "0,32 € – 0,43 €"
+          ],
+          [
+            "Prada L'Homme EDT",
+            "100 ml (~1.000 sprays)",
+            "4 sprays",
+            "250 puestas",
+            "0,32 € – 0,42 €"
+          ],
+          [
+            "Prada Luna Rossa Black",
+            "100 ml (~1.000 sprays)",
+            "3 sprays",
+            "333 puestas",
+            "0,26 € – 0,35 €"
+          ],
+          [
+            "Prada Luna Rossa Carbon",
+            "100 ml (~1.000 sprays)",
+            "4 sprays",
+            "250 puestas",
+            "0,31 € – 0,42 €"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ahorro-con-frascos-refill-prada",
+      "heading": "Cuánto ahorras usando las botellas recargables de Prada Paradoxe",
+      "level": 2,
+      "paragraphs": [
+        "En Prada Paradoxe EDP, todos los tamaños (30, 50 y 90 ml) cuentan con boquilla desenroscable para rellenar en casa con la botella refill de 100 ml. Comprar la recarga reduce el precio por mililitro entre un 20 % y un 30 % frente a adquirir un frasco nuevo completo, bajando el costo por aplicación a menos de 0,28 €."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu perfume Prada ideal según tu rutina",
+    "paragraphs": [
+      "Si buscas un perfume femenino moderno para todo el año que combine frescor floral, dulzor elegante y excelente duración, Prada Paradoxe EDP (especialmente en formato de 90 ml recargable) es la compra más completa de la firma.",
+      "En hombre, la elección se divide claramente por contexto: Prada L'Homme EDT es imbatible para oficina y traje; Luna Rossa Carbon funciona como fragancia única para cualquier clima y ropa casual; y Luna Rossa Black es el especialista para citas nocturnas y meses fríos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre Prada Paradoxe EDP y Paradoxe Intense?",
+      "answer": "Paradoxe EDP es más luminoso, frutal y versátil para todo el año. Paradoxe Intense refuerza el jazmín, el musgo y el ámbar, logrando mayor densidad para noches y otoño-invierno."
+    },
+    {
+      "question": "¿Prada L'Homme dura suficiente para toda la jornada laboral?",
+      "answer": "Sí. Aunque es un Eau de Toilette, su combinación de iris, ámbar y almizcle blanco aguanta entre 7 y 9 horas en piel y supera las 12 horas en la camisa."
+    },
+    {
+      "question": "¿En qué se diferencia Prada Luna Rossa Carbon de Dior Sauvage?",
+      "answer": "Comparten la base de bergamota, lavanda y ambroxan, pero Luna Rossa Carbon es más suave, limpio y menos punzante en pimienta, resultando más fácil de llevar en interiores."
+    },
+    {
+      "question": "¿Cómo se rellena el frasco de Prada Paradoxe?",
+      "answer": "Solo hay que desenroscar el cabezal del atomizador del frasco vacío, enroscar la boquilla automática de la botella refill de 100 ml y dejar que el flujo se detenga solo al llenarse."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-perfumes-mujer-elegantes-duraderos",
+    "carolina-herrera-good-girl-perfume-analisis-duracion",
+    "yves-saint-laurent-libre-eau-de-parfum-analisis",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

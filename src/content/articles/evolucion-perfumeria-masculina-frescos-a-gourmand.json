@@ -1,0 +1,200 @@
+{
+  "id": 80,
+  "slug": "evolucion-perfumeria-masculina-frescos-a-gourmand",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "perfumes-disenador-hombre",
+  "title": "De los Frescos Acuáticos a los Dulces Elixir: Guía de Estilos",
+  "metaDescription": "Cómo entender los 4 grandes perfiles masculinos actuales (azul, amaderado, especiado-dulce y aromático limpio). Guía práctica con datos reales y consejos.",
+  "primaryKeyword": "tendencias perfumeria masculina actual",
+  "secondaryKeywords": [
+    "tendencias perfumeria masculina actual precio",
+    "tendencias perfumeria masculina actual duracion",
+    "tendencias perfumeria masculina actual amazon"
+  ],
+  "searchIntentSummary": "Intención informativa práctica resolviendo tendencias perfumeria masculina actual con datos técnicos y cálculo de rendimiento.",
+  "amazonBrandsModels": [
+    "Jean Paul Gaultier Le Male Elixir",
+    "Giorgio Armani Acqua di Giò Profondo"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "EDT, EDP, Parfum y Elixir",
+    "olfactoryFamily": "Estilos de Perfumería Masculina",
+    "longevityHours": "6 a 14 horas según perfil",
+    "spraysRecommended": "2 a 5 sprays según densidad",
+    "bestSeason": "Todo el año (rotación por clima)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "5 min de lectura",
+  "wordCount": 1032,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La perfumería masculina ha evolucionado desde los frescos acuáticos ligeros de los años noventa y los versátiles perfumes azules con ambroxan hacia concentraciones Elixir y gourmand especiados con vainilla, miel, tabaco y maderas densas. Hoy conviven cuatro estilos claros —azul, acuático mineral, amaderado seco y dulce elixir— que permiten cubrir todo el año con solo dos frascos bien elegidos.",
+  "products": [
+    {
+      "name": "Jean Paul Gaultier Le Male Elixir",
+      "badge": "Tendencia Elixir Dulce",
+      "bestFor": "Noches frías, citas y quienes buscan el estándar actual de perfumería masculina intensa",
+      "concentration": "Parfum",
+      "bottleSize": "75 ml / 125 ml",
+      "longevity": "11 a 14 horas",
+      "priceRange": "95 € – 130 €",
+      "keySpecs": [
+        "Acorde moderno de lavanda, menta, miel dorada, benjuí y tabaco",
+        "1.250 pulverizaciones en el frasco de 125 ml (~415 usos)",
+        "Proyección potente durante las primeras 3 horas"
+      ],
+      "pros": [
+        "Representa a la perfección el giro hacia fragancias dulces con gran fijación",
+        "Solo requiere 2 o 3 sprays por puesta"
+      ],
+      "cons": [
+        "Demasiado denso para días calurosos o despachos pequeños"
+      ],
+      "analysis": "Jean Paul Gaultier Le Male Elixir resume la tendencia actual hacia perfumes masculinos de alta concentración y fondo goloso. Sustituye la ligereza tradicional por miel, vainilla y tabaco sobre la lavanda clásica, logrando más de 12 horas en piel con apenas tres pulsaciones.",
+      "queryES": "Jean Paul Gaultier Le Male Elixir 125 ml",
+      "queryUS": "Jean Paul Gaultier Le Male Elixir 4.2 oz"
+    },
+    {
+      "name": "Giorgio Armani Acqua di Giò Profondo",
+      "badge": "Fresco Moderno",
+      "bestFor": "Uso diario, oficina y climas cálidos manteniendo un fondo amaderado con buena fijación",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml (~1.000 sprays)",
+      "longevity": "7 a 9 horas",
+      "priceRange": "85 € – 115 €",
+      "keySpecs": [
+        "Notas marinas minerales, mandarina verde, romero, ciprés y pachulí",
+        "Supera ampliamente en duración al Acqua di Giò EDT original",
+        "1.000 sprays en el formato de 100 ml"
+      ],
+      "pros": [
+        "Actualiza el clásico acuático de los 90 con mayor profundidad y duración",
+        "Versátil para vestir informal o de traje"
+      ],
+      "cons": [
+        "Menor proyección nocturna que un perfume ambarado dulce"
+      ],
+      "analysis": "Acqua di Giò Profondo muestra cómo evolucionó el género fresco acuático. En lugar de evaporarse a las tres horas, refuerza la brisa marina con ciprés, lavanda y pachulí mineral para aguantar una jornada laboral completa con cuatro sprays.",
+      "queryES": "Acqua di Gio Profondo 100 ml",
+      "queryUS": "Acqua di Gio Profondo 3.4 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "de-los-acuaticos-a-los-elixir",
+      "heading": "Cómo cambió el gusto masculino en tres décadas",
+      "level": 2,
+      "paragraphs": [
+        "Durante los años noventa y principios de los dos mil, el ideal masculino giraba en torno a la limpieza inmediata: cítricos transparentes, notas marinas y maderas suaves pensadas para oler recién duchado. Eran fragancias cómodas pero con una duración limitada a cuatro o cinco horas.",
+        "En la última década llegaron primero los llamados «perfumes azules» (impulsados por Bleu de Chanel y Dior Sauvage) gracias al uso masivo de ambroxan para ganar fijación todo el año. Más recientemente, el mercado dio otro salto hacia los «Elixir» y los gourmand masculinos, donde la vainilla, la canela, el ron, la miel y las resinas ofrecen más de diez horas de estela."
+      ],
+      "table": {
+        "caption": "Los 4 grandes estilos de la perfumería masculina actual y su rendimiento medio",
+        "headers": [
+          "Estilo olfativo",
+          "Notas protagonistas",
+          "Duración media",
+          "Mejor ocasión de uso",
+          "Dosis ideal"
+        ],
+        "rows": [
+          [
+            "Fresco acuático moderno",
+            "Mandarina, notas marinas, ciprés, almizcle",
+            "6 a 8 horas",
+            "Verano, gimnasio y oficina diaria",
+            "4 a 5 sprays"
+          ],
+          [
+            "Azul versátil (ambroxan)",
+            "Bergamota, pimienta, lavanda, ambroxan",
+            "8 a 10 horas",
+            "Todo el año, todo tipo de vestimenta",
+            "3 a 4 sprays"
+          ],
+          [
+            "Amaderado seco y limpio",
+            "Cedro, vetiver, iris, incienso suave",
+            "7 a 10 horas",
+            "Entorno profesional y eventos formales",
+            "3 sprays"
+          ],
+          [
+            "Dulce especiado / Elixir",
+            "Vainilla, miel, canela, haba tonka, tabaco",
+            "10 a 15 horas",
+            "Noches frías, citas y fiestas",
+            "2 a 3 sprays"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-triunfan-los-elixir",
+      "heading": "Por qué los concentrados Elixir y Parfum dominan las ventas",
+      "level": 2,
+      "paragraphs": [
+        "El éxito de los lanzamientos etiquetados como Elixir, Parfum o Intense responde a una demanda práctica del comprador: pagar por una fragancia que siga oliendo al final del día sin necesidad de llevar un atomizador en el bolsillo.",
+        "Las moléculas dulces y resinosas tienen un peso molecular mucho mayor que el limón o la bergamota, por lo que se evaporan lentamente. Al combinar esa base densa con un porcentaje mayor de aceites esenciales, un frasco de 60 ml o 100 ml requiere la mitad de pulverizaciones por puesta."
+      ],
+      "callout": {
+        "label": "Impacto en el bolsillo",
+        "text": "Aunque un Parfum o Elixir cuesta más que un Eau de Toilette, gastar 2 sprays diarios en lugar de 5 hace que el costo por aplicación sea prácticamente idéntico."
+      }
+    },
+    {
+      "id": "armario-perfumes-dos-frascos",
+      "heading": "Cómo armar una rotación perfecta con solo dos estilos",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas diez botellas en el armario para oler bien en cualquier situación. Entender los cuatro estilos actuales permite cubrir todo el calendario combinando dos perfiles complementarios.",
+        "La combinación más equilibrada consiste en elegir un perfume fresco acuático o azul para el día, el trabajo y las temperaturas superiores a 20 °C, junto a un perfume dulce especiado o amaderado denso para las noches y los meses de otoño e invierno."
+      ],
+      "bullets": [
+        "Día y calor (>22 °C): Acqua di Giò Profondo, Bleu de Chanel EDP o Versace Dylan Blue.",
+        "Noche y frío (<18 °C): Le Male Elixir, Stronger With You Intensely o Dior Sauvage Elixir.",
+        "Entorno formal o traje: perfiles amaderados con vetiver o iris seco sin exceso de azúcar."
+      ]
+    },
+    {
+      "id": "errores-al-seguir-tendencias",
+      "heading": "Errores comunes al elegir entre un fresco y un gourmand",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más habitual es usar un perfume dulce de tipo Elixir en pleno verano o dentro de una oficina cerrada con seis pulverizaciones. Lo que en una terraza nocturna resulta atractivo, en un ascensor a treinta grados se vuelve agobiante.",
+        "Ajustar siempre el estilo a la temperatura ambiente y respetar el límite de dos o tres sprays en fragancias densas garantiza disfrutar de lo mejor de ambas eras de la perfumería."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los perfumes dulces de hombre están pasados de moda o siguen en tendencia?",
+      "answer": "Siguen en pleno auge, pero han madurado: hoy se combinan con lavanda, especias secas, tabaco o maderas para evitar que resulten empalagosos."
+    },
+    {
+      "question": "¿Un perfume azul sigue siendo buena compra frente a los nuevos Elixir?",
+      "answer": "Sí. Ningún Elixir iguala la versatilidad de un perfume azul como Bleu de Chanel o Dylan Blue para usarlo en primavera, verano y oficina."
+    },
+    {
+      "question": "¿Cuántos perfumes necesito realmente para cubrir todo el año?",
+      "answer": "Con dos frascos bien elegidos —uno fresco/azul de día y uno especiado o amaderado cálido de noche— cubres el 95 % de las ocasiones."
+    },
+    {
+      "question": "¿Por qué los perfumes modernos duran más que los acuáticos clásicos?",
+      "answer": "Porque utilizan fijadores sintéticos de alto rendimiento como el ambroxan y el iso e super junto a mayores concentraciones de aceite aromático."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-perfumes-hombre-larga-duracion",
+    "dior-sauvage-eau-de-parfum-analisis-duracion-rendimiento",
+    "bleu-de-chanel-eau-de-parfum-analisis-opiniones",
+    "mejores-perfumes-mujer-elegantes-duraderos"
+  ]
+}

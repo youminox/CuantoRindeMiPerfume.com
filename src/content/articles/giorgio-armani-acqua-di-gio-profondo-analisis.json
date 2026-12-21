@@ -1,0 +1,260 @@
+{
+  "id": 277,
+  "slug": "giorgio-armani-acqua-di-gio-profondo-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "perfumes-disenador-hombre",
+  "title": "Acqua di Giò Profondo: Análisis Marino y Rendimiento Real",
+  "metaDescription": "Notas marinas minerales, mandarina verde y ciprés con mucha más fijación que el EDT clásico: análisis de 100 ml y costo por uso. Precios en Amazon.",
+  "primaryKeyword": "acqua di gio profondo opiniones duracion",
+  "secondaryKeywords": [
+    "acqua di gio profondo opiniones duracion precio",
+    "acqua di gio profondo opiniones duracion duracion",
+    "acqua di gio profondo opiniones duracion amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en acqua di gio profondo opiniones duracion con modelos reales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Giorgio Armani Acqua di Giò Profondo",
+    "Dolce & Gabbana Light Blue Eau Intense",
+    "Versace Dylan Blue"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "Eau de Parfum",
+    "olfactoryFamily": "Aromática Acuática Marina",
+    "longevityHours": "7 a 9 horas en piel",
+    "spraysRecommended": "3 a 4 pulverizaciones",
+    "bestSeason": "Primavera, Verano y Uso Diario"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-09",
+  "publishedAt": "2027-04-09",
+  "updatedAt": "2027-04-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1457,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Giorgio Armani Acqua di Giò Profondo ofrece una duración real de 7 a 9 horas en piel, superando claramente las 4 a 5 horas del Acqua di Giò EDT clásico gracias a su base de pachulí mineral, ámbar y ciprés. Un frasco de 100 ml (~1.000 sprays) rinde unas 250 a 333 aplicaciones completas usando la dosis óptima de 3 a 4 pulverizaciones.",
+  "comparisonTable": {
+    "caption": "Acqua di Giò Profondo frente a sus principales rivales marinos y azules en Amazon",
+    "headers": [
+      "Perfume",
+      "Concentración",
+      "Duración en piel",
+      "Sprays recomendados",
+      "Costo relativo por puesta"
+    ],
+    "rows": [
+      [
+        "Acqua di Giò Profondo",
+        "Eau de Parfum (100 ml)",
+        "7 a 9 horas",
+        "3 a 4 sprays",
+        "Medio-Alto (~0,37 €)"
+      ],
+      [
+        "D&G Light Blue Eau Intense",
+        "Eau de Parfum (100 ml)",
+        "7 a 9 horas",
+        "4 sprays",
+        "Medio (~0,28 €)"
+      ],
+      [
+        "Versace Dylan Blue",
+        "Eau de Toilette (100 ml)",
+        "6 a 8 horas",
+        "4 sprays",
+        "Bajo-Medio (~0,24 €)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Giorgio Armani Acqua di Giò Profondo Eau de Parfum 100 ml",
+      "badge": "Análisis Principal",
+      "bestFor": "Quienes buscan un perfume marino elegante para calor, oficina y uso diario con fijación real de EDP",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "75 ml / 100 ml / 125 ml",
+      "longevity": "7 a 9 horas",
+      "priceRange": "90 € – 122 €",
+      "keySpecs": [
+        "Perfumista: Alberto Morillas (lanzamiento 2020, actualización de frasco recargable en ediciones recientes)",
+        "Frasco de 100 ml con ~1.000 sprays reales (~0,10 ml por pulsación)",
+        "Notas clave de mandarina verde, bergamota, notas marinas, romero, lavanda, ciprés y pachulí",
+        "Proyección limpia y mineral sin notas dulces pesadas"
+      ],
+      "pros": [
+        "Duración muy superior al Acqua di Giò EDT tradicional en días calurosos",
+        "Perfil marino profundo y maduro, apto tanto para traje como para camiseta blanca",
+        "No satura ni resulta sintético incluso con temperaturas superiores a 30 °C"
+      ],
+      "cons": [
+        "Precio por mililitro más alto que otros perfumes azules de diseñador",
+        "Su estela tras la tercera hora es moderada, pensada para elegancia cercana"
+      ],
+      "analysis": "Giorgio Armani Acqua di Giò Profondo moderniza el clásico marino de 1996 llevándolo a un terreno más oscuro, salino y duradero. Alberto Morillas reemplaza parte de la ligereza floral del original por un acorde acuático mineral acompañado de mandarina verde, romero aromático y ciprés, apoyado sobre un fondo limpio de ámbar y pachulí. Con 3 o 4 pulverizaciones aguanta sin problema una jornada laboral completa de 8 horas, manteniendo esa sensación de brisa marina limpia que lo convierte en uno de los mejores perfumes de primavera y verano.",
+      "queryES": "Giorgio Armani Acqua di Gio Profondo 100 ml",
+      "queryUS": "Giorgio Armani Acqua di Gio Profondo 3.4 oz"
+    },
+    {
+      "name": "Dolce & Gabbana Light Blue Eau Intense Pour Homme 100 ml",
+      "badge": "Rival Marino Directo",
+      "bestFor": "Días de calor extremo y playa con protagonismo de pomelo salado y enebro",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml (~1.000 sprays)",
+      "longevity": "7 a 9 horas",
+      "priceRange": "65 € – 85 €",
+      "keySpecs": [
+        "Notas de pomelo, mandarina, acorde marino salado, enebro y almizcle amaderado",
+        "Frasco de 100 ml (~1.000 pulverizaciones)",
+        "Salida más cítrica y vibrante que Acqua di Giò Profondo"
+      ],
+      "pros": [
+        "Excelente fijación veraniega a un precio notablemente menor que Armani",
+        "Proyección inicial muy refrescante bajo el sol"
+      ],
+      "cons": [
+        "En algunas pieles su acorde salino-acuático puede percibirse ligeramente metálico"
+      ],
+      "analysis": "Dolce & Gabbana Light Blue Eau Intense es el competidor más cercano en rendimiento veraniego. Comparte con Profondo la duración de 7 a 9 horas en concentración EDP y el espíritu mediterráneo, pero apuesta por un pomelo más ácido y salado frente al toque herbal de romero y ciprés de Armani. Si buscas ahorrar unos 25 € manteniendo gran fijación bajo el calor, es la alternativa lógica.",
+      "queryES": "Dolce Gabbana Light Blue Eau Intense Pour Homme 100 ml",
+      "queryUS": "Dolce Gabbana Light Blue Eau Intense Pour Homme 3.4 oz"
+    },
+    {
+      "name": "Versace Dylan Blue Pour Homme EDT 100 ml",
+      "badge": "Alternativa Económica",
+      "bestFor": "Uso diario todo el año combinando frescura cítrica con ambroxan e incienso ligero",
+      "concentration": "Eau de Toilette",
+      "bottleSize": "100 ml (~1.000 sprays)",
+      "longevity": "6 a 8 horas",
+      "priceRange": "55 € – 75 €",
+      "keySpecs": [
+        "Notas de bergamota, pomelo, notas acuáticas, hoja de higuera, ambroxan e incienso",
+        "1.000 sprays aproximados en el frasco de 100 ml",
+        "Perfil más dulce-ambarado y nocturno que Profondo"
+      ],
+      "pros": [
+        "Muy buena relación calidad-precio y gran versatilidad cuatro estaciones",
+        "Cumple en oficina, gimnasio y salidas nocturnas"
+      ],
+      "cons": [
+        "Menos natural en su faceta marina que Acqua di Giò Profondo"
+      ],
+      "analysis": "Versace Dylan Blue se acerca más a la familia de los perfumes azules con ambroxan que al marino mineral puro de Profondo. Sin embargo, su arranque acuático y cítrico, unido a un precio muy competitivo en Amazon y 6 a 8 horas reales, lo convierten en una opción práctica si quieres gastar menos y usarlo también en otoño e invierno.",
+      "queryES": "Versace Dylan Blue 100 ml",
+      "queryUS": "Versace Dylan Blue 3.4 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "evolucion-notas-acqua-di-gio-profondo",
+      "heading": "Evolución olfativa: mandarina verde, romero y fondo mineral",
+      "level": 2,
+      "paragraphs": [
+        "Acqua di Giò Profondo abre con una combinación chispeante de mandarina verde y bergamota bañadas por un acorde marino salino que recuerda al agua profunda del Mediterráneo. Desde el primer minuto se nota más denso y elegante que el Acqua di Giò EDT de frasco esmerilado.",
+        "Hacia los treinta minutos aparece el corazón aromático de romero, lavanda y ciprés, que aporta un matiz verde limpio y masculino. Finalmente, a partir de la tercera hora, el secado descansa sobre pachulí limpio, almizcle y ámbar mineral, responsables directos de que el aroma siga presente hasta bien entrada la tarde."
+      ],
+      "bullets": [
+        "Salida (0 a 30 min): notas marinas minerales, aquozone, bergamota y mandarina verde.",
+        "Corazón (30 min a 3 h): romero aromático, ciprés, lavanda y lentisco.",
+        "Fondo (3 h a 9 h): ámbar mineral, pachulí suave y almizcle limpio."
+      ]
+    },
+    {
+      "id": "rendimiento-sprays-y-duracion-en-piel",
+      "heading": "Cuántos sprays rinde el frasco de 100 ml y cuánto cuesta cada aplicación",
+      "level": 2,
+      "paragraphs": [
+        "El atomizador de Giorgio Armani dispensa una bruma fina y uniforme cercana a 0,10 ml por pulsación, lo que sitúa un frasco de 100 ml en unas 1.000 pulverizaciones reales (y el de 75 ml en unas 750). En las ediciones recientes recargables también existe la botella refill de 150 ml para abaratar reposiciones.",
+        "Con 3 sprays en días templados o 4 sprays en pleno verano, la relación entre costo por puesta y horas de duración resulta muy equilibrada dentro de la perfumería de diseñador."
+      ],
+      "table": {
+        "caption": "Cálculo de duración de Acqua di Giò Profondo EDP (100 ml) según pauta diaria",
+        "headers": [
+          "Dosis por puesta",
+          "Puestas totales aprox.",
+          "Duración (uso diario)",
+          "Duración (4 días/semana)",
+          "Costo aprox. por puesta"
+        ],
+        "rows": [
+          [
+            "3 sprays (oficina / templado)",
+            "333 puestas",
+            "11 meses",
+            "19 meses",
+            "0,32 €"
+          ],
+          [
+            "4 sprays (verano / exterior)",
+            "250 puestas",
+            "8,3 meses",
+            "14,5 meses",
+            "0,42 €"
+          ],
+          [
+            "5 sprays (calor extremo)",
+            "200 puestas",
+            "6,6 meses",
+            "11,5 meses",
+            "0,53 €"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "proyeccion-estela-y-comparativa-linea",
+      "heading": "Proyección, estela y diferencia frente a Acqua di Giò EDT y Parfum",
+      "level": 2,
+      "paragraphs": [
+        "Durante las primeras dos horas, Profondo proyecta a una distancia cómoda de medio a un metro, transmitiendo pulcritud sin invadir espacios cerrados. Después se mantiene como un aura cercana muy agradable durante 5 o 6 horas adicionales.",
+        "Dentro de la propia línea de Armani, el EDT clásico es más ligero y floral-cítrico (4 a 5 horas), mientras que Acqua di Giò Parfum (frasco negro) introduce incienso y un tono más oscuro y formal. Profondo ocupa justo el punto medio ideal para quien prioriza el frescor marino con buena duración."
+      ],
+      "callout": {
+        "label": "Truco para estirar la fijación en verano",
+        "text": "Si superas los 32 °C y sudas mucho, aplica 3 sprays en la piel hidratada del cuello y 1 spray ligero sobre la zona del pecho de la camisa: en tejido de algodón el acorde marino-mineral supera las 12 horas."
+      }
+    },
+    {
+      "id": "para-quien-conviene-profondo",
+      "heading": "Para quién conviene Acqua di Giò Profondo (y quién debería buscar otro)",
+      "level": 2,
+      "paragraphs": [
+        "Es perfecto para hombres que buscan un perfume todoterreno de primavera, verano y oficina con aroma limpio, profesional y cero empalagoso. En cambio, si buscas un aroma dulce de club nocturno o una bomba especiada de invierno, su perfil marino-mineral te resultará demasiado discreto cuando bajen las temperaturas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: ¿qué formato de Acqua di Giò Profondo conviene más?",
+    "paragraphs": [
+      "El formato de 100 ml (~1.000 sprays) es el punto dulce en Amazon: reduce notablemente el precio por mililitro frente al de 50 ml o 75 ml y cubre casi un año entero de uso frecuente. Si compras la versión reciente recargable, podrás reponerlo luego con el refill oficial.",
+      "Frente a D&G Light Blue Eau Intense, quédate con Profondo si prefieres un marino más refinado, herbal y apto para oficina elegante; elige Light Blue Eau Intense si buscas máxima frescura cítrica de playa a menor precio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto dura realmente Acqua di Giò Profondo en piel?",
+      "answer": "En piel hidratada ofrece entre 7 y 9 horas reales, duplicando prácticamente la fijación del Acqua di Giò Eau de Toilette tradicional en climas cálidos."
+    },
+    {
+      "question": "¿Cuántos sprays de Acqua di Giò Profondo se recomiendan?",
+      "answer": "La dosis ideal es de 3 a 4 pulverizaciones: dos detrás de las orejas o lados del cuello, una en la nuca y opcionalmente una cuarta en el pecho o camiseta."
+    },
+    {
+      "question": "¿Se puede usar Acqua di Giò Profondo todo el año?",
+      "answer": "Rinde mejor en primavera, verano y comienzos de otoño. En invierno muy frío sigue siendo llevadero en interiores calefactados, aunque pierde proyección al aire libre."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Acqua di Giò Profondo y Acqua di Giò Parfum?",
+      "answer": "Profondo es más marino, mineral y luminoso con mandarina verde y ciprés; Acqua di Giò Parfum añade notas de incienso y resinas que lo hacen más oscuro, serio y nocturno."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-perfumes-hombre-larga-duracion",
+    "dior-sauvage-eau-de-parfum-analisis-duracion-rendimiento",
+    "bleu-de-chanel-eau-de-parfum-analisis-opiniones",
+    "mejores-perfumes-mujer-elegantes-duraderos"
+  ]
+}

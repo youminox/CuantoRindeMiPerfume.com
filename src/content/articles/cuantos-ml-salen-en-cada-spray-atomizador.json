@@ -1,0 +1,204 @@
+{
+  "id": 57,
+  "slug": "cuantos-ml-salen-en-cada-spray-atomizador",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rendimiento-pulverizaciones-y-calculadora",
+  "title": "Cuántos Mililitros Salen en Cada Spray Según el Atomizador",
+  "metaDescription": "Diferencias técnicas entre válvulas de bruma fina (0,07 ml), estándar (0,09 ml) y atomizadores presurizados (0,12 ml). Guía práctica en español.",
+  "primaryKeyword": "cuantos ml salen en un spray de perfume",
+  "secondaryKeywords": [
+    "cuantos ml salen en un spray de perfume precio",
+    "cuantos ml salen en un spray de perfume duracion",
+    "cuantos ml salen en un spray de perfume amazon"
+  ],
+  "searchIntentSummary": "Intención informativa práctica resolviendo cuantos ml salen en un spray de perfume con datos técnicos y cálculo de rendimiento.",
+  "amazonBrandsModels": [
+    "Dior Sauvage EDP",
+    "Travalo Classic HD 5 ml"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "Todas (depende de la bomba y boquilla)",
+    "olfactoryFamily": "Ingeniería de Atomizadores y Dosificación",
+    "longevityHours": "De 0,06 ml a 0,13 ml por pulsación",
+    "spraysRecommended": "8 a 15 sprays por cada mililitro",
+    "bestSeason": "Todo el año"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1149,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En cada spray de perfume salen entre 0,06 ml y 0,13 ml de líquido, siendo 0,09 a 0,10 ml el promedio estándar de un frasco comercial (10 sprays por mililitro). Los viales de muestra y atomizadores de viaje dispensan unos 0,07 ml, mientras que las válvulas presurizadas de gama alta entregan hasta 0,125 ml por pulsación completa.",
+  "products": [
+    {
+      "name": "Dior Sauvage Eau de Parfum 100 ml",
+      "badge": "Atomizador Presurizado",
+      "bestFor": "Comprobar cómo funciona una válvula presurizada de alto caudal y niebla continua en perfumería de diseñador",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml (~800 a 900 sprays)",
+      "longevity": "9 a 11 horas",
+      "priceRange": "105 € – 135 €",
+      "keySpecs": [
+        "Válvula presurizada de alto caudal (~0,11 a 0,125 ml por spray completo)",
+        "Dispersión en cono ancho que permite hacer medias pulsaciones controladas",
+        "Rendimiento aproximado de 8 a 9 sprays por mililitro"
+      ],
+      "pros": [
+        "Cobertura uniforme en un solo clic sin formar gotas gruesas",
+        "Permite modular la dosis presionando el cabezal a medio recorrido"
+      ],
+      "cons": [
+        "Consume el frasco más rápido que una válvula estándar si siempre pulsas a fondo"
+      ],
+      "analysis": "Dior Sauvage EDP es célebre por montar uno de los atomizadores presurizados más generosos del mercado. Mientras un frasco convencional entrega unos 0,09 ml por pulsación, esta válvula libera cerca de 0,12 ml en cada clic completo, lo que explica por qué dos sprays de Sauvage cubren tanta superficie de piel como tres de otras marcas.",
+      "queryES": "Dior Sauvage Eau de Parfum 100 ml",
+      "queryUS": "Dior Sauvage Eau de Parfum 3.4 oz"
+    },
+    {
+      "name": "Travalo Classic HD 5 ml",
+      "badge": "Micro-Dosificación",
+      "bestFor": "Estirar el perfume en viajes gracias a su boquilla de alta definición con menor gasto por clic",
+      "concentration": "Atomizador recargable de bolsillo",
+      "bottleSize": "5 ml (~65 sprays)",
+      "longevity": "N/A (envase recargable)",
+      "priceRange": "14 € – 20 €",
+      "keySpecs": [
+        "Caudal calibrado en ~0,075 ml por pulverización",
+        "Equivalente a unas 13 pulsaciones por cada mililitro cargado",
+        "Sistema de recarga directa por bomba inferior sin embudo"
+      ],
+      "pros": [
+        "Ahorra líquido al crear una microbruma muy fina que se adhiere rápido",
+        "Ventana indicadora de nivel para saber cuántos sprays te quedan"
+      ],
+      "cons": [
+        "Requiere que el frasco original tenga tubo estándar de 2–4 mm al retirar el cabezal"
+      ],
+      "analysis": "Travalo Classic HD ejemplifica el extremo opuesto a las válvulas presurizadas grandes: su boquilla de alta definición pulveriza alrededor de 0,075 ml por clic. Con una sola carga de 5 ml obtienes aproximadamente 65 sprays reales, suficientes para dos semanas de viaje aplicando cuatro pulverizaciones diarias.",
+      "queryES": "Travalo Classic HD 5 ml",
+      "queryUS": "Travalo Classic HD 5 ml"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-valvula-atomizador",
+      "heading": "Cómo determina la válvula cuántos mililitros salen por clic",
+      "level": 2,
+      "paragraphs": [
+        "Cuando presionas el cabezal de un perfume, no estás empujando el líquido directamente desde el fondo del frasco. En realidad, comprimes un pequeño pistón interno que vacía una cámara dosificadora previamente llenada por el tubo de succión. El volumen exacto de esa cámara y el diámetro del orificio de salida fijan cuántos mililitros salen en cada spray.",
+        "Por eso dos perfumes de 100 ml pueden durar meses distintos aunque ambos usuarios apliquen exactamente tres pulverizaciones cada mañana. La diferencia reside en la ingeniería de la bomba crimpada sobre el cuello del vidrio."
+      ],
+      "bullets": [
+        "Diámetro de boquilla estrecho (0,25–0,30 mm): genera niebla fina y gasta entre 0,065 y 0,08 ml.",
+        "Cámara estándar de diseñador: entrega entre 0,09 y 0,10 ml por recorrido completo.",
+        "Cámara presurizada ancha: acumula presión antes de abrir el paso y dispara entre 0,11 y 0,13 ml."
+      ]
+    },
+    {
+      "id": "tabla-tipos-atomizador-caudal",
+      "heading": "Caudal por spray según el tipo de envase y atomizador",
+      "level": 2,
+      "paragraphs": [
+        "Conocer el rango en mililitros de cada formato te permite comparar precios reales por aplicación y planificar decants de viaje sin quedarte corto a mitad de semana."
+      ],
+      "table": {
+        "caption": "Volumen por pulsación, sprays por mililitro y rendimiento total en un frasco de 100 ml",
+        "headers": [
+          "Tipo de atomizador",
+          "Mililitros por spray",
+          "Sprays por cada 1 ml",
+          "Sprays en 100 ml",
+          "Ejemplo habitual"
+        ],
+        "rows": [
+          [
+            "Vial de muestra (2 ml)",
+            "0,06 – 0,07 ml",
+            "14 a 16 sprays",
+            "N/A (28–32 por vial)",
+            "Muestras oficiales de perfumería"
+          ],
+          [
+            "Decant / viaje HD",
+            "0,07 – 0,08 ml",
+            "12 a 14 sprays",
+            "1.250 – 1.400",
+            "Travalo HD, viales de rosca 10 ml"
+          ],
+          [
+            "Estándar comercial",
+            "0,09 – 0,10 ml",
+            "10 a 11 sprays",
+            "1.000 – 1.110",
+            "Mayoría de frascos 50 y 100 ml"
+          ],
+          [
+            "Presurizado alto caudal",
+            "0,11 – 0,13 ml",
+            "8 a 9 sprays",
+            "770 – 900",
+            "Dior, Chanel, Mancera, Creed antiguos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "metodo-casero-medir-atomizador",
+      "heading": "Cómo medir exactamente cuántos ml gasta tu perfume en casa",
+      "level": 2,
+      "paragraphs": [
+        "Si quieres saber con precisión matemática cuánto dispensa un frasco concreto, solo necesitas una báscula digital de cocina o joyería con precisión de 0,01 gramos y una jeringa o probeta pequeña —o simplemente pesar el frasco entero antes y después de diez pulsaciones.",
+        "Ten en cuenta que la densidad de un perfume ronda los 0,83 a 0,87 g/ml debido al alto porcentaje de alcohol. Si tras diez sprays completos el frasco pesa 0,85 gramos menos, equivale prácticamente a 1,00 ml consumido, es decir, 0,10 ml por cada spray."
+      ],
+      "callout": {
+        "label": "Cálculo rápido en gramos",
+        "text": "Divide los gramos perdidos tras 10 sprays entre 8,5 para obtener el volumen en mililitros por pulsación. Por ejemplo: 0,70 g en 10 sprays equivalen a ~0,82 ml totales (0,082 ml por spray)."
+      }
+    },
+    {
+      "id": "impacto-caudal-duracion-perfume",
+      "heading": "Por qué un atomizador de alto caudal cambia la dosis recomendada",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios aplican cinco sprays por costumbre sin notar que acaban de cambiar de una válvula de 0,08 ml a una presurizada de 0,125 ml. En ese salto, estás depositando un 56 % más de aceite aromático sobre la piel, lo que explica por qué algunas fragancias parecen abrumadoras con el mismo número de clics.",
+        "Con boquillas presurizadas, tres sprays equivalen en volumen real a cuatro o cinco sprays de un atomizador tradicional. Ajustar tus pulsaciones según el caudal de cada frasco evita sobrecargar ambientes cerrados y alarga varios meses la vida útil de tus botellas más caras."
+      ],
+      "bullets": [
+        "Con atomizador presurizado: reduce 1 o 2 sprays respecto a tu rutina habitual.",
+        "Con viales de muestra de 2 ml: aplica 4 o 5 clics para igualar 3 sprays de frasco grande.",
+        "Pulsa siempre hasta el fondo salvo en válvulas presurizadas diseñadas para media presión."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos sprays equivalen a 1 ml de perfume?",
+      "answer": "En promedio, 1 ml de perfume equivale a 10 sprays (0,10 ml cada uno). Si usas un atomizador fino o de muestra puedes obtener entre 12 y 15 sprays por mililitro, mientras que un presurizado grande da unos 8 sprays."
+    },
+    {
+      "question": "¿Por qué los decants de 10 ml parecen durar más de lo esperado?",
+      "answer": "Porque la mayoría de frasquitos de decant de 5 o 10 ml montan boquillas estrechas que liberan alrededor de 0,075 ml por spray, entregando cerca de 130 sprays en 10 ml frente a los 80 o 100 de un frasco grande."
+    },
+    {
+      "question": "¿Sale la misma cantidad si pulso despacio el atomizador?",
+      "answer": "En bombas estándar, pulsar despacio o a medias suele producir un chorro grueso en lugar de bruma y vacía parcialmente la cámara de forma irregular. Solo los atomizadores presurizados permiten modular medias pulsaciones limpias."
+    },
+    {
+      "question": "¿Cuántos mililitros gasto al día si uso 4 sprays diarios?",
+      "answer": "Con un atomizador estándar de 0,10 ml, 4 sprays diarios consumen 0,40 ml al día (12 ml al mes). Con un atomizador presurizado de 0,12 ml el gasto sube a 0,48 ml diarios (14,4 ml al mes)."
+    }
+  ],
+  "relatedSlugs": [
+    "perfumes-formato-200-ml-mejor-rendimiento-ahorro",
+    "mejores-sets-estuches-regalo-perfumes-amazon",
+    "perfumes-recargables-refill-oficiales-ahorro",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

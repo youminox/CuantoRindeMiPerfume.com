@@ -1,0 +1,199 @@
+{
+  "id": 168,
+  "slug": "diferencia-proyeccion-estela-sillage-longevidad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fijacion-piel-estaciones-y-ocasiones",
+  "title": "Diferencia Entre Proyección, Estela (Sillage) y Longevidad",
+  "metaDescription": "Aprende el vocabulario real de perfumería para leer reseñas con criterio y saber si un perfume proyecta lejos o queda a ras de piel. Guía práctica en español.",
+  "primaryKeyword": "diferencia proyeccion estela longevidad perfume",
+  "secondaryKeywords": [
+    "diferencia proyeccion estela longevidad perfume precio",
+    "diferencia proyeccion estela longevidad perfume duracion",
+    "diferencia proyeccion estela longevidad perfume amazon"
+  ],
+  "searchIntentSummary": "Intención informativa práctica resolviendo diferencia proyeccion estela longevidad perfume con datos técnicos y cálculo de rendimiento.",
+  "amazonBrandsModels": [
+    "Dolce & Gabbana The One EDP",
+    "Lancôme La Vie Est Belle"
+  ],
+  "perfumeSpecBadge": {
+    "concentration": "Todos los niveles (EDC a Extrait)",
+    "olfactoryFamily": "Vocabulario Técnico y Rendimiento",
+    "longevityHours": "4 a 16 horas según molécula",
+    "spraysRecommended": "2 a 6 pulverizaciones",
+    "bestSeason": "Todo el año"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1084,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La longevidad mide cuántas horas permanece perceptible un perfume sobre tu piel desde que lo atomizas hasta que desaparece. La proyección indica a qué distancia física se siente el aroma alrededor de tu cuerpo cuando estás quieto (por ejemplo, a medio metro o dos metros), mientras que la estela o sillage es el rastro perfumado que queda flotando en el aire cuando caminas o te mueves de una habitación a otra.",
+  "products": [
+    {
+      "name": "Dolce & Gabbana The One Eau de Parfum",
+      "badge": "Proyección Íntima",
+      "bestFor": "Citas cercanas y cenas donde se busca un aroma cálido de tabaco y ámbar sin invadir la sala",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml (~1.000 sprays)",
+      "longevity": "5 a 7 horas",
+      "priceRange": "75 € – 105 €",
+      "keySpecs": [
+        "Ejemplo clásico de proyección baja-moderada tras la primera hora",
+        "Acorde de pomelo, cardamomo, jengibre, tabaco y ámbar",
+        "Ideal a distancia corta (menos de medio metro)"
+      ],
+      "pros": [
+        "Aroma elegante y seductor que nunca resulta agresivo ni invasivo",
+        "Perfecto para distancias cortas y espacios cerrados"
+      ],
+      "cons": [
+        "Su estela y longevidad quedan por debajo de otros EDP de precio similar"
+      ],
+      "analysis": "Dolce & Gabbana The One EDP ilustra a la perfección que un perfume excelente no necesita llenar un estadio. Proyecta de forma moderada durante 45 minutos y luego se asienta en una burbuja personal cálida durante 5 a 7 horas, ideal para citas donde la otra persona está cerca.",
+      "queryES": "Dolce Gabbana The One Eau de Parfum 100 ml",
+      "queryUS": "Dolce Gabbana The One Eau de Parfum 3.3 oz"
+    },
+    {
+      "name": "Lancôme La Vie Est Belle Eau de Parfum",
+      "badge": "Estela Monumental",
+      "bestFor": "Quienes buscan máxima longevidad y un sillage reconocible a varios metros con pocos sprays",
+      "concentration": "Eau de Parfum",
+      "bottleSize": "100 ml (~1.000 sprays)",
+      "longevity": "10 a 14 horas",
+      "priceRange": "85 € – 125 €",
+      "keySpecs": [
+        "Ejemplo de altísima proyección y estela persistente en el aire",
+        "Notas de iris, pachulí, praliné, vainilla y grosella negra",
+        "Con 2 sprays mantiene presencia durante toda la jornada"
+      ],
+      "pros": [
+        "Rendimiento extraordinario en horas y alcance con dosis mínima",
+        "Fija en abrigos y bufandas durante días"
+      ],
+      "cons": [
+        "Si se aplican más de 3 sprays puede resultar abrumador en oficinas pequeñas"
+      ],
+      "analysis": "Lancôme La Vie Est Belle EDP representa el extremo opuesto: su combinación de praliné, iris y pachulí genera una proyección amplia y una estela densa que permanece en el pasillo después de pasar. Con solo 2 sprays ofrece más de 10 horas reales en piel.",
+      "queryES": "Lancome La Vie Est Belle 100 ml",
+      "queryUS": "Lancome La Vie Est Belle 3.4 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "definicion-proyeccion-estela-longevidad",
+      "heading": "Qué significa cada término al leer una reseña de perfume",
+      "level": 2,
+      "paragraphs": [
+        "Cuando lees opiniones antes de comprar un perfume en Amazon, es muy común confundir que un aroma 'dura poco' con que 'proyecta poco'. Un perfume puede permanecer 10 horas sobre tu muñeca si acercas la nariz (alta longevidad), pero ser casi invisible a un metro de distancia a partir de la segunda hora (baja proyección).",
+        "Distinguir estos tres conceptos evita decepciones: no todos los perfumes están diseñados para dejar rastro en un ascensor, y no siempre una mayor concentración implica mayor alcance en el aire."
+      ],
+      "bullets": [
+        "Longevidad (Duración): tiempo total en horas que el perfume sigue detectable en piel o ropa.",
+        "Proyección: radio de la 'burbuja' olfativa que rodea tu cuerpo en reposo.",
+        "Estela (Sillage): huella aromática que dejas suspendida al desplazarte o con el viento."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-metricas-rendimiento",
+      "heading": "Cómo se combinan proyección, estela y longevidad en la práctica",
+      "level": 2,
+      "paragraphs": [
+        "Dependiendo de su arquitectura química —moléculas volátiles ligeras frente a resinas y almizcles pesados—, los perfumes se comportan según cuatro perfiles principales que conviene identificar antes de elegir dosis."
+      ],
+      "table": {
+        "caption": "Perfiles reales de rendimiento en perfumería y recomendación de sprays",
+        "headers": [
+          "Perfil del perfume",
+          "Longevidad típica",
+          "Proyección y Sillage",
+          "Ejemplo real",
+          "Sprays recomendados"
+        ],
+        "rows": [
+          [
+            "Fresco volátil (Cítrico / Colonia)",
+            "3 a 5 horas",
+            "Alta los primeros 30 min, luego baja",
+            "Acqua di Parma Colonia",
+            "5 a 7 sprays (reaplicar)"
+          ],
+          [
+            "Íntimo / Burbuja personal",
+            "5 a 8 horas",
+            "Moderada-baja (<0,5 metros)",
+            "D&G The One EDP",
+            "4 a 5 sprays"
+          ],
+          [
+            "Equilibrado de diseñador",
+            "7 a 10 horas",
+            "Media (1 metro constante)",
+            "Bleu de Chanel EDP",
+            "3 a 4 sprays"
+          ],
+          [
+            "Bestia de estela (Gourmand / Árabe)",
+            "10 a 16 horas",
+            "Muy alta (>2 metros y sillage largo)",
+            "La Vie Est Belle / Sauvage Elixir",
+            "2 sprays máximo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-extrait-no-siempre-proyecta-mas",
+      "heading": "Por qué un Extrait de Parfum a veces proyecta menos que un EDT",
+      "level": 2,
+      "paragraphs": [
+        "Una creencia muy extendida afirma que a mayor porcentaje de aceite esencial, mayor proyección. En realidad ocurre a menudo lo contrario: el alcohol se evapora rápido y actúa como vehículo que impulsa las notas hacia el aire, generando proyección y estela inicial. Por eso muchos Eau de Toilette (EDT) tienen una salida más expansiva que su versión Parfum.",
+        "Los Extractos o Parfums, al tener menos alcohol y más aceites densos, se evaporan despacio: se quedan más pegados a la piel durante las primeras horas, pero multiplican la longevidad total hasta las 12 o 16 horas."
+      ],
+      "callout": {
+        "label": "Cuidado con la fatiga olfativa (anosmia)",
+        "text": "Si dejas de oler tu perfume a las dos horas, no significa necesariamente que haya desaparecido. Las moléculas grandes como ambroxan, Iso E Super o almizcles blancos saturan temporalmente los receptores nasales: quienes te rodean suelen seguir percibiendo tu estela con claridad."
+      }
+    },
+    {
+      "id": "como-ajustar-sprays-segun-objetivo",
+      "heading": "Cómo ajustar tus pulverizaciones según la proyección y el entorno",
+      "level": 2,
+      "paragraphs": [
+        "Conocer la diferencia entre estos tres parámetros te permite dosificar mejor cada frasco. Para mejorar la estela (sillage) de un perfume moderado, aplica un spray en el pecho sobre la camiseta o en la nuca, ya que la tela y el movimiento del cabello liberan el aroma al caminar.",
+        "Si en cambio quieres mantener la longevidad de un perfume potente sin asfixiar en una oficina, evita pulverizar delante del cuello o debajo de la barbilla: aplica 2 sprays en la parte posterior de los hombros o antebrazos y tendrás horas de aroma sin fatigar tu olfato."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es lo mismo proyección que estela (sillage)?",
+      "answer": "No exactamente. La proyección es la distancia a la que se huele el perfume alrededor de ti estando quieto; la estela o sillage es el rastro que queda flotando en el aire tras tu paso."
+    },
+    {
+      "question": "¿Cómo saber si un perfume dejó de oler o si tengo fatiga olfativa?",
+      "answer": "Pregunta a otra persona a un metro de distancia o pulveriza un solo spray en una prenda limpia y vuelve a entrar a la habitación al cabo de una hora: si lo percibes claro en la ropa, el perfume sigue rindiendo."
+    },
+    {
+      "question": "¿Qué influye más en la longevidad: la concentración o los ingredientes?",
+      "answer": "Los ingredientes. Un EDT cargado de vainilla, pachulí y maderas sintéticas puede durar 10 horas, mientras un EDP cítrico natural apenas llegará a 5 horas."
+    },
+    {
+      "question": "¿Hidratar la piel mejora la proyección o la longevidad?",
+      "answer": "Mejora sobre todo la longevidad: la piel hidratada con crema neutra sin aroma retiene mejor los aceites aromáticos y frena su evaporación rápida."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-perfumes-frescos-verano-alta-fijacion",
+    "mejores-perfumes-invierno-dulces-hombre",
+    "mejores-perfumes-dulces-gourmand-mujer",
+    "mejores-perfumes-hombre-larga-duracion"
+  ]
+}

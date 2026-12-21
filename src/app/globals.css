@@ -1,0 +1,186 @@
+@import "tailwindcss";
+
+:root {
+  --noir-bg: #171412;
+  --noir-surface: #231e1b;
+  --burgundy: #5c2434;
+  --ivory: #faf7f2;
+  --surface: #ffffff;
+  --ink: #171412;
+  --ink-muted: #574e47;
+  --line: #e8e0d4;
+  --gold-glow: #c8962e;
+  --gold-deep: #9a6f0a;
+  --gold-soft: #f7ebd2;
+  --display: var(--font-outfit), "Outfit", system-ui, sans-serif;
+  --body: var(--font-inter), "Inter", system-ui, -apple-system, sans-serif;
+  --mono: var(--font-mono), "JetBrains Mono", ui-monospace, monospace;
+  --wrap: 1240px;
+}
+
+@theme inline {
+  --color-noir: #171412;
+  --color-noir2: #231e1b;
+  --color-burgundy: #5c2434;
+  --color-ivory: #faf7f2;
+  --color-ink: #171412;
+  --color-inkmuted: #574e47;
+  --color-goldglow: #c8962e;
+  --color-golddeep: #9a6f0a;
+  --color-line: #e8e0d4;
+  --font-display: var(--font-outfit), "Outfit", system-ui, sans-serif;
+  --font-sans: var(--font-inter), "Inter", system-ui, sans-serif;
+  --font-mono: var(--font-mono), "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 84px;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    margin: 0;
+    font-family: var(--body);
+    color: var(--ink);
+    background: var(--ivory);
+    line-height: 1.68;
+    overflow-x: hidden;
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--display);
+    line-height: 1.12;
+    letter-spacing: -0.02em;
+  }
+  .wrap {
+    width: 100%;
+    max-width: var(--wrap);
+    margin: 0 auto;
+    padding-left: clamp(16px, 4.5vw, 32px);
+    padding-right: clamp(16px, 4.5vw, 32px);
+  }
+  :focus-visible {
+    outline: 2.5px solid var(--gold-glow);
+    outline-offset: 3px;
+  }
+}
+
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-stopped { overflow: hidden; }
+
+@layer components {
+  /* ===== Perfumery Editorial Stage (prunex1.com GPU atmosphere) ===== */
+  .atelier-stage {
+    position: relative;
+    background-color: #171412;
+    background-image:
+      radial-gradient(ellipse 68% 58% at 50% 15%, rgba(200, 150, 46, 0.22) 0%, rgba(92, 36, 52, 0.24) 44%, #14110f 100%),
+      radial-gradient(circle 420px at 85% 82%, rgba(247, 235, 210, 0.08), transparent 70%);
+    color: #faf7f2;
+    overflow: hidden;
+  }
+
+  .atelier-grid {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image:
+      linear-gradient(rgba(247, 235, 210, 0.035) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(247, 235, 210, 0.035) 1px, transparent 1px);
+    background-size: 56px 56px;
+    mask-image: radial-gradient(ellipse 75% 70% at 50% 42%, black 25%, transparent 90%);
+  }
+
+  .mist-orb {
+    animation: mistFloat 7s ease-in-out infinite alternate;
+    will-change: transform, opacity;
+  }
+
+  @keyframes mistFloat {
+    0% { transform: translate3d(0, 0, 0) scale(1); opacity: 0.72; }
+    100% { transform: translate3d(0, -10px, 0) scale(1.04); opacity: 0.96; }
+  }
+
+  /* ===== Dual-Direction 60fps Marquee (prunex1.com engine) ===== */
+  .marquee {
+    display: flex;
+    overflow: hidden;
+    user-select: none;
+    gap: 2.25rem;
+    mask-image: linear-gradient(90deg, transparent, black 8%, black 92%, transparent);
+  }
+  .marquee-track {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 2.25rem;
+    min-width: 100%;
+    animation: marqueeScroll 36s linear infinite;
+    will-change: transform;
+  }
+  .marquee.reverse .marquee-track {
+    animation-direction: reverse;
+    animation-duration: 44s;
+  }
+  .marquee:hover .marquee-track {
+    animation-play-state: paused;
+  }
+  @keyframes marqueeScroll {
+    from { transform: translate3d(0, 0, 0); }
+    to { transform: translate3d(calc(-100% - 2.25rem), 0, 0); }
+  }
+
+  /* ===== Scroll Reveal Micro-Interactions (prunex1.com GPU transforms) ===== */
+  [data-reveal] {
+    opacity: 0;
+    transform: translate3d(0, 18px, 0);
+    transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  [data-reveal].is-visible {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+
+  /* ===== Editorial Cards & Spotlight Hover ===== */
+  .perfume-card {
+    position: relative;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  }
+  .perfume-card:hover {
+    transform: translate3d(0, -3px, 0);
+    border-color: rgba(200, 150, 46, 0.62);
+    box-shadow: 0 22px 42px -24px rgba(23, 20, 18, 0.24);
+  }
+
+  .prose-crmp p {
+    margin-bottom: 1.05rem;
+    color: #3b342e;
+    font-size: 1.02rem;
+    line-height: 1.78;
+  }
+  .prose-crmp h2 {
+    margin-top: 2.3rem;
+    margin-bottom: 0.85rem;
+    font-size: clamp(1.38rem, 2.2vw, 1.75rem);
+    font-weight: 800;
+    color: #171412;
+  }
+  .prose-crmp h3 {
+    margin-top: 1.6rem;
+    margin-bottom: 0.6rem;
+    font-size: 1.18rem;
+    font-weight: 700;
+    color: #2c2420;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track,
+  .mist-orb { animation: none !important; }
+  [data-reveal] { opacity: 1 !important; transform: none !important; transition: none !important; }
+}
