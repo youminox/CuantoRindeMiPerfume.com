@@ -22,7 +22,7 @@ export default function Footer() {
               de diseñador, árabes, económicas y accesorios en Amazon.
             </p>
             <p className="mt-4 font-mono text-xs text-[#9c9184]">
-              Titular: {LEGAL_OWNER.name} · {LEGAL_OWNER.location} ·{" "}
+              {LEGAL_OWNER.location} ·{" "}
               <a href={`mailto:${LEGAL_OWNER.email}`} className="underline hover:text-[#f7ebd2]">
                 {LEGAL_OWNER.email}
               </a>
@@ -98,8 +98,15 @@ export default function Footer() {
             adicional para el lector.
           </p>
           <p className="mt-2">
-            © {new Date().getFullYear()} {SITE_DOMAIN} — Propiedad de {LEGAL_OWNER.name}. Todos los
-            derechos reservados.
+            © {new Date().getFullYear()} {SITE_DOMAIN}. Todos los derechos reservados.{" "}
+            Esta web es Propiedad de{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-semibold text-[#f7ebd2] underline decoration-[#c8962e]/60 underline-offset-4 transition-colors hover:text-white"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            .
           </p>
         </div>
       </div>
