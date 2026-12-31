@@ -3,8 +3,7 @@ import Link from "next/link";
 import PerfumeEditorialHero from "@/components/PerfumeEditorialHero";
 import PerfumeYieldCalculator from "@/components/PerfumeYieldCalculator";
 import ConcentrationCompareBlock from "@/components/ConcentrationCompareBlock";
-import AmazonProductCard from "@/components/AmazonProductCard";
-import { FEATURED_AMAZON_CATALOG } from "@/lib/amazon";
+import AmazonHomeShowcase from "@/components/AmazonHomeShowcase";
 import {
   getFeaturedInformationalArticles,
   getFeaturedTransactionalArticlesWithImages,
@@ -313,21 +312,8 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 8. Featured Amazon Star Catalog */}
-      <section className="wrap py-16">
-        <div className="mb-8">
-          <span className="font-mono text-xs font-bold uppercase tracking-widest text-[#9a6f0a]">
-            Catálogo Seleccionado en Amazon España y América
-          </span>
-          <h2 className="mt-2 font-display text-3xl font-extrabold text-[#171412]">
-            Perfumes y Accesorios con Mejor Costo por Pulverización
-          </h2>
-        </div>
-        <div className="grid gap-6 lg:grid-cols-2">
-          <AmazonProductCard item={FEATURED_AMAZON_CATALOG["perfumes-arabes-hombre-y-mujer"]} />
-          <AmazonProductCard item={FEATURED_AMAZON_CATALOG["decants-atomizadores-y-conservacion"]} />
-        </div>
-      </section>
+      {/* 8. Featured Amazon Live Showcase (4 Niche Products, Strict Hybrid Mode) */}
+      <AmazonHomeShowcase />
 
       {/* 9. Featured Informational Guides */}
       {featuredInfo.length > 0 && (

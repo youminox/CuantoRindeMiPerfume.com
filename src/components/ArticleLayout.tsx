@@ -1,5 +1,5 @@
 import Link from "next/link";
-import AmazonButton from "@/components/AmazonButton";
+import AmazonLiveComparisonBlock from "@/components/AmazonLiveComparisonBlock";
 import AmazonProductCard from "@/components/AmazonProductCard";
 import ReadingProgress from "@/components/ReadingProgress";
 import { FEATURED_AMAZON_CATALOG } from "@/lib/amazon";
@@ -12,7 +12,22 @@ import {
   type ArticleTable,
 } from "@/lib/types";
 
+const HARDCODED_PRICE_HEADER_RE =
+  /^(precio(\s+(aprox|medio|frasco|recarga|refill|y tamaño|amazon)|\.|$)|rango de precio)/i;
+
 function DataTable({ table }: { table: ArticleTable }) {
+  const keptIndices = (table.headers || [])
+    .map((h, idx) => ({ h, idx }))
+    .filter(({ h }) => !HARDCODED_PRICE_HEADER_RE.test(h.trim()))
+    .map(({ idx }) => idx);
+
+  const visibleHeaders = keptIndices.map((i) => table.headers[i]);
+  const visibleRows = (table.rows || []).map((row) =>
+    keptIndices.map((i) => row[i] ?? "")
+  );
+
+  if (visibleHeaders.length === 0) return null;
+
   return (
     <div className="my-6 overflow-x-auto rounded-2xl border border-[#e8e0d4] bg-white shadow-sm">
       <table className="w-full border-collapse text-left text-sm">
@@ -23,7 +38,7 @@ function DataTable({ table }: { table: ArticleTable }) {
         )}
         <thead className="bg-[#171412] text-xs uppercase tracking-wider text-[#f7ebd2]">
           <tr>
-            {table.headers.map((h) => (
+            {visibleHeaders.map((h) => (
               <th key={h} className="whitespace-nowrap px-4 py-3 font-mono font-bold">
                 {h}
               </th>
@@ -31,7 +46,7 @@ function DataTable({ table }: { table: ArticleTable }) {
           </tr>
         </thead>
         <tbody className="divide-y divide-[#efe8dc]">
-          {table.rows.map((row, ri) => (
+          {visibleRows.map((row, ri) => (
             <tr key={ri} className={ri % 2 === 1 ? "bg-[#fcfaf6]" : "bg-white"}>
               {row.map((cell, ci) => (
                 <td
@@ -335,91 +350,18 @@ export default function ArticleLayout({
             </section>
           )}
 
-          {/* Transactional Products Deep-Dives */}
+          {/* Transactional Products Deep-Dives (Live Amazon Creators ES + Strict Hybrid Mode) */}
           {article.type === "transactional" && article.products && article.products.length > 0 && (
-            <section id="modelos-analizados" className="scroll-mt-24">
-              <h2>
-                {article.transactionalSubtype === "single-product"
+            <AmazonLiveComparisonBlock
+              products={article.products}
+              heading={
+                article.transactionalSubtype === "single-product"
                   ? "Análisis detallado del perfume protagonista y alternativas directas"
                   : article.transactionalSubtype === "vs-comparison"
                   ? "Análisis individual de cada fragancia enfrentada"
-                  : "Análisis profundo de los mejores modelos en Amazon"}
-              </h2>
-
-              <div className="mt-5 space-y-6">
-                {article.products.map((prod, idx) => (
-                  <div key={`${prod.name}-${idx}`} className="perfume-card p-6">
-                    <div className="flex flex-wrap items-center justify-between gap-2">
-                      <span className="rounded-full bg-[#171412] px-3 py-1 font-mono text-[11px] font-bold text-[#f7ebd2]">
-                        #{idx + 1} · {prod.badge || prod.bestFor}
-                      </span>
-                      {prod.priceRange && (
-                        <span className="font-mono text-xs font-bold text-[#9a6f0a]">
-                          Rango aprox.: {prod.priceRange}
-                        </span>
-                      )}
-                    </div>
-
-                    <h3 className="!mt-3 !mb-1 text-xl font-extrabold text-[#171412]">
-                      {prod.name}
-                    </h3>
-                    <p className="!mb-3 text-xs font-semibold text-[#5c2434]">
-                      Ideal para: {prod.bestFor}
-                      {prod.concentration ? ` · ${prod.concentration}` : ""}
-                      {prod.longevity ? ` · Duración: ${prod.longevity}` : ""}
-                    </p>
-
-                    <p className="text-sm leading-relaxed text-[#3b342e]">{prod.analysis}</p>
-
-                    {prod.keySpecs?.length > 0 && (
-                      <div className="mt-4 flex flex-wrap gap-2">
-                        {prod.keySpecs.map((spec) => (
-                          <span
-                            key={spec}
-                            className="rounded-lg border border-[#e8e0d4] bg-[#faf7f2] px-2.5 py-1 font-mono text-[11px] text-[#3b342e]"
-                          >
-                            {spec}
-                          </span>
-                        ))}
-                      </div>
-                    )}
-
-                    <div className="mt-4 grid gap-4 sm:grid-cols-2">
-                      <div className="rounded-2xl border border-emerald-200 bg-emerald-50/60 p-4">
-                        <p className="!mb-1.5 font-mono text-[11px] font-bold uppercase text-emerald-900">
-                          Puntos fuertes
-                        </p>
-                        <ul className="space-y-1 text-xs text-emerald-950">
-                          {(prod.pros || []).map((pro) => (
-                            <li key={pro}>✓ {pro}</li>
-                          ))}
-                        </ul>
-                      </div>
-                      <div className="rounded-2xl border border-rose-200 bg-rose-50/60 p-4">
-                        <p className="!mb-1.5 font-mono text-[11px] font-bold uppercase text-rose-900">
-                          Puntos a considerar
-                        </p>
-                        <ul className="space-y-1 text-xs text-rose-950">
-                          {(prod.cons || []).map((con) => (
-                            <li key={con}>✕ {con}</li>
-                          ))}
-                        </ul>
-                      </div>
-                    </div>
-
-                    <div className="mt-4">
-                      <AmazonButton
-                        queryES={prod.queryES}
-                        queryUS={prod.queryUS}
-                        asinES={prod.asinES}
-                        asinUS={prod.asinUS}
-                        label={`Ver ${prod.name} en Amazon`}
-                      />
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </section>
+                  : "Análisis profundo de los mejores modelos en Amazon"
+              }
+            />
           )}
 
           {/* Main Article Sections */}

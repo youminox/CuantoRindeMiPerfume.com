@@ -119,7 +119,7 @@ export const FEATURED_AMAZON_CATALOG: Record<string, AmazonRecommendation> = {
   },
   "perfumes-economicos-y-calidad-precio": {
     id: "nautica-voyage-edt",
-    badge: "💎 Rey Calidad-Precio Menos de 30 € / $30",
+    badge: "💎 Rey Calidad-Precio Uso Diario",
     title: "Nautica Voyage Eau de Toilette 100 ml — Manzana Verde, Loto y Almizcle",
     subtitle:
       "El clásico fresco más vendido en Amazon para uso diario, gimnasio y calor sin gastar de más en cada pulverización.",
@@ -178,3 +178,38 @@ export const FEATURED_AMAZON_CATALOG: Record<string, AmazonRecommendation> = {
     ctaLabel: "Ver atomizador en Amazon",
   },
 };
+
+export const HOME_SHOWCASE_CATALOG: AmazonRecommendation[] = [
+  FEATURED_AMAZON_CATALOG["decants-atomizadores-y-conservacion"],
+  FEATURED_AMAZON_CATALOG["perfumes-disenador-hombre"],
+  {
+    id: "viales-decant-cristal-10ml",
+    badge: "🧪 Kit Decants & Muestras de Cristal",
+    title: "Pack Viales Decant de Cristal 10 ml con Pulverizador Fino y Embudo",
+    subtitle:
+      "Frascos de vidrio grueso recargables ideales para fraccionar perfumes de 100–200 ml, llevar en el bolso y reaplicar sin cargar el frasco original.",
+    features: [
+      "~110 pulverizaciones por vial de 10 ml (~3 a 4 semanas de reaplicación)",
+      "Vidrio transparente reutilizable con pulverizador fino y accesorios de trasvase",
+      "Apto para equipaje de mano y perfecto para testar perfumes antes de comprar",
+    ],
+    queryES: "viales cristal decant perfume 10 ml pulverizador recargable",
+    queryUS: "glass perfume atomizer 10ml refillable travel spray bottles",
+    ctaLabel: "Ver viales decant en Amazon",
+  },
+  {
+    id: "organizador-expositor-perfumes",
+    badge: "🗄️ Conservación y Orden en Tocador",
+    title: "Organizador Expositor Acrílico de Perfumes para Tocador o Armario",
+    subtitle:
+      "Mantén tus frascos ordenados en vertical lejos del baño y la humedad para evitar oxidación prematura y controlar de un vistazo tu rotación diaria.",
+    features: [
+      "Estructura escalonada o giratoria con capacidad para 10–20 frascos de 50 a 200 ml",
+      "Protege tus botellas contra caídas accidentales en dormitorio o vestidor",
+      "Acrílico transparente fácil de limpiar que permite ver el nivel de cada frasco",
+    ],
+    queryES: "organizador expositor perfumes acrilico tocador",
+    queryUS: "acrylic perfume organizer display stand vanity",
+    ctaLabel: "Ver organizador en Amazon",
+  },
+];

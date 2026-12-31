@@ -12,6 +12,9 @@ export default function AmazonButton({
   queryUS,
   asinES,
   asinUS,
+  liveUrl,
+  regionOverride,
+  onRegionChange,
   label = "Ver precio en Amazon",
   compact = false,
 }: {
@@ -19,24 +22,42 @@ export default function AmazonButton({
   queryUS: string;
   asinES?: string;
   asinUS?: string;
+  liveUrl?: string | null;
+  regionOverride?: AmazonStoreRegion;
+  onRegionChange?: (region: AmazonStoreRegion) => void;
   label?: string;
   compact?: boolean;
 }) {
-  const [region, setRegion] = useState<AmazonStoreRegion>("ES");
+  const [internalRegion, setInternalRegion] = useState<AmazonStoreRegion>("ES");
 
   useEffect(() => {
-    setRegion(detectUserAmazonRegion());
-  }, []);
+    if (!regionOverride) {
+      setInternalRegion(detectUserAmazonRegion());
+    }
+  }, [regionOverride]);
 
-  const url = buildAmazonUrl({ queryES, queryUS, asinES, asinUS }, region);
+  const region = regionOverride ?? internalRegion;
   const altRegion: AmazonStoreRegion = region === "ES" ? "US" : "ES";
+
+  const url =
+    region === "ES" && liveUrl
+      ? liveUrl
+      : buildAmazonUrl({ queryES, queryUS, asinES, asinUS }, region);
+
+  const handleToggleRegion = () => {
+    if (onRegionChange) {
+      onRegionChange(altRegion);
+    } else {
+      setInternalRegion(altRegion);
+    }
+  };
 
   return (
     <div className={`flex flex-wrap items-center gap-2 ${compact ? "" : "mt-3"}`}>
       <a
         href={url}
         target="_blank"
-        rel="nofollow sponsored noopener"
+        rel="nofollow sponsored noopener noreferrer"
         className={`inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#b8860b] to-[#9a6f0a] font-bold text-white shadow-sm transition hover:-translate-y-0.5 hover:from-[#171412] hover:to-[#5c2434] ${
           compact ? "px-3.5 py-2 text-xs" : "px-5 py-2.5 text-sm"
         }`}
@@ -48,7 +69,7 @@ export default function AmazonButton({
       </a>
       <button
         type="button"
-        onClick={() => setRegion(altRegion)}
+        onClick={handleToggleRegion}
         className="rounded-lg border border-[#e0d6c6] bg-white px-2.5 py-1.5 font-mono text-[11px] font-semibold text-[#574e47] transition hover:border-[#9a6f0a] hover:text-[#171412]"
         title={`Cambiar a ${altRegion === "ES" ? "Amazon España" : "Amazon USA / LatAm"}`}
       >
