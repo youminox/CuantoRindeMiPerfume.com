@@ -217,7 +217,7 @@ export default function ArticleLayout({
               hasPhoto ? "lg:grid-cols-12 lg:items-center" : "max-w-4xl"
             }`}
           >
-            <div className={hasPhoto ? "lg:col-span-7" : ""}>
+            <div className={hasPhoto ? "min-w-0 lg:col-span-7" : ""}>
               <div className="flex flex-wrap items-center gap-2">
                 <span className="rounded-full border border-[#c8962e]/50 bg-[#c8962e]/15 px-3 py-1 font-mono text-[11px] font-bold uppercase tracking-wider text-[#f7ebd2]">
                   {article.type === "transactional" && article.transactionalSubtype
@@ -278,7 +278,7 @@ export default function ArticleLayout({
             </div>
 
             {hasPhoto && article.image && (
-              <div className="lg:col-span-5">
+              <div className="min-w-0 lg:col-span-5">
                 <div className="overflow-hidden rounded-3xl border border-white/15 bg-[#1d1815] shadow-2xl">
                   <img
                     src={article.image}
@@ -297,7 +297,7 @@ export default function ArticleLayout({
 
       {/* Main Content + Sticky Sidebar */}
       <div className="wrap mt-10 grid gap-10 lg:grid-cols-12">
-        <article className="prose-crmp lg:col-span-8">
+        <article className="min-w-0 prose-crmp lg:col-span-8">
           {/* Transparent Affiliate Notice */}
           <div className="mb-6 rounded-2xl border border-[#e8e0d4] bg-[#f4efe6] px-4 py-3 text-xs text-[#574e47]">
             <strong>Transparencia editorial:</strong> Como Afiliados de Amazon (España y
@@ -487,7 +487,7 @@ export default function ArticleLayout({
         </article>
 
         {/* Sticky Sidebar */}
-        <aside className="space-y-6 lg:col-span-4">
+        <aside className="min-w-0 space-y-6 lg:col-span-4">
           <div className="sticky top-24 space-y-6">
             {tocItems.length > 0 && (
               <nav

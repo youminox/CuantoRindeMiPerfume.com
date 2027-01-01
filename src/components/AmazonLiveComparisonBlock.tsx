@@ -412,7 +412,7 @@ export default function AmazonLiveComparisonBlock({
                   }`}
                 >
                   {activeImage && !failedImages[idx] && (
-                    <div className="sm:col-span-4">
+                    <div className="min-w-0 sm:col-span-4">
                       <div className="flex h-44 w-full items-center justify-center overflow-hidden rounded-2xl border border-[#efe8dc] bg-white p-3">
                         <img
                           src={activeImage}
@@ -427,7 +427,7 @@ export default function AmazonLiveComparisonBlock({
                     </div>
                   )}
 
-                  <div className={activeImage && !failedImages[idx] ? "sm:col-span-8" : ""}>
+                  <div className={activeImage && !failedImages[idx] ? "min-w-0 sm:col-span-8" : ""}>
                     <h3 className="!mt-0 !mb-1 text-xl font-extrabold text-[#171412]">
                       {prod.name}
                     </h3>
