@@ -34,26 +34,7 @@ export function buildAmazonUrl(
 }
 
 export function detectUserAmazonRegion(): AmazonStoreRegion {
-  if (typeof window === "undefined") {
-    return "ES";
-  }
-  try {
-    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
-    const lang = (navigator.language || "").toLowerCase();
-
-    if (
-      tz === "Europe/Madrid" ||
-      tz === "Atlantic/Canary" ||
-      tz === "Europe/Ceuta" ||
-      tz.startsWith("Europe/") ||
-      lang === "es-es"
-    ) {
-      return "ES";
-    }
-    return "US";
-  } catch {
-    return "ES";
-  }
+  return "ES";
 }
 
 export const FEATURED_AMAZON_CATALOG: Record<string, AmazonRecommendation> = {
